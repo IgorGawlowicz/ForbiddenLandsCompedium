@@ -1,0 +1,583 @@
+{
+  "weapons": {
+    "melee": [
+      {
+        "id": "weapon_unarmed",
+        "name": "Unarmed",
+        "grip": "1H",
+        "bonus": 0,
+        "damage": 1,
+        "range": "Arm's Length",
+        "cost": 0,
+        "features": [
+          "Blunt"
+        ]
+      },
+      {
+        "id": "weapon_knife",
+        "name": "Knife",
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 1,
+        "range": "Arm's Length",
+        "cost": 1,
+        "features": [
+          "Light",
+          "Pointed"
+        ]
+      },
+      {
+        "id": "weapon_dagger",
+        "name": "Dagger",
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 1,
+        "range": "Arm's Length",
+        "cost": 2,
+        "features": [
+          "Light",
+          "Edged",
+          "Pointed"
+        ]
+      },
+      {
+        "id": "weapon_falchion",
+        "name": "Falchion",
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 2,
+        "range": "Arm's Length",
+        "cost": 4,
+        "features": [
+          "Edged",
+          "Pointed"
+        ]
+      },
+      {
+        "id": "weapon_shortsword",
+        "name": "Shortsword",
+        "grip": "1H",
+        "bonus": 2,
+        "damage": 1,
+        "range": "Arm's Length",
+        "cost": 6,
+        "features": [
+          "Edged",
+          "Pointed",
+          "Parrying"
+        ]
+      },
+      {
+        "id": "weapon_broadsword",
+        "name": "Broadsword",
+        "grip": "1H",
+        "bonus": 2,
+        "damage": 2,
+        "range": "Arm's Length",
+        "cost": 10,
+        "features": [
+          "Edged",
+          "Pointed",
+          "Parrying"
+        ]
+      },
+      {
+        "id": "weapon_longsword",
+        "name": "Longsword",
+        "grip": "1H",
+        "bonus": 2,
+        "damage": 2,
+        "range": "Arm's Length",
+        "cost": 18,
+        "features": [
+          "Heavy",
+          "Edged",
+          "Pointed",
+          "Parrying"
+        ]
+      },
+      {
+        "id": "weapon_two_handed_sword",
+        "name": "Two-Handed Sword",
+        "grip": "2H",
+        "bonus": 2,
+        "damage": 3,
+        "range": "Arm's Length",
+        "cost": 40,
+        "features": [
+          "Heavy",
+          "Edged",
+          "Pointed",
+          "Parrying"
+        ]
+      },
+      {
+        "id": "weapon_scimitar",
+        "name": "Scimitar",
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 2,
+        "range": "Arm's Length",
+        "cost": 8,
+        "features": [
+          "Edged",
+          "Pointed",
+          "Hook",
+          "Parrying"
+        ]
+      },
+      {
+        "id": "weapon_handaxe",
+        "name": "Handaxe",
+        "grip": "1H",
+        "bonus": 2,
+        "damage": 2,
+        "range": "Arm's Length",
+        "cost": 2,
+        "features": [
+          "Edged",
+          "Hook"
+        ]
+      },
+      {
+        "id": "weapon_battleaxe",
+        "name": "Battleaxe",
+        "grip": "1H",
+        "bonus": 2,
+        "damage": 2,
+        "range": "Arm's Length",
+        "cost": 6,
+        "features": [
+          "Heavy",
+          "Edged",
+          "Hook"
+        ]
+      },
+      {
+        "id": "weapon_two_handed_axe",
+        "name": "Two-Handed Axe",
+        "grip": "2H",
+        "bonus": 2,
+        "damage": 3,
+        "range": "Arm's Length",
+        "cost": 18,
+        "features": [
+          "Heavy",
+          "Edged",
+          "Hook"
+        ]
+      },
+      {
+        "id": "weapon_mace",
+        "name": "Mace",
+        "grip": "1H",
+        "bonus": 2,
+        "damage": 1,
+        "range": "Arm's Length",
+        "cost": 4,
+        "features": [
+          "Blunt"
+        ]
+      },
+      {
+        "id": "weapon_morningstar",
+        "name": "Morningstar",
+        "grip": "1H",
+        "bonus": 2,
+        "damage": 2,
+        "range": "Arm's Length",
+        "cost": 8,
+        "features": [
+          "Blunt"
+        ]
+      },
+      {
+        "id": "weapon_warhammer",
+        "name": "Warhammer",
+        "grip": "1H",
+        "bonus": 2,
+        "damage": 2,
+        "range": "Arm's Length",
+        "cost": 12,
+        "features": [
+          "Blunt",
+          "Hook"
+        ]
+      },
+      {
+        "id": "weapon_flail",
+        "name": "Flail",
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 2,
+        "range": "Near",
+        "cost": 16,
+        "features": [
+          "Blunt"
+        ]
+      },
+      {
+        "id": "weapon_wooden_club",
+        "name": "Wooden Club",
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 1,
+        "range": "Arm's Length",
+        "cost": 1,
+        "features": [
+          "Blunt"
+        ]
+      },
+      {
+        "id": "weapon_large_wooden_club",
+        "name": "Large Wooden Club",
+        "grip": "2H",
+        "bonus": 2,
+        "damage": 2,
+        "range": "Arm's Length",
+        "cost": 2,
+        "features": [
+          "Heavy",
+          "Blunt"
+        ]
+      },
+      {
+        "id": "weapon_heavy_warhammer",
+        "name": "Heavy Warhammer",
+        "grip": "2H",
+        "bonus": 2,
+        "damage": 3,
+        "range": "Arm's Length",
+        "cost": 22,
+        "features": [
+          "Heavy",
+          "Blunt",
+          "Hook"
+        ]
+      },
+      {
+        "id": "weapon_staff",
+        "name": "Staff",
+        "grip": "2H",
+        "bonus": 1,
+        "damage": 1,
+        "range": "Near",
+        "cost": 1,
+        "features": [
+          "Blunt",
+          "Hook",
+          "Parrying"
+        ]
+      },
+      {
+        "id": "weapon_short_spear",
+        "name": "Short Spear",
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 1,
+        "range": "Near",
+        "cost": 2,
+        "features": [
+          "Pointed"
+        ]
+      },
+      {
+        "id": "weapon_long_spear",
+        "name": "Long Spear",
+        "grip": "2H",
+        "bonus": 2,
+        "damage": 1,
+        "range": "Near",
+        "cost": 4,
+        "features": [
+          "Pointed"
+        ]
+      },
+      {
+        "id": "weapon_pike",
+        "name": "Pike",
+        "grip": "2H",
+        "bonus": 2,
+        "damage": 2,
+        "range": "Near",
+        "cost": 12,
+        "features": [
+          "Heavy",
+          "Pointed"
+        ]
+      },
+      {
+        "id": "weapon_halberd",
+        "name": "Halberd",
+        "grip": "2H",
+        "bonus": 2,
+        "damage": 2,
+        "range": "Near",
+        "cost": 30,
+        "features": [
+          "Heavy",
+          "Pointed",
+          "Edged",
+          "Hook"
+        ]
+      },
+      {
+        "id": "weapon_trident",
+        "name": "Trident",
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 1,
+        "range": "Near",
+        "cost": 6,
+        "features": [
+          "Pointed",
+          "Hook"
+        ]
+      }
+    ],
+    "ranged": [
+      {
+        "id": "weapon_rock",
+        "name": "Rock",
+        "grip": "1H",
+        "bonus": 0,
+        "damage": 1,
+        "range": "Short",
+        "cost": 0,
+        "features": [
+          "Light"
+        ]
+      },
+      {
+        "id": "weapon_throwing_knife",
+        "name": "Throwing Knife",
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 1,
+        "range": "Short",
+        "cost": 1,
+        "features": [
+          "Light"
+        ]
+      },
+      {
+        "id": "weapon_throwing_axe",
+        "name": "Throwing Axe",
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 2,
+        "range": "Short",
+        "cost": 2,
+        "features": []
+      },
+      {
+        "id": "weapon_throwing_spear",
+        "name": "Throwing Spear",
+        "grip": "1H",
+        "bonus": 2,
+        "damage": 1,
+        "range": "Short",
+        "cost": 3,
+        "features": []
+      },
+      {
+        "id": "weapon_sling",
+        "name": "Sling",
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 1,
+        "range": "Short",
+        "cost": 1,
+        "features": [
+          "Light"
+        ]
+      },
+      {
+        "id": "weapon_short_bow",
+        "name": "Short Bow",
+        "grip": "2H",
+        "bonus": 2,
+        "damage": 1,
+        "range": "Short",
+        "cost": 6,
+        "features": [
+          "Light"
+        ]
+      },
+      {
+        "id": "weapon_longbow",
+        "name": "Longbow",
+        "grip": "2H",
+        "bonus": 2,
+        "damage": 1,
+        "range": "Long",
+        "cost": 12,
+        "features": []
+      },
+      {
+        "id": "weapon_light_crossbow",
+        "name": "Light Crossbow",
+        "grip": "2H",
+        "bonus": 1,
+        "damage": 2,
+        "range": "Long",
+        "cost": 24,
+        "features": [
+          "Loading is a slow action."
+        ]
+      },
+      {
+        "id": "weapon_heavy_crossbow",
+        "name": "Heavy Crossbow",
+        "grip": "2H",
+        "bonus": 1,
+        "damage": 3,
+        "range": "Long",
+        "cost": 40,
+        "features": [
+          "Heavy",
+          "Loading is a slow action."
+        ]
+      }
+    ]
+  },
+  "armor": [
+    {
+      "id": "armor_leather",
+      "name": "Leather",
+      "armorRating": 2,
+      "cost": 3,
+      "bodyPart": "Body",
+      "features": [
+        "Light"
+      ]
+    },
+    {
+      "id": "armor_studded_leather",
+      "name": "Studded Leather",
+      "armorRating": 3,
+      "cost": 5,
+      "bodyPart": "Body",
+      "features": []
+    },
+    {
+      "id": "armor_chainmail",
+      "name": "Chainmail",
+      "armorRating": 6,
+      "cost": 24,
+      "bodyPart": "Body",
+      "features": [
+        "Armor Rating 3 against arrows and Stabs"
+      ]
+    },
+    {
+      "id": "armor_plate_armor",
+      "name": "Plate Armor",
+      "armorRating": 8,
+      "cost": 80,
+      "bodyPart": "Body",
+      "features": [
+        "Heavy",
+        "Modifies Move by -2"
+      ]
+    },
+    {
+      "id": "armor_studded_leather_cap",
+      "name": "Studded Leather Cap",
+      "armorRating": 1,
+      "cost": 2,
+      "bodyPart": "Head",
+      "features": [
+        "Light"
+      ]
+    },
+    {
+      "id": "armor_open_helmet",
+      "name": "Open Helmet",
+      "armorRating": 2,
+      "cost": 8,
+      "bodyPart": "Head",
+      "features": [
+        "Light"
+      ]
+    },
+    {
+      "id": "armor_closed_helmet",
+      "name": "Closed Helmet",
+      "armorRating": 3,
+      "cost": 18,
+      "bodyPart": "Head",
+      "features": []
+    },
+    {
+      "id": "armor_great_helm",
+      "name": "Great Helm",
+      "armorRating": 4,
+      "cost": 30,
+      "bodyPart": "Head",
+      "features": [
+        "Modifies Scout by -2"
+      ]
+    }
+  ],
+  "shields": [
+    {
+      "id": "shield_small",
+      "name": "Small Shield",
+      "bonus": 1,
+      "damage": 0,
+      "range": "Arm's Length",
+      "cost": 6,
+      "features": [
+        "Light"
+      ]
+    },
+    {
+      "id": "shield_large",
+      "name": "Large Shield",
+      "bonus": 2,
+      "damage": 0,
+      "range": "Arm's Length",
+      "cost": 15,
+      "features": []
+    }
+  ],
+  "conditions": [
+    {
+      "id": "condition_hungry",
+      "name": "Hungry",
+      "effects": [
+        "Cannot recover Strength except through magic",
+        "Suffer 1 point of damage to Strength per week",
+        "If Strength is Broken while HUNGRY, die after another week without food"
+      ]
+    },
+    {
+      "id": "condition_thirsty",
+      "name": "Thirsty",
+      "effects": [
+        "Cannot recover any attributes except through magic",
+        "Take 1 point of damage to both Strength and Agility every day",
+        "If Strength or Agility is Broken while THIRSTY, die after another day without water"
+      ]
+    },
+    {
+      "id": "condition_sleepy",
+      "name": "Sleepy",
+      "effects": [
+        "Cannot recover Wits except through magic",
+        "Take 1 point of damage to your Wits each day",
+        "If Wits is Broken while SLEEPY, you must sleep for at least one Quarter Day to get back up"
+      ]
+    },
+    {
+      "id": "condition_cold",
+      "name": "Cold",
+      "effects": [
+        "Immediately take 1 point of damage to both Strength and Wits",
+        "Cannot recover Strength or Wits",
+        "If Strength is Broken while COLD, die the next time you have to roll"
+      ]
+    }
+  ]
+}

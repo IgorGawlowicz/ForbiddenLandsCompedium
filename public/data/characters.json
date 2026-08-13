@@ -1,0 +1,664 @@
+{
+  "kins": [
+    {
+      "id": "kin_human",
+      "name": "Human",
+      "description": "Humans came to Ravenland as intruders. Your ancestors fought against the elves, dwarves, and orcs in the armies from Alderland. When the Blood Mist fell, your ancestors were forced to huddle together for ten generations. But now the Mist has lifted, and the world has opened up again.",
+      "keyAttribute": "empathy",
+      "kinTalent": "Adaptive",
+      "typicalProfessions": [
+        "Druid",
+        "Fighter",
+        "Hunter",
+        "Minstrel",
+        "Peddler",
+        "Rider",
+        "Rogue",
+        "Sorcerer"
+      ],
+      "typicalFemaleNames": [
+        "Garmelda",
+        "Halinde",
+        "Nirmena",
+        "Sindia",
+        "Talene"
+      ],
+      "typicalMaleNames": [
+        "Brynde",
+        "Hardar",
+        "Orovald",
+        "Pasinder",
+        "Vergevil"
+      ],
+      "ageRanges": {
+        "young": "16-25",
+        "adult": "26-50",
+        "old": "51+"
+      }
+    },
+    {
+      "id": "kin_elf",
+      "name": "Elf",
+      "description": "At the dawn of time, you fell like a rain of glimmering rubies, scattered across the land by the Red Wanderer of the Heavens. Your task was to cover the barren land in life. You clothed yourself in flesh and brought plants from the ground. Ravenland is your heritage. The despicable ones have stolen it and befouled it. You will cleanse it.",
+      "keyAttribute": "agility",
+      "kinTalent": "Inner Peace",
+      "typicalProfessions": [
+        "Druid",
+        "Minstrel",
+        "Hunter"
+      ],
+      "typicalFemaleNames": [
+        "Bleinella",
+        "Erimi",
+        "Kriblenda",
+        "Simene",
+        "Vorovallia"
+      ],
+      "typicalMaleNames": [
+        "Dorm",
+        "Harakrond",
+        "Orgodan",
+        "Radnar",
+        "Vergello"
+      ],
+      "ageRanges": {
+        "young": "16-30",
+        "adult": "31-100",
+        "old": "101+"
+      }
+    },
+    {
+      "id": "kin_halfelf",
+      "name": "Half-Elf",
+      "description": "You are the best of two kin. Your elven ancestors taught you the ways of magic, granted you wisdom and long life. Your human ancestors gave you vigor. Both your ancestral kin have failed you. The half-elves are the crown of creation and you will strike forth to finally mold the world.",
+      "keyAttribute": "wits",
+      "kinTalent": "Psychic Power",
+      "typicalProfessions": [
+        "Druid",
+        "Rogue",
+        "Sorcerer"
+      ],
+      "typicalFemaleNames": [
+        "Hivena",
+        "Holerva",
+        "Korena",
+        "Sonilia",
+        "Trimellia"
+      ],
+      "typicalMaleNames": [
+        "Gaverin",
+        "Galivan",
+        "Horderan",
+        "Jyrman",
+        "Sandarme"
+      ],
+      "ageRanges": {
+        "young": "16-30",
+        "adult": "31-100",
+        "old": "101+"
+      }
+    },
+    {
+      "id": "kin_dwarf",
+      "name": "Dwarf",
+      "description": "In the beginning, the god Huge gave your ancestors a small pebble and the task of building a world around it. They stoked their forges and sang their stone songs. The humans interrupted your holy task of building the world. You chase the vermin with weapon in hand, and the work continues.",
+      "keyAttribute": "strength",
+      "kinTalent": "True Grit",
+      "typicalProfessions": [
+        "Fighter",
+        "Minstrel",
+        "Peddler"
+      ],
+      "typicalFemaleNames": [
+        "Hamhelds",
+        "Hilleva",
+        "Skorinda",
+        "Torbenia",
+        "Trindi"
+      ],
+      "typicalMaleNames": [
+        "Bodlo",
+        "Gandeman",
+        "Hargamar",
+        "Tyrgar",
+        "Wulfred"
+      ],
+      "ageRanges": {
+        "young": "20-40",
+        "adult": "41-80",
+        "old": "81+"
+      }
+    },
+    {
+      "id": "kin_halfling",
+      "name": "Halfling",
+      "description": "Everyone is happy and tubby in your family. You can't stand it anymore. You're going out into the world and never coming back again. You want blood on your knife and gold in your purse, to eat dangerously spicy food and see streets that no one cares to sweep.",
+      "keyAttribute": "empathy",
+      "kinTalent": "Hard to Catch",
+      "typicalProfessions": [
+        "Minstrel",
+        "Peddler",
+        "Rogue"
+      ],
+      "typicalFemaleNames": [
+        "Dondella",
+        "Giling",
+        "Lylla",
+        "Mollia",
+        "Sanarsi"
+      ],
+      "typicalMaleNames": [
+        "Arland",
+        "Brollo",
+        "Hender",
+        "Horgeman",
+        "Vilgo"
+      ],
+      "ageRanges": {
+        "young": "16-25",
+        "adult": "26-60",
+        "old": "61+"
+      }
+    },
+    {
+      "id": "kin_wolfkin",
+      "name": "Wolfkin",
+      "description": "Weaklings, all of them. You and your pack live as was intended. You hunt. You howl together. Enough is enough. You are leaving to teach the weaklings how everyone should live. And if someone says that the wolfkin did not roam the first forests, they will feel your claws at their throat.",
+      "keyAttribute": "agility",
+      "kinTalent": "Hunting Instincts",
+      "typicalProfessions": [
+        "Druid",
+        "Fighter",
+        "Hunter"
+      ],
+      "typicalFemaleNames": [
+        "Alani",
+        "Einia",
+        "Gaeta",
+        "Keawa",
+        "Lagini"
+      ],
+      "typicalMaleNames": [
+        "Alane",
+        "Auhone",
+        "Jabari",
+        "Kekoa",
+        "Naako"
+      ],
+      "ageRanges": {
+        "young": "13-20",
+        "adult": "21-40",
+        "old": "41+"
+      }
+    },
+    {
+      "id": "kin_orc",
+      "name": "Orc",
+      "description": "Elves and dwarves enslaved your ancestors. But when the war came, they needed the courage and strong arms of the orcs. Then they fled when the tide of war turned against them. Now, you are free. You will kill all the humans that have slaughtered your brothers. This is the time of the orcs.",
+      "keyAttribute": "strength",
+      "kinTalent": "Unbreakable",
+      "typicalProfessions": [
+        "Fighter",
+        "Hunter",
+        "Rogue"
+      ],
+      "typicalFemaleNames": [
+        "Gerina",
+        "Hiria",
+        "Okande",
+        "Shala",
+        "Sirsene"
+      ],
+      "typicalMaleNames": [
+        "Archa",
+        "Gol-Garra",
+        "Hrassa",
+        "Hrod",
+        "Nanga"
+      ],
+      "ageRanges": {
+        "young": "13-20",
+        "adult": "21-45",
+        "old": "46+"
+      }
+    },
+    {
+      "id": "kin_goblin",
+      "name": "Goblin",
+      "description": "The elders say you are the dark brothers of the halflings. Like you give a shit! All you know is that you live while the lardbags don't even try. The world's out there, swollen with smells and flavor and silver and thrills. You'll be taking off into the dark.",
+      "keyAttribute": "agility",
+      "kinTalent": "Sneaky",
+      "typicalProfessions": [
+        "Hunter",
+        "Rider",
+        "Rogue"
+      ],
+      "typicalFemaleNames": [
+        "Hargia",
+        "Solga",
+        "Someria",
+        "Chilia",
+        "Velatula"
+      ],
+      "typicalMaleNames": [
+        "Gormer",
+        "Groms",
+        "Hemdan",
+        "Hulmar",
+        "Nissel"
+      ],
+      "ageRanges": {
+        "young": "16-25",
+        "adult": "26-60",
+        "old": "61+"
+      }
+    }
+  ],
+  "professions": [
+    {
+      "id": "prof_druid",
+      "name": "Druid",
+      "description": "Ever since the god Clay shaped the world, you and your kin have been tasked with safeguarding nature. You maintain the balance of the world. Your hand can be gentle or cruel, depending on what the situation requires. You hold the forces of nature in your hands.",
+      "keyAttribute": "wits",
+      "skills": [
+        "Endurance",
+        "Survival",
+        "Insight",
+        "Healing",
+        "Animal Handling"
+      ],
+      "typicalNicknames": [
+        "Windwalker",
+        "Raven Claw",
+        "Wood Dweller"
+      ],
+      "prideOptions": [
+        "You are nobler than other people and the gods love you more.",
+        "You sense unnatural phenomena before anyone else.",
+        "Demons instinctively fear you."
+      ],
+      "darkSecretOptions": [
+        "You enjoy wallowing in the mud and to live off what others would never eat.",
+        "As everyone and everything are part of Clay's creation, you lack respect for other's property.",
+        "You are a moralizing know-it-all who thinks you always know the will of the gods."
+      ],
+      "gear": "Staff or knife, one item of your choice from trade goods, D6 Silver",
+      "resourceDice": {
+        "food": "D8",
+        "water": "D8"
+      },
+      "talentOptions": [
+        "Path of Healing",
+        "Path of Shifting Shapes",
+        "Path of Sight"
+      ]
+    },
+    {
+      "id": "prof_fighter",
+      "name": "Fighter",
+      "description": "You have followed the way of the sword as long as you can remember. Wiped the blood of countless enemies from your blade. Felt many wounds heal into ugly scars on your body. You fear battle, yet you yearn for it. The battle is your life.",
+      "keyAttribute": "strength",
+      "skills": [
+        "Might",
+        "Endurance",
+        "Melee",
+        "Crafting",
+        "Move"
+      ],
+      "typicalNicknames": [
+        "Gravemaker",
+        "Grimjaw",
+        "Ironboot"
+      ],
+      "prideOptions": [
+        "You never back away from a fight.",
+        "You can endure any injury.",
+        "You never betray your friends."
+      ],
+      "darkSecretOptions": [
+        "You sometimes take to the bottle to chase away the memories of all those you have killed.",
+        "Secretly you enjoy inflicting pain and injury on others.",
+        "Once, you killed a Rust Brother, and you are now wanted by them."
+      ],
+      "gear": "A one-handed weapon of your choice, studded leather armor, one item of your choice from trade goods, D6 Silver",
+      "resourceDice": {
+        "food": "D8",
+        "water": "D6"
+      },
+      "talentOptions": [
+        "Path of the Blade",
+        "Path of the Enemy",
+        "Path of the Shield"
+      ]
+    },
+    {
+      "id": "prof_hunter",
+      "name": "Hunter",
+      "description": "The wild lands are your home. In the forests and the mountains, on the open plains and by the winding rivers — that's where you find inner peace. You know how to move unseen and unheard, and to kill effectively if you need to.",
+      "keyAttribute": "agility",
+      "skills": [
+        "Stealth",
+        "Move",
+        "Marksmanship",
+        "Scouting",
+        "Survival"
+      ],
+      "typicalNicknames": [
+        "Wolfkiller",
+        "Pathfinder",
+        "Red Fox"
+      ],
+      "prideOptions": [
+        "You can survive alone in the wilds for weeks.",
+        "Your arrow always hits its mark.",
+        "The animals of the forests are your friends and do you no harm."
+      ],
+      "darkSecretOptions": [
+        "You feel uncomfortable among other people and prefer to be alone.",
+        "The old wound from the claw of a demonic beast never fully healed.",
+        "Once, you left a wounded friend to die in the woods to save yourself."
+      ],
+      "gear": "Bow or sling, two items of your choice from trade goods, D6 Silver",
+      "resourceDice": {
+        "food": "D8",
+        "water": "D8",
+        "arrows": "D10"
+      },
+      "talentOptions": [
+        "Path of the Arrow",
+        "Path of the Beast",
+        "Path of the Forest"
+      ]
+    },
+    {
+      "id": "prof_minstrel",
+      "name": "Minstrel",
+      "description": "When the road is long, when the wind is fierce or the night is black, everyone needs a light in the darkness. Whether through song, poetry or prose, it's your job to spread a little hope and warmth by the campfire. You have the ability to chase away despair.",
+      "keyAttribute": "empathy",
+      "skills": [
+        "Lore",
+        "Insight",
+        "Manipulation",
+        "Performance",
+        "Healing"
+      ],
+      "typicalNicknames": [
+        "Silvertongue",
+        "Beguiler",
+        "Madrigal"
+      ],
+      "prideOptions": [
+        "Your songs can bring warmth to the coldest of hearts.",
+        "You remember all the tales and legends of the Forbidden Lands.",
+        "Your friends trust you with their lives."
+      ],
+      "darkSecretOptions": [
+        "You are haunted by doubt and don't believe in the songs you sing.",
+        "You are secretly deeply in love with an NPC or another PC.",
+        "You once served the Rust Brothers as their jester, but managed to escape."
+      ],
+      "gear": "Lute or flute, knife, one item of your choice from trade goods, D8 Silver",
+      "resourceDice": {
+        "food": "D8",
+        "water": "D6"
+      },
+      "talentOptions": [
+        "Path of the Hymn",
+        "Path of the Song",
+        "Path of the Warcry"
+      ]
+    },
+    {
+      "id": "prof_peddler",
+      "name": "Peddler",
+      "description": "Bargaining, buying for little and selling for more, turning two silvers into three, has always been your way to survive. Now the mist has lifted, and the Forbidden Lands and its treasures are yours for the taking or buying, then selling to the highest bidder.",
+      "keyAttribute": "empathy",
+      "skills": [
+        "Crafting",
+        "Sleight of Hand",
+        "Scouting",
+        "Insight",
+        "Manipulation"
+      ],
+      "typicalNicknames": [
+        "Goldtooth",
+        "Silversmile",
+        "The Honest"
+      ],
+      "prideOptions": [
+        "You have honest eyes.",
+        "You can make anyone trust you.",
+        "When you catch the scent of gold, nothing can stop your pursuit of it."
+      ],
+      "darkSecretOptions": [
+        "You owe silver to a powerful individual. A lot of silver.",
+        "You conned a Rust Brother and now they are bent on revenge.",
+        "You don't trust anyone and think they all want to take your silver."
+      ],
+      "gear": "Knife, three items of your choice from trade goods, D12 Silver",
+      "resourceDice": {
+        "food": "D8",
+        "water": "D3"
+      },
+      "talentOptions": [
+        "Path of Gold",
+        "Path of Lies",
+        "Path of Many Things"
+      ]
+    },
+    {
+      "id": "prof_rider",
+      "name": "Rider",
+      "description": "The legends say that the animals in ancient time mocked the humans for having only two legs. For that reason, your ancestors allied themselves with the horses on the great plains. Now, you have six legs together and hands to wield spear and bow.",
+      "keyAttribute": "agility",
+      "skills": [
+        "Endurance",
+        "Melee",
+        "Marksmanship",
+        "Survival",
+        "Animal Handling"
+      ],
+      "typicalNicknames": [
+        "Spearhawk",
+        "Black Mane",
+        "Windrider"
+      ],
+      "prideOptions": [
+        "Aslenians are nobler than other people.",
+        "On your horse, you are faster than the wind.",
+        "Horse or no horse, you never lose your balance."
+      ],
+      "darkSecretOptions": [
+        "You enjoy setting things on fire — ostensibly in the name of the god Horn, but you like it, too.",
+        "Your horse is more important to you than any human. Others cannot understand your bond.",
+        "You panic in closed and cramped chambers."
+      ],
+      "gear": "A riding horse, spear or handaxe, short bow or sling, one item of your choice from trade goods, D6 Silver",
+      "resourceDice": {
+        "food": "D8",
+        "water": "D8",
+        "arrows": "D10"
+      },
+      "talentOptions": [
+        "Path of the Companion",
+        "Path of the Knight",
+        "Path of the Plains"
+      ]
+    },
+    {
+      "id": "prof_rogue",
+      "name": "Rogue",
+      "description": "No one will ever give you what you wish for. To get what you want, you will have to take it for yourself. This is a lesson that you learned at a young age. Now, as an adventurer, your expertise in the arts of moving silently in the shadows has become highly sought after.",
+      "keyAttribute": "agility",
+      "skills": [
+        "Melee",
+        "Stealth",
+        "Sleight of Hand",
+        "Move",
+        "Manipulation"
+      ],
+      "typicalNicknames": [
+        "Half-Finger",
+        "Redeye",
+        "The Rat"
+      ],
+      "prideOptions": [
+        "No one has a softer step than you.",
+        "You only steal from those who deserve it.",
+        "No one can catch you."
+      ],
+      "darkSecretOptions": [
+        "You compulsively steal valuables you catch sight of.",
+        "Once, you stole something valuable from a Rust Brother and now they seek revenge.",
+        "Your purse is often empty, for you spend silver as swiftly as you obtain it."
+      ],
+      "gear": "Dagger, two items of your choice from trade goods, D10 Silver",
+      "resourceDice": {
+        "food": "D6",
+        "water": "D6"
+      },
+      "talentOptions": [
+        "Path of the Face",
+        "Path of the Killer",
+        "Path of Poison"
+      ]
+    },
+    {
+      "id": "prof_sorcerer",
+      "name": "Sorcerer",
+      "description": "Let them stare at you in fear and disgust. Let them shy away from you, afraid that your dark arts will infect them. They fear you, but they need you. Who else can force nature itself to bend to their will? You have seen what is beyond the veils of the world.",
+      "keyAttribute": "wits",
+      "skills": [
+        "Crafting",
+        "Sleight of Hand",
+        "Lore",
+        "Insight",
+        "Manipulation"
+      ],
+      "typicalNicknames": [
+        "Rootheart",
+        "Greycape",
+        "The Wise"
+      ],
+      "prideOptions": [
+        "Nothing scares you, as you have seen the world behind the veil.",
+        "Whoever threatens you will die a painful death.",
+        "You have read many books and you know the ways of the world."
+      ],
+      "darkSecretOptions": [
+        "You are haunted by visions of the world behind the veil.",
+        "Your yearning for more magical power is stronger than anything else.",
+        "Zygofer the Spellbinder haunts you in your dreams and makes you obey him."
+      ],
+      "gear": "Staff or knife, one item of your choice from trade goods, D8 Silver",
+      "resourceDice": {
+        "food": "D6",
+        "water": "D8"
+      },
+      "talentOptions": [
+        "Path of Blood",
+        "Path of Death",
+        "Path of Signs",
+        "Path of Stone"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "skill_might",
+      "name": "Might",
+      "attribute": "strength",
+      "description": "You use MIGHT to lift, pull, push, or hold tight to something. If your roll succeeds, you perform this feat of strength."
+    },
+    {
+      "id": "skill_endurance",
+      "name": "Endurance",
+      "attribute": "strength",
+      "description": "When the road is long and hard, when your legs can't carry you any longer, roll for ENDURANCE. Roll for this skill when you travel in extreme weather or when you are forced to suffer bitter cold."
+    },
+    {
+      "id": "skill_melee",
+      "name": "Melee",
+      "attribute": "strength",
+      "description": "To be able to defend yourself with weapon in hand is important to all adventurers. Roll MELEE when you attack or parry in close combat. If the roll succeeds, you hit your adversary and do Weapon Damage."
+    },
+    {
+      "id": "skill_crafting",
+      "name": "Crafting",
+      "attribute": "strength",
+      "description": "You often have to make your own gear in the Forbidden Lands, and repair it if it breaks. To do so requires the CRAFTING skill."
+    },
+    {
+      "id": "skill_stealth",
+      "name": "Stealth",
+      "attribute": "agility",
+      "description": "It is often wise to avoid combat and sneak past the enemy instead. Roll an opposed roll with your STEALTH skill against your adversary's SCOUT."
+    },
+    {
+      "id": "skill_sleight_of_hand",
+      "name": "Sleight of Hand",
+      "attribute": "agility",
+      "description": "When you are trying to steal the queen's jewel unnoticed, pick a lock, or perform any other action that requires fine motor skills, you roll SLEIGHT OF HAND."
+    },
+    {
+      "id": "skill_move",
+      "name": "Move",
+      "attribute": "agility",
+      "description": "When you are going to jump, climb, move fast, or perform any other action that requires speed or motor control, you roll MOVE. You can also use MOVE to duck in close combat and run away from conflict."
+    },
+    {
+      "id": "skill_marksmanship",
+      "name": "Marksmanship",
+      "attribute": "agility",
+      "description": "Using a bow and arrow, sling, or a simple rock, you can stop enemies at a distance. Roll MARKSMANSHIP when you throw or fire a weapon at an enemy at a distance."
+    },
+    {
+      "id": "skill_scouting",
+      "name": "Scouting",
+      "attribute": "wits",
+      "description": "As an adventurer in the Forbidden Lands, you always have to be on your guard. You use your SCOUTING skill to discover anyone sneaking up on you. You can also use this skill when you see something at a distance and want to know more about it."
+    },
+    {
+      "id": "skill_lore",
+      "name": "Lore",
+      "attribute": "wits",
+      "description": "Myths and legends are not just tales to amuse around the campfire. They often contain vital knowledge. Roll for LORE when you want to know more about an adventure site, an important NPC or an artifact."
+    },
+    {
+      "id": "skill_survival",
+      "name": "Survival",
+      "attribute": "wits",
+      "description": "The Forbidden Lands are dangerous ground, where wild beasts roam the land. You can roll SURVIVAL in a number of different situations when you are traveling in the wilderness."
+    },
+    {
+      "id": "skill_insight",
+      "name": "Insight",
+      "attribute": "wits",
+      "description": "Being able to read other people and see through lies and deceit can be an important ability. Roll INSIGHT when someone is trying to MANIPULATE you. You can also use this skill to determine an NPC's state of mind."
+    },
+    {
+      "id": "skill_manipulation",
+      "name": "Manipulation",
+      "attribute": "empathy",
+      "description": "Life in the Forbidden Lands is bloody, but you can often reach your goals without violence, through charm, threats, or sensible reasoning. Make an opposed roll with your MANIPULATION against your adversary's INSIGHT."
+    },
+    {
+      "id": "skill_performance",
+      "name": "Performance",
+      "attribute": "empathy",
+      "description": "Singing and performing are highly valued in the Forbidden Lands. The PERFORMANCE skill can be used to recover Wits or Empathy, or to taunt enemies in combat."
+    },
+    {
+      "id": "skill_healing",
+      "name": "Healing",
+      "attribute": "empathy",
+      "description": "The Forbidden Lands are a dangerous place. The HEALING skill can be used to recover from being Broken, or to save a life after a critical injury."
+    },
+    {
+      "id": "skill_animal_handling",
+      "name": "Animal Handling",
+      "attribute": "empathy",
+      "description": "The ANIMAL HANDLING skill can be used to ride mounts, command tame animals, and tame wild animals. It replaces MOVE when you attempt difficult maneuvers on beastback."
+    }
+  ]
+}

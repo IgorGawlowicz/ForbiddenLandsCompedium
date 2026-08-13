@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "game": "Forbidden Lands",
+  "files": [
+    "metadata.json",
+    "characters.json",
+    "talents.json",
+    "combat.json",
+    "magic.json",
+    "exploration.json",
+    "gear.json",
+    "stronghold.json",
+    "critical-injuries.json",
+    "rules.json"
+  ]
+}

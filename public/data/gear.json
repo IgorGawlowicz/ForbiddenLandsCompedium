@@ -1,0 +1,429 @@
+{
+  "tradeGoods": [
+    {
+      "id": "item_arrows_iron",
+      "name": "Arrows, Iron Head",
+      "price": "12 copper",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1/2 Iron, 1 Wood",
+      "time": "Quarter Day",
+      "talent": "Smith, Bowyer",
+      "tools": "Forge, knife",
+      "effect": "Increases the Arrows Resource Die by one step."
+    },
+    {
+      "id": "item_arrows_wooden",
+      "name": "Arrows, Wooden Head",
+      "price": "6 copper",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1 Wood",
+      "time": "Quarter Day",
+      "talent": "Bowyer",
+      "tools": "Knife",
+      "effect": "Increases the Arrows Resource Die by one step."
+    },
+    {
+      "id": "item_quiver",
+      "name": "Quiver",
+      "price": "8 copper",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1/2 Leather",
+      "time": "Quarter Day",
+      "talent": "Tailor",
+      "tools": "Knife"
+    },
+    {
+      "id": "item_grappling_hook",
+      "name": "Grappling Hook",
+      "price": "3 silver",
+      "supply": "Uncommon",
+      "weight": "Normal",
+      "rawMaterials": "1 Iron",
+      "time": "Quarter Day",
+      "talent": "Smith",
+      "tools": "Forge",
+      "effect": "Gear Bonus +1 when climbing."
+    },
+    {
+      "id": "item_rope",
+      "name": "Rope, 10 Meters",
+      "price": "2 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1 Cloth",
+      "time": "Quarter Day",
+      "talent": "Tailor",
+      "tools": "Knife",
+      "effect": "Gear Bonus +1 when climbing."
+    },
+    {
+      "id": "item_candle",
+      "name": "Tallow Candle",
+      "price": "6 copper",
+      "supply": "Common",
+      "weight": "Tiny",
+      "rawMaterials": "1/10 Cloth, 1/4 Tallow",
+      "time": "Quarter Day",
+      "tools": "Fire",
+      "effect": "Illuminates within Arm's Length for a Quarter Day."
+    },
+    {
+      "id": "item_oil_lamp",
+      "name": "Oil Lamp",
+      "price": "5 copper",
+      "supply": "Common",
+      "weight": "Light",
+      "rawMaterials": "1 Stone",
+      "time": "One Day",
+      "tools": "Fire",
+      "effect": "Illuminates within Near range. Requires lamp oil."
+    },
+    {
+      "id": "item_lantern",
+      "name": "Lantern",
+      "price": "2 silver",
+      "supply": "Common",
+      "weight": "Light",
+      "rawMaterials": "1 Iron",
+      "time": "One Day",
+      "talent": "Smith",
+      "tools": "Forge",
+      "effect": "Illuminates within Near range. Requires lamp oil."
+    },
+    {
+      "id": "item_torches",
+      "name": "Torches",
+      "price": "5 copper",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1 Wood",
+      "time": "Quarter Day",
+      "tools": "Knife or axe",
+      "effect": "Increases the Torches Resource Die one step. Illuminates within Near range. Roll the Resource Die each Turn."
+    },
+    {
+      "id": "item_sack",
+      "name": "Sack",
+      "price": "8 copper",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1 Cloth",
+      "time": "Quarter Day",
+      "talent": "Tailor",
+      "tools": "Knife"
+    },
+    {
+      "id": "item_backpack",
+      "name": "Backpack",
+      "price": "4 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "2 Cloth",
+      "time": "Quarter Day",
+      "talent": "Tailor",
+      "tools": "Knife"
+    },
+    {
+      "id": "item_waterskin",
+      "name": "Waterskin",
+      "price": "3 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1 Leather",
+      "time": "Quarter Day",
+      "talent": "Tanner",
+      "tools": "Needle and thread",
+      "effect": "Needed to carry Water."
+    },
+    {
+      "id": "item_bandages",
+      "name": "Bandages",
+      "price": "6 copper",
+      "supply": "Common",
+      "weight": "Light",
+      "rawMaterials": "1/2 Cloth",
+      "time": "Quarter Day",
+      "talent": "Tailor",
+      "tools": "Knife",
+      "effect": "Gear Bonus +1 to Healing."
+    },
+    {
+      "id": "item_lamp_oil",
+      "name": "Lamp Oil",
+      "price": "2 copper",
+      "supply": "Common",
+      "weight": "Light",
+      "rawMaterials": "1/4 Tallow",
+      "time": "Quarter Day",
+      "talent": "Tanner",
+      "tools": "Fire",
+      "effect": "Lasts a Quarter Day."
+    },
+    {
+      "id": "item_ink_quill",
+      "name": "Ink and Quill",
+      "price": "2 silver",
+      "supply": "Uncommon",
+      "weight": "Tiny",
+      "rawMaterials": "Feather, 1/10 Iron",
+      "time": "Quarter Day",
+      "talent": "Tanner",
+      "tools": "Knife, fire",
+      "effect": "Can be used to write down spells."
+    },
+    {
+      "id": "item_parchment",
+      "name": "Parchment",
+      "price": "6 copper",
+      "supply": "Uncommon",
+      "weight": "Tiny",
+      "rawMaterials": "1/4 Leather",
+      "time": "Quarter Day",
+      "talent": "Tanner",
+      "tools": "Knife",
+      "effect": "Can be used to write down spells."
+    },
+    {
+      "id": "item_blanket",
+      "name": "Blanket",
+      "price": "7 copper",
+      "supply": "Common",
+      "weight": "Light",
+      "rawMaterials": "1/2 Cloth",
+      "time": "Quarter Day",
+      "talent": "Tailor",
+      "tools": "Knife",
+      "effect": "Gear Bonus +1 against cold."
+    },
+    {
+      "id": "item_sleeping_fur",
+      "name": "Sleeping Fur",
+      "price": "3 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "2 Pelt",
+      "time": "Quarter Day",
+      "talent": "Tanner",
+      "tools": "Knife",
+      "effect": "Gear Bonus +2 against cold."
+    }
+  ],
+  "meleeWeapons": [
+    {
+      "id": "gear_knife",
+      "name": "Knife",
+      "price": "1 silver",
+      "supply": "Common",
+      "weight": "Light",
+      "rawMaterials": "1/2 Iron, 1/2 Wood",
+      "time": "Quarter Day",
+      "talent": "Smith",
+      "tools": "Forge"
+    },
+    {
+      "id": "gear_dagger",
+      "name": "Dagger",
+      "price": "2 silver",
+      "supply": "Common",
+      "weight": "Light",
+      "rawMaterials": "1/2 Iron, 1/2 Leather",
+      "time": "One Day",
+      "talent": "Smith",
+      "tools": "Forge"
+    },
+    {
+      "id": "gear_falchion",
+      "name": "Falchion",
+      "price": "4 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1 Iron, 1/2 Leather",
+      "time": "One Day",
+      "talent": "Smith",
+      "tools": "Forge"
+    },
+    {
+      "id": "gear_shortsword",
+      "name": "Shortsword",
+      "price": "6 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1 Iron, 1/2 Leather",
+      "time": "Two Days",
+      "talent": "Smith",
+      "tools": "Forge"
+    },
+    {
+      "id": "gear_broadsword",
+      "name": "Broadsword",
+      "price": "10 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "2 Iron, 1/2 Leather",
+      "time": "One Week",
+      "talent": "Smith",
+      "tools": "Forge"
+    },
+    {
+      "id": "gear_longsword",
+      "name": "Longsword",
+      "price": "18 silver",
+      "supply": "Uncommon",
+      "weight": "Heavy",
+      "rawMaterials": "3 Iron, 1/2 Leather",
+      "time": "One Week",
+      "talent": "Smith",
+      "tools": "Forge"
+    },
+    {
+      "id": "gear_two_handed_sword",
+      "name": "Two-Handed Sword",
+      "price": "4 gold",
+      "supply": "Rare",
+      "weight": "Heavy",
+      "rawMaterials": "4 Iron, 1 Leather",
+      "time": "Two Weeks",
+      "talent": "Smith",
+      "tools": "Forge"
+    }
+  ],
+  "rangedWeapons": [
+    {
+      "id": "gear_throwing_knife",
+      "name": "Throwing Knife",
+      "price": "1 silver",
+      "supply": "Common",
+      "weight": "Light",
+      "rawMaterials": "1/2 Iron, 1/2 Wood",
+      "time": "Quarter Day",
+      "talent": "Smith",
+      "tools": "Forge"
+    },
+    {
+      "id": "gear_throwing_axe",
+      "name": "Throwing Axe",
+      "price": "2 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1/2 Iron, 1 Wood",
+      "time": "Quarter Day",
+      "talent": "Smith",
+      "tools": "Forge"
+    },
+    {
+      "id": "gear_throwing_spear",
+      "name": "Throwing Spear",
+      "price": "2 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1/2 Iron, 1 Wood",
+      "time": "Quarter Day",
+      "talent": "Smith",
+      "tools": "Forge"
+    },
+    {
+      "id": "gear_sling",
+      "name": "Sling",
+      "price": "1 silver",
+      "supply": "Common",
+      "weight": "Light",
+      "rawMaterials": "1/2 Leather",
+      "time": "Quarter Day",
+      "talent": "Bowyer",
+      "tools": "Knife"
+    },
+    {
+      "id": "gear_short_bow",
+      "name": "Short Bow",
+      "price": "6 silver",
+      "supply": "Common",
+      "weight": "Light",
+      "rawMaterials": "1 Wood, 1/4 Leather",
+      "time": "One Day",
+      "talent": "Bowyer",
+      "tools": "Knife"
+    },
+    {
+      "id": "gear_longbow",
+      "name": "Longbow",
+      "price": "12 silver",
+      "supply": "Uncommon",
+      "weight": "Normal",
+      "rawMaterials": "2 Wood, 1/4 Leather",
+      "time": "Two Days",
+      "talent": "Bowyer",
+      "tools": "Knife"
+    },
+    {
+      "id": "gear_light_crossbow",
+      "name": "Light Crossbow",
+      "price": "24 silver",
+      "supply": "Uncommon",
+      "weight": "Normal",
+      "rawMaterials": "1/2 Iron, 1 Wood, 1 Leather",
+      "time": "One Week",
+      "talent": "Smith, Bowyer",
+      "tools": "Forge"
+    },
+    {
+      "id": "gear_heavy_crossbow",
+      "name": "Heavy Crossbow",
+      "price": "4 gold",
+      "supply": "Rare",
+      "weight": "Heavy",
+      "rawMaterials": "1 Iron, 2 Wood, 1 Leather",
+      "time": "Two Weeks",
+      "talent": "Smith, Bowyer",
+      "tools": "Forge"
+    }
+  ],
+  "armorItems": [
+    {
+      "id": "gear_small_shield",
+      "name": "Small Shield",
+      "price": "6 silver",
+      "supply": "Common",
+      "weight": "Light",
+      "rawMaterials": "1/2 Iron, 1/2 Wood, 1 Leather",
+      "time": "Quarter Day",
+      "talent": "Smith, Tanner",
+      "tools": "Forge"
+    },
+    {
+      "id": "gear_large_shield",
+      "name": "Large Shield",
+      "price": "15 silver",
+      "supply": "Uncommon",
+      "weight": "Normal",
+      "rawMaterials": "1 Iron, 1 Wood, 2 Leather",
+      "time": "One Day",
+      "talent": "Smith, Tanner",
+      "tools": "Forge"
+    },
+    {
+      "id": "gear_leather_armor",
+      "name": "Leather",
+      "price": "4 silver",
+      "supply": "Common",
+      "weight": "Light",
+      "rawMaterials": "2 Leather",
+      "time": "One Day",
+      "talent": "Tanner",
+      "tools": "Knife, needle and thread"
+    },
+    {
+      "id": "gear_studded_leather",
+      "name": "Studded Leather",
+      "price": "6 silver",
+      "supply": "Uncommon",
+      "weight": "Normal",
+      "rawMaterials": "1/2 Iron, 2 Leather",
+      "time": "Two Days",
+      "talent": "Smith, Tanner",
+      "tools": "Forge, knife, needle and thread"
+    }
+  ]
+}

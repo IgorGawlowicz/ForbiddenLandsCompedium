@@ -1,0 +1,1366 @@
+{
+  "kinTalents": [
+    {
+      "id": "talent_adaptive",
+      "name": "Adaptive",
+      "kin": "Human",
+      "description": "Humans are new to the Forbidden Lands and are seen as intruders by the other kin. But no other kin can adapt to new situations and living conditions the way the humans can.",
+      "effect": "If you spend a Willpower Point when you are about to roll for a skill, you can roll for any skill of your choice to achieve the same result. You must be able to motivate how you use the chosen skill."
+    },
+    {
+      "id": "talent_inner_peace",
+      "name": "Inner Peace",
+      "kin": "Elf",
+      "description": "Elves have a connection to the inner nature of their own, far beyond that of any of the other kin. Their immortality makes them less susceptible to the trials of the world.",
+      "effect": "By spending a Willpower Point, you can enter a state of deep meditation. This lasts for a Quarter Day during which you must remain undisturbed. When you emerge, you have healed all damage to all attributes as well as any critical injuries."
+    },
+    {
+      "id": "talent_psychic_power",
+      "name": "Psychic Power",
+      "kin": "Half-Elf",
+      "description": "The dual heritage of the half-elves makes them particularly suited to channel their force of will to achieve feats beyond the natural.",
+      "effect": "Every time you spend one or more Willpower Points to activate a talent or cast a spell, the first WP count as two. If you spend two WP it counts as three, and so on. This also increases the risk of magic mishaps."
+    },
+    {
+      "id": "talent_true_grit",
+      "name": "True Grit",
+      "kin": "Dwarf",
+      "description": "Dwarves are far more stubborn than others, and can fight on when other kin have no strength left.",
+      "effect": "You can push a dice roll multiple times by spending Willpower Points. Every point spent allows you to push the roll one more time."
+    },
+    {
+      "id": "talent_hard_to_catch",
+      "name": "Hard to Catch",
+      "kin": "Halfling",
+      "description": "Halflings are notoriously hard to get a grip on, and they can easily evade even the most tenacious of pursuers.",
+      "effect": "You can spend Willpower Points in combat to avoid being hit by physical attacks. Every WP spent eliminates one 3 the attacker rolls."
+    },
+    {
+      "id": "talent_hunting_instincts",
+      "name": "Hunting Instincts",
+      "kin": "Wolfkin",
+      "description": "The wolfkin have a powerful sense of smell and can track their prey for days once they have caught their scent.",
+      "effect": "You can spend Willpower Points to designate a person or creature as your prey. The number of WP spent equals the number of days you can follow the scent. In combat, all your attacks against your prey get a +1 bonus per WP spent."
+    },
+    {
+      "id": "talent_unbreakable",
+      "name": "Unbreakable",
+      "kin": "Orc",
+      "description": "The orcs were created to serve. Their bodies are strong, and they are very resilient when it comes to pain and punishment.",
+      "effect": "When you are Broken by any kind of damage, you can spend Willpower Points to immediately get back on your feet. For every point you spend, you recover 1 point of the Broken attribute."
+    },
+    {
+      "id": "talent_sneaky",
+      "name": "Sneaky",
+      "kin": "Goblin",
+      "description": "Goblins are often considered sneaky and untrustworthy by other kin, and many do their best to live up to their infamy.",
+      "effect": "When rolling for STEALTH, you can spend Willpower Points which are automatically turned into extra 3. You may even roll first and spend WP after you see how the roll goes."
+    }
+  ],
+  "professionTalents": {
+    "druid": [
+      {
+        "id": "talent_path_healing",
+        "name": "Path of Healing",
+        "description": "Your calling is to use the forces of nature to heal and nurture the injured and the lost souls.",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "You can cast rank 1 spells from the Healing discipline."
+          },
+          {
+            "rank": 2,
+            "effect": "You can cast rank 1 and rank 2 spells from the Healing discipline."
+          },
+          {
+            "rank": 3,
+            "effect": "You can cast rank 1, 2 and 3 spells from the Healing discipline."
+          }
+        ]
+      },
+      {
+        "id": "talent_path_shifting_shapes",
+        "name": "Path of Shifting Shapes",
+        "description": "You are one with the feral creatures of the world and can assume their attributes or even take their form.",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "You can cast rank 1 spells from the Shapeshifting discipline."
+          },
+          {
+            "rank": 2,
+            "effect": "You can cast rank 1 and rank 2 spells from the Shapeshifting discipline."
+          },
+          {
+            "rank": 3,
+            "effect": "You can cast rank 1, 2 and 3 spells from the Shapeshifting discipline."
+          }
+        ]
+      },
+      {
+        "id": "talent_path_sight",
+        "name": "Path of Sight",
+        "description": "You can see beyond sight, and your inner eye can see what has happened and what will happen.",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "You can cast rank 1 spells from the Awareness discipline."
+          },
+          {
+            "rank": 2,
+            "effect": "You can cast rank 1 and rank 2 spells from the Awareness discipline."
+          },
+          {
+            "rank": 3,
+            "effect": "You can cast rank 1, 2 and 3 spells from the Awareness discipline."
+          }
+        ]
+      }
+    ],
+    "fighter": [
+      {
+        "id": "talent_path_blade",
+        "name": "Path of the Blade",
+        "description": "You are one with your blade. You practice with your weapon every day and know all its qualities.",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "When you hit with a close combat attack, you can spend a Willpower Point to find a weakness in your opponent's armor. The armor has no effect against your attack."
+          },
+          {
+            "rank": 2,
+            "effect": "Once you have used up all your actions during the round, you can spend a WP to immediately attack again in close combat."
+          },
+          {
+            "rank": 3,
+            "effect": "When you hit with a close combat attack, you can increase the damage by spending WP. Every point spent increases damage by 1."
+          }
+        ]
+      },
+      {
+        "id": "talent_path_enemy",
+        "name": "Path of the Enemy",
+        "description": "You see through your opponent and anticipate his next move before it happens.",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "If you spend a Willpower Point when you and your opponent choose hidden combinations, your opponent must choose his combination first and then reveal his first or second card to you."
+          },
+          {
+            "rank": 2,
+            "effect": "As per rank 1, but you decide if your opponent shows the first or second card."
+          },
+          {
+            "rank": 3,
+            "effect": "As per rank 1, but your opponent must show both his actions before you choose your own."
+          }
+        ]
+      },
+      {
+        "id": "talent_path_shield",
+        "name": "Path of the Shield",
+        "description": "You are a rock in the heat of battle, immovable and hard to kill.",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "When a friend within NEAR range is attacked, you can spend a Willpower Point to PARRY the attack for him."
+          },
+          {
+            "rank": 2,
+            "effect": "When you PARRY, you can immediately spend a WP to not count the PARRY against your actions in the round."
+          },
+          {
+            "rank": 3,
+            "effect": "When you PARRY successfully, you can decrease damage further by spending WP. Every point you spend decreases damage by 1."
+          }
+        ]
+      }
+    ],
+    "hunter": [
+      {
+        "id": "talent_path_arrow",
+        "name": "Path of the Arrow",
+        "description": "You are a master archer and fire arrows as if they were controlled by your own will.",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "When you hit with a ranged weapon attack, you can spend a Willpower Point to find a weakness in your opponent's armor. The armor offers no protection."
+          },
+          {
+            "rank": 2,
+            "effect": "Once you have used up all your actions during the round, you can spend a WP to immediately attack again using a ranged weapon."
+          },
+          {
+            "rank": 3,
+            "effect": "When you hit with a ranged weapon attack, you can increase the damage by spending WP. Every point spent increases damage by 1."
+          }
+        ]
+      },
+      {
+        "id": "talent_path_beast",
+        "name": "Path of the Beast",
+        "description": "You have an animal as a trusted companion.",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "Your animal can scout for you. You can spend a Willpower Point to send the animal ahead to check out a place nearby."
+          },
+          {
+            "rank": 2,
+            "effect": "Your animal can help you when you are Broken. Every WP you spend recovers one point of the attribute that has reached zero."
+          },
+          {
+            "rank": 3,
+            "effect": "You can send your animal to fight for you. If you spend a WP when it is your turn to fight, the animal will also fight and follow your orders."
+          }
+        ]
+      },
+      {
+        "id": "talent_path_forest",
+        "name": "Path of the Forest",
+        "description": "You are a master at surviving in the wilderness.",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "When you FORAGE, HUNT, or LEAD THE WAY, you succeed automatically if you spend a Willpower Point. You can roll first and spend the point if you fail."
+          },
+          {
+            "rank": 2,
+            "effect": "When rolling to endure cold, you automatically succeed if you spend a WP."
+          },
+          {
+            "rank": 3,
+            "effect": "By spending a WP, you don't need to eat or drink during one full day."
+          }
+        ]
+      }
+    ],
+    "minstrel": [
+      {
+        "id": "talent_path_hymn",
+        "name": "Path of the Hymn",
+        "description": "Your songs can help your comrades get up on their feet, even in the heat of combat.",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "You can help a Broken comrade within SHORT range to get up. For every WP you spend, your comrade recovers one point of the Broken attribute."
+          },
+          {
+            "rank": 2,
+            "effect": "A number of your comrades within SHORT range, equal to the number of WP you spend, each recover 1 point of damage to an attribute."
+          },
+          {
+            "rank": 3,
+            "effect": "Your song grants a portion of your power to one of your comrades within LONG distance. You give a number of WP of your choice to your friend."
+          }
+        ]
+      },
+      {
+        "id": "talent_path_song",
+        "name": "Path of the Song",
+        "description": "Your beautiful voice can captivate any audience, and can even torment the listeners if you so choose.",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "By spending Willpower Points and singing, you can draw the attention of everyone in NEAR range to yourself for a few minutes."
+          },
+          {
+            "rank": 2,
+            "effect": "As per rank 1, but you can also persuade your audience to pay for your singing. They will pay up to a number of silver pieces equal to the number of WP you spend."
+          },
+          {
+            "rank": 3,
+            "effect": "You can sing so powerfully that your song cuts into the ears of any listeners within SHORT range. Your song causes 1 point of damage to Strength per WP you spend."
+          }
+        ]
+      },
+      {
+        "id": "talent_path_warcry",
+        "name": "Path of the Warcry",
+        "description": "Your voice inspires your comrades and strikes fear into the hearts of your enemies.",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "You can emit a warcry that grants all your comrades within SHORT range a bonus to all attacks during the round. Their rolls are modified by +1 for every WP you spend."
+          },
+          {
+            "rank": 2,
+            "effect": "You can emit a roar that modifies the close combat attacks of all opponents within SHORT range. Their rolls are modified by -1 for every WP you spend."
+          },
+          {
+            "rank": 3,
+            "effect": "Your cry can strike fear into the heart of the most savage of opponents. Your cry inflicts 1 point of damage to Wits in a single opponent within SHORT range for every WP you spend."
+          }
+        ]
+      }
+    ],
+    "peddler": [
+      {
+        "id": "talent_path_gold",
+        "name": "Path of Gold",
+        "description": "You are a master at bargaining and have an unerring ability to sniff out gold and jewels.",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "When you are about to buy an item, you can spend a Willpower Point to automatically negotiate the price down. The price is decreased by one-fifth for every WP you spend."
+          },
+          {
+            "rank": 2,
+            "effect": "When you enter a new room, you can spend a WP to detect if there are valuables in the room and if so, where."
+          },
+          {
+            "rank": 3,
+            "effect": "You always have gold hidden somewhere. For every WP you spend, you find 1 piece of gold in one of your pockets."
+          }
+        ]
+      },
+      {
+        "id": "talent_path_lies",
+        "name": "Path of Lies",
+        "description": "You are a master liar, skilled at both seeing through lies and telling them yourself without being discovered.",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "If you spend a Willpower Point when speaking with an NPC, the GM must reveal if the NPC is lying or not."
+          },
+          {
+            "rank": 2,
+            "effect": "When you MANIPULATE an NPC to make him believe what you are saying, you can spend a WP to succeed automatically."
+          },
+          {
+            "rank": 3,
+            "effect": "When you MANIPULATE someone and succeed, you can spend a WP to avoid doing something in return."
+          }
+        ]
+      },
+      {
+        "id": "talent_path_many_things",
+        "name": "Path of Many Things",
+        "description": "You carry a knapsack that contains a seemingly endless supply of stuff and knick knacks.",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "When you spend Willpower Points, you can find almost any item from the list of trade goods. It cannot be a HEAVY object and it cannot cost more than 1 piece of silver per WP spent."
+          },
+          {
+            "rank": 2,
+            "effect": "As per rank 1, but you can also find a weapon in your knapsack."
+          },
+          {
+            "rank": 3,
+            "effect": "As per rank 2, but the item can cost up to 1 piece of gold per WP spent."
+          }
+        ]
+      }
+    ],
+    "rider": [
+      {
+        "id": "talent_path_companion",
+        "name": "Path of the Companion",
+        "description": "Your horse is your closest friend and companion, and will help you if you are in trouble.",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "If you spend a Willpower Point when you are Broken, your horse will stay by your side and defend you."
+          },
+          {
+            "rank": 2,
+            "effect": "Your horse can help you get up on your feet when you are Broken. For every WP you spend, you recover one point of the Broken attribute."
+          },
+          {
+            "rank": 3,
+            "effect": "Your horse can kick opponents when you are in the saddle. If you spend a WP when it is your turn, the horse can also attack in close combat."
+          }
+        ]
+      },
+      {
+        "id": "talent_path_knight",
+        "name": "Path of the Knight",
+        "description": "You are a master at fighting mounted.",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "You can spend Willpower Points to draw extra initiative cards during the initiative draw, and choose the best card."
+          },
+          {
+            "rank": 2,
+            "effect": "When you are mounted, you can spend WP to defend against attacks. Every WP you spend eliminates one 3 your opponent has rolled."
+          },
+          {
+            "rank": 3,
+            "effect": "When you attack from a mount in close combat and succeed, you can spend WP to increase damage. Every point spent increases damage by 1."
+          }
+        ]
+      },
+      {
+        "id": "talent_path_plains",
+        "name": "Path of the Plains",
+        "description": "Your mount is fast like the wind.",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "For every Willpower Point you spend, your mount can move one extra hex square in a Quarter Day in normal terrain."
+          },
+          {
+            "rank": 2,
+            "effect": "When you are mounted, you can spend a WP to escape from combat without rolling dice."
+          },
+          {
+            "rank": 3,
+            "effect": "You can coax your mount into running at breakneck speed. Every WP you spend increases the mount's Movement Rate one step for one round."
+          }
+        ]
+      }
+    ],
+    "rogue": [
+      {
+        "id": "talent_path_face",
+        "name": "Path of the Face",
+        "description": "You are a master of disguise and can easily assume the appearance of others.",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "By spending a Willpower Point, you can assume the appearance of another person of the same sex and kin."
+          },
+          {
+            "rank": 2,
+            "effect": "As per rank 1, but you can also mimic voices and demeanors."
+          },
+          {
+            "rank": 3,
+            "effect": "You can assume another person's appearance completely, even if they are of the opposite sex or another kin."
+          }
+        ]
+      },
+      {
+        "id": "talent_path_killer",
+        "name": "Path of the Killer",
+        "description": "Battles are not always fought in the open. Another, less heroic type of fight takes place in the shadows.",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "When you succeed with a SNEAK ATTACK, you can spend Willpower Points to increase damage. Every WP you spend increases damage by 1."
+          },
+          {
+            "rank": 2,
+            "effect": "By spending a WP, you can slither your way out of any restraints or push yourself through the smallest of openings."
+          },
+          {
+            "rank": 3,
+            "effect": "You can make others do your job for you through the power of hypnosis. By spending a WP, you can force your opponent to perform a specific action."
+          }
+        ]
+      },
+      {
+        "id": "talent_path_poison",
+        "name": "Path of Poison",
+        "description": "You always carry an assortment of poisons.",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "By spending a Willpower Point, you can pull out one dose of lethal poison with a Potency equal to the number of WP you spend multiplied by 3."
+          },
+          {
+            "rank": 2,
+            "effect": "As per rank 1, but you can also choose another kind of poison."
+          },
+          {
+            "rank": 3,
+            "effect": "As per rank 2, but you can also choose to have the poison already applied to one of your weapons."
+          }
+        ]
+      }
+    ],
+    "sorcerer": [
+      {
+        "id": "talent_path_blood",
+        "name": "Path of Blood",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "You can cast rank 1 spells from the Blood Magic discipline."
+          },
+          {
+            "rank": 2,
+            "effect": "You can cast rank 1 and rank 2 spells from the Blood Magic discipline."
+          },
+          {
+            "rank": 3,
+            "effect": "You can cast rank 1, 2 and 3 spells from the Blood Magic discipline."
+          }
+        ]
+      },
+      {
+        "id": "talent_path_death",
+        "name": "Path of Death",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "You can cast rank 1 spells from the Death Magic discipline."
+          },
+          {
+            "rank": 2,
+            "effect": "You can cast rank 1 and rank 2 spells from the Death Magic discipline."
+          },
+          {
+            "rank": 3,
+            "effect": "You can cast rank 1, 2 and 3 spells from the Death Magic discipline."
+          }
+        ]
+      },
+      {
+        "id": "talent_path_signs",
+        "name": "Path of Signs",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "You can cast rank 1 spells from the Symbolism discipline."
+          },
+          {
+            "rank": 2,
+            "effect": "You can cast rank 1 and rank 2 spells from the Symbolism discipline."
+          },
+          {
+            "rank": 3,
+            "effect": "You can cast rank 1, 2 and 3 spells from the Symbolism discipline."
+          }
+        ]
+      },
+      {
+        "id": "talent_path_stone",
+        "name": "Path of Stone",
+        "ranks": [
+          {
+            "rank": 1,
+            "effect": "You can cast rank 1 spells from the Stone Song discipline."
+          },
+          {
+            "rank": 2,
+            "effect": "You can cast rank 1 and rank 2 spells from the Stone Song discipline."
+          },
+          {
+            "rank": 3,
+            "effect": "You can cast rank 1, 2 and 3 spells from the Stone Song discipline."
+          }
+        ]
+      }
+    ]
+  },
+  "generalTalents": [
+    {
+      "id": "talent_ambidextrous",
+      "name": "Ambidextrous",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "You can use your secondary weapon to perform one extra attack per round, as a fast action. It must be a LIGHT weapon and the attack is modified by -2."
+        },
+        {
+          "rank": 2,
+          "effect": "Same as per rank 1, but you can use a normal weapon as your secondary weapon."
+        },
+        {
+          "rank": 3,
+          "effect": "Same as per rank 2, and your attack with your secondary weapon is not modified."
+        }
+      ]
+    },
+    {
+      "id": "talent_axe_fighter",
+      "name": "Axe Fighter",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Your attack rolls are modified by +1 when you fight with an axe."
+        },
+        {
+          "rank": 2,
+          "effect": "When you hit an enemy with your axe and inflict at least 1 point of damage, you automatically inflict a critical injury (slash wound). No effect against monsters or animals."
+        },
+        {
+          "rank": 3,
+          "effect": "You can add a D8 Artifact Die to all attack rolls with an axe."
+        }
+      ]
+    },
+    {
+      "id": "talent_berserker",
+      "name": "Berserker",
+      "effect": "When you are Broken, you can choose to unleash a primal rage. You immediately recover as many points in the Broken attribute as your rank in BERSERKER. You must immediately attack the nearest opponent and keep fighting until Broken again or all opponents are Broken. During your rage, you are immune to MANIPULATION and all close combat attacks do one extra point of damage."
+    },
+    {
+      "id": "talent_bowyer",
+      "name": "Bowyer",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "You can use the CRAFTING skill to make ranged weapons from the weapons table, with normal stats."
+        },
+        {
+          "rank": 2,
+          "effect": "You can make ranged weapons with a Weapon Bonus that is one point higher than normal. Takes twice as long, roll modified by -2."
+        },
+        {
+          "rank": 3,
+          "effect": "You can make ranged weapons with a Weapon Bonus that is two points higher than normal. Takes four times as long, roll modified by -4."
+        }
+      ]
+    },
+    {
+      "id": "talent_brawler",
+      "name": "Brawler",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "All your unarmed attacks are modified by +1."
+        },
+        {
+          "rank": 2,
+          "effect": "You can headbutt your enemy. It counts as a normal unarmed attack, but it is a fast action."
+        },
+        {
+          "rank": 3,
+          "effect": "You can add a D8 Artifact Die to all your unarmed attacks."
+        }
+      ]
+    },
+    {
+      "id": "talent_builder",
+      "name": "Builder",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "You can build advanced functions in your stronghold."
+        },
+        {
+          "rank": 2,
+          "effect": "You get a +1 modification when you build a function in a stronghold."
+        },
+        {
+          "rank": 3,
+          "effect": "You can add a D8 Artifact Die to your roll when you build a function in your stronghold."
+        }
+      ]
+    },
+    {
+      "id": "talent_chef",
+      "name": "Chef",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "You can turn up to D6 units of VEGETABLES, MEAT, or FISH into FOOD. Cooking requires a fire and takes a Quarter Day."
+        },
+        {
+          "rank": 2,
+          "effect": "When you cook for a Quarter Day, you create an extra unit of FOOD."
+        },
+        {
+          "rank": 3,
+          "effect": "The food you cook is so delicious that whoever eats it immediately recovers a point of lost Empathy."
+        }
+      ]
+    },
+    {
+      "id": "talent_cold_blooded",
+      "name": "Cold Blooded",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "You can perform a COUP DE GRACE without needing to roll dice."
+        },
+        {
+          "rank": 2,
+          "effect": "As per rank 1, and you also don't need to spend a Willpower Point or suffer damage to Empathy."
+        },
+        {
+          "rank": 3,
+          "effect": "As per rank 2, but you also recover a point of lost Empathy when you perform a COUP DE GRACE."
+        }
+      ]
+    },
+    {
+      "id": "talent_defender",
+      "name": "Defender",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "You get one free PARRY every round of combat. The extra PARRY does not count as one of your actions."
+        },
+        {
+          "rank": 2,
+          "effect": "You get a +1 bonus to all PARRIES."
+        },
+        {
+          "rank": 3,
+          "effect": "You can PARRY an unlimited number of times in the same round, but only once against the same attack."
+        }
+      ]
+    },
+    {
+      "id": "talent_dragonslayer",
+      "name": "Dragonslayer",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "All your attacks against monsters are modified by +1."
+        },
+        {
+          "rank": 2,
+          "effect": "Your attacks against monsters cause 1 additional point of damage."
+        },
+        {
+          "rank": 3,
+          "effect": "You can add a D8 Artifact Die to your roll in attacks against monsters."
+        }
+      ]
+    },
+    {
+      "id": "talent_executioner",
+      "name": "Executioner",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "When you inflict a critical injury on your opponent, you can reroll once. The highest roll counts."
+        },
+        {
+          "rank": 2,
+          "effect": "As per rank 1, but you can also reverse the D66 roll for the critical injury."
+        },
+        {
+          "rank": 3,
+          "effect": "When you inflict a critical injury on your enemy, you may choose freely from the relevant list."
+        }
+      ]
+    },
+    {
+      "id": "talent_fast_footwork",
+      "name": "Fast Footwork",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "You can DODGE for free once in every round of combat. The extra DODGE doesn't count toward your actions."
+        },
+        {
+          "rank": 2,
+          "effect": "You get a +1 bonus whenever you DODGE."
+        },
+        {
+          "rank": 3,
+          "effect": "You can DODGE an unlimited number of times in the same round, but only once against the same attack."
+        }
+      ]
+    },
+    {
+      "id": "talent_fast_shooter",
+      "name": "Fast Shooter",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "You don't need to PREPARE before you SHOOT with a ranged weapon. Does not apply to crossbows."
+        },
+        {
+          "rank": 2,
+          "effect": "You can SHOOT with a ranged weapon and RUN at the same time."
+        },
+        {
+          "rank": 3,
+          "effect": "You only need to spend a fast action to SHOOT with a ranged weapon, meaning you can SHOOT twice in a round."
+        }
+      ]
+    },
+    {
+      "id": "talent_fearless",
+      "name": "Fearless",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "You can roll an INSIGHT roll as 'armor' against fear attacks — each 3 rolled eliminates one X rolled in the fear attack."
+        },
+        {
+          "rank": 2,
+          "effect": "You can choose to have damage from a fear attack decrease your Empathy instead of your Wits."
+        },
+        {
+          "rank": 3,
+          "effect": "You are immune to fear attacks."
+        }
+      ]
+    },
+    {
+      "id": "talent_firm_grip",
+      "name": "Firm Grip",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "DISARMING you requires an extra % — that is, two X for a one-handed weapon and three X for a two-handed weapon."
+        },
+        {
+          "rank": 2,
+          "effect": "DISARMING you requires two extra X — three for a one-handed weapon and four for a two-handed weapon."
+        },
+        {
+          "rank": 3,
+          "effect": "You cannot be DISARMED."
+        }
+      ]
+    },
+    {
+      "id": "talent_fisher",
+      "name": "Fisher",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Your roll for SURVIVAL is modified by +1 when you FISH."
+        },
+        {
+          "rank": 2,
+          "effect": "Fishing sets you at ease. A Quarter Day spent FISHING counts as RESTING for you."
+        },
+        {
+          "rank": 3,
+          "effect": "The amount of FISH you catch is doubled."
+        }
+      ]
+    },
+    {
+      "id": "talent_hammer_fighter",
+      "name": "Hammer Fighter",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "You get +1 to all attack rolls with a BLUNT melee weapon."
+        },
+        {
+          "rank": 2,
+          "effect": "All attacks with a BLUNT weapon inflict at least 1 point of damage, even if the target's armor absorbs all damage."
+        },
+        {
+          "rank": 3,
+          "effect": "You can add a D8 Artifact Die to all attack rolls with a BLUNT weapon."
+        }
+      ]
+    },
+    {
+      "id": "talent_herbalist",
+      "name": "Herbalist",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Your SURVIVAL roll is modified by +1 when you FORAGE during journeys."
+        },
+        {
+          "rank": 2,
+          "effect": "Walking the lands sets you at ease. A Quarter Day spent FORAGING counts as RESTING for you."
+        },
+        {
+          "rank": 3,
+          "effect": "The amount of VEGETABLES you find when FORAGING is doubled."
+        }
+      ]
+    },
+    {
+      "id": "talent_horseback_fighter",
+      "name": "Horseback Fighter",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "You can fire a short bow or sling from a mount."
+        },
+        {
+          "rank": 2,
+          "effect": "You get a +1 bonus to all melee attacks from a mount."
+        },
+        {
+          "rank": 3,
+          "effect": "You can make a MOUNTED CHARGE attack from a mount. This combines a full movement action by the mount with a melee attack. You can add a D8 Artifact Die to the melee attack."
+        }
+      ]
+    },
+    {
+      "id": "talent_incorruptible",
+      "name": "Incorruptible",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Your INSIGHT roll is modified by +1 when someone attempts to MANIPULATE you."
+        },
+        {
+          "rank": 2,
+          "effect": "You can add a D8 Artifact Die to your roll when someone MANIPULATES you."
+        },
+        {
+          "rank": 3,
+          "effect": "You cannot be MANIPULATED."
+        }
+      ]
+    },
+    {
+      "id": "talent_knife_fighter",
+      "name": "Knife Fighter",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Your attack rolls are modified by +1 when you fight with a knife or a dagger."
+        },
+        {
+          "rank": 2,
+          "effect": "You can STAB as a fast action using a knife or a dagger."
+        },
+        {
+          "rank": 3,
+          "effect": "You can add a D8 Artifact Die to all attacks with a knife or a dagger."
+        }
+      ]
+    },
+    {
+      "id": "talent_lightning_fast",
+      "name": "Lightning Fast",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "You can draw two initiative cards instead of one during the initiative draw."
+        },
+        {
+          "rank": 2,
+          "effect": "You can draw three initiative cards instead of one."
+        },
+        {
+          "rank": 3,
+          "effect": "You can draw four initiative cards instead of one."
+        }
+      ]
+    },
+    {
+      "id": "talent_lockpicker",
+      "name": "Lockpicker",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Your SLEIGHT OF HAND roll is modified by +1 when you pick a lock."
+        },
+        {
+          "rank": 2,
+          "effect": "You can roll for SLEIGHT OF HAND to get out of chains or ropes even when you are bound yourself."
+        },
+        {
+          "rank": 3,
+          "effect": "You can add a D8 Artifact Die to your roll when you pick a lock."
+        }
+      ]
+    },
+    {
+      "id": "talent_lucky",
+      "name": "Lucky",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "When you suffer a critical injury, you can reroll once. The lowest roll counts."
+        },
+        {
+          "rank": 2,
+          "effect": "As per rank 1, but you can also reverse the D66 roll for the critical injury."
+        },
+        {
+          "rank": 3,
+          "effect": "When you suffer a critical injury, you may choose your injury freely from the relevant list."
+        }
+      ]
+    },
+    {
+      "id": "talent_master_of_hunt",
+      "name": "Master of the Hunt",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Your SURVIVAL roll is modified by +1 when you HUNT during journeys."
+        },
+        {
+          "rank": 2,
+          "effect": "Hunting sets you at ease. A Quarter Day spent HUNTING counts as RESTING."
+        },
+        {
+          "rank": 3,
+          "effect": "When HUNTING, you may roll two D6s on the animals table and choose which result you want to use."
+        }
+      ]
+    },
+    {
+      "id": "talent_melee_charge",
+      "name": "Melee Charge",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "When you move from NEAR to ARM'S LENGTH range you can, as the same action, SLASH, STAB, PUNCH, or SHOVE. This is called a CHARGE."
+        },
+        {
+          "rank": 2,
+          "effect": "Your attack is modified by +1 when you CHARGE."
+        },
+        {
+          "rank": 3,
+          "effect": "When you CHARGE, you can add a D8 Artifact Die to the roll."
+        }
+      ]
+    },
+    {
+      "id": "talent_pack_rat",
+      "name": "Pack Rat",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "You can carry two more items than normal without being encumbered."
+        },
+        {
+          "rank": 2,
+          "effect": "You can carry five more items than normal without being encumbered."
+        },
+        {
+          "rank": 3,
+          "effect": "You can carry ten more items than normal without being encumbered."
+        }
+      ]
+    },
+    {
+      "id": "talent_pain_resistant",
+      "name": "Pain Resistant",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "If you take a single point of damage from a close combat attack, you don't lose your attack in the same step."
+        },
+        {
+          "rank": 2,
+          "effect": "You never lose your own attack because of pain."
+        },
+        {
+          "rank": 3,
+          "effect": "You recover one lost point of Agility, Wits or Empathy for every point of damage to Strength that you suffer."
+        }
+      ]
+    },
+    {
+      "id": "talent_pathfinder",
+      "name": "Pathfinder",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Your SURVIVAL roll is modified by +1 when you LEAD THE WAY."
+        },
+        {
+          "rank": 2,
+          "effect": "You're most comfortable in the wilds. LEADING THE WAY for a Quarter Day counts as REST for you."
+        },
+        {
+          "rank": 3,
+          "effect": "You can add a D8 Artifact Die to your SURVIVAL rolls when you LEAD THE WAY."
+        }
+      ]
+    },
+    {
+      "id": "talent_poisoner",
+      "name": "Poisoner",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "You can use the CRAFTING skill to concoct poisons. The Potency of the poison increases by 1 for every 3 you roll beyond the first."
+        },
+        {
+          "rank": 2,
+          "effect": "As per rank 1, and all your rolls to concoct poisons are modified by +1."
+        },
+        {
+          "rank": 3,
+          "effect": "As per rank 2, and you can add a D8 Artifact Die to your rolls to concoct poisons."
+        }
+      ]
+    },
+    {
+      "id": "talent_quartermaster",
+      "name": "Quartermaster",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Your SURVIVAL roll is modified by +1 when you MAKE CAMP during journeys."
+        },
+        {
+          "rank": 2,
+          "effect": "When you have MADE CAMP, the person KEEPING WATCH gets a +2 bonus to SCOUTING."
+        },
+        {
+          "rank": 3,
+          "effect": "You can add a D8 Artifact Die to your roll when you MAKE CAMP."
+        }
+      ]
+    },
+    {
+      "id": "talent_quickdraw",
+      "name": "Quickdraw",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "You can draw a LIGHT weapon without spending an action."
+        },
+        {
+          "rank": 2,
+          "effect": "As per rank 1, but also applicable to normal weapons."
+        },
+        {
+          "rank": 3,
+          "effect": "As per rank 2, but also applicable to HEAVY weapons."
+        }
+      ]
+    },
+    {
+      "id": "talent_sailor",
+      "name": "Sailor",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Your SURVIVAL roll is modified by +1 when you LEAD THE WAY at sea."
+        },
+        {
+          "rank": 2,
+          "effect": "Life at sea is soothing to you. A Quarter Day spent LEADING THE WAY on a boat counts as REST for you."
+        },
+        {
+          "rank": 3,
+          "effect": "You can add a D8 Artifact Die to your SURVIVAL rolls when you LEAD THE WAY at sea."
+        }
+      ]
+    },
+    {
+      "id": "talent_sharpshooter",
+      "name": "Sharpshooter",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Your attack rolls are modified by +1 when you SHOOT a bow or a crossbow."
+        },
+        {
+          "rank": 2,
+          "effect": "You can SHOOT a bow or a crossbow at SHORT and LONG range without any penalties."
+        },
+        {
+          "rank": 3,
+          "effect": "You can add a D8 Artifact Die to any attack with a bow or a crossbow."
+        }
+      ]
+    },
+    {
+      "id": "talent_sharp_tongue",
+      "name": "Sharp Tongue",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "When you MANIPULATE someone, and roll more X than you need to win, you can inflict 1 point of damage to Empathy on your opponent per extra X."
+        },
+        {
+          "rank": 2,
+          "effect": "Your MANIPULATE roll is modified by +1 if you insult your opponent."
+        },
+        {
+          "rank": 3,
+          "effect": "You can add a D8 Artifact Die to your MANIPULATE roll if you insult your opponent."
+        }
+      ]
+    },
+    {
+      "id": "talent_shield_fighter",
+      "name": "Shield Fighter",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Your PARRY rolls are modified by +1 when you have a shield."
+        },
+        {
+          "rank": 2,
+          "effect": "You can use your shield to SLASH as a fast action. The Weapon Damage is 1 (blunt trauma)."
+        },
+        {
+          "rank": 3,
+          "effect": "You can add a D8 Artifact Die to all PARRY rolls when you use a shield."
+        }
+      ]
+    },
+    {
+      "id": "talent_sixth_sense",
+      "name": "Sixth Sense",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Your SCOUT roll is modified by +1 when an enemy tries to ambush you or performs a sneak attack."
+        },
+        {
+          "rank": 2,
+          "effect": "When you spot an ambush or a sneak attack, you also see how many the attackers are, what kin they belong to, and what weapons they use."
+        },
+        {
+          "rank": 3,
+          "effect": "You can add a D8 Artifact Die to your SCOUT roll when you try to spot an ambush or a sneak attack."
+        }
+      ]
+    },
+    {
+      "id": "talent_smith",
+      "name": "Smith",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "You can use the CRAFTING skill to make any close combat weapon, shield, or metal armor from the weapons tables, with normal stats. You can also turn IRON ORE into IRON at a FORGE."
+        },
+        {
+          "rank": 2,
+          "effect": "You can make weapons, shields and metal armor with a Weapon Bonus or Armor Rating that is one point higher than normal. Takes twice as long, roll modified by -2."
+        },
+        {
+          "rank": 3,
+          "effect": "You can make weapons, shields and metal armor with a Weapon Bonus or Armor Rating that is two points higher than normal. Takes four times as long, roll modified by -4."
+        }
+      ]
+    },
+    {
+      "id": "talent_spear_fighter",
+      "name": "Spear Fighter",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "You get +1 when you attack with a spear, pike, halberd, or trident."
+        },
+        {
+          "rank": 2,
+          "effect": "When you wield a spear, pike, halberd, or trident, you may immediately strike an enemy who moves from NEAR range to ARM'S LENGTH from you."
+        },
+        {
+          "rank": 3,
+          "effect": "You can add a D8 Artifact Die to attacks with a spear, halberd, or trident."
+        }
+      ]
+    },
+    {
+      "id": "talent_steady_feet",
+      "name": "Steady Feet",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "SHOVING you to the ground requires two X instead of one."
+        },
+        {
+          "rank": 2,
+          "effect": "You cannot be SHOVED to the ground."
+        },
+        {
+          "rank": 3,
+          "effect": "You get up from a prone position without spending an action on it."
+        }
+      ]
+    },
+    {
+      "id": "talent_sword_fighter",
+      "name": "Sword Fighter",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Your attack and PARRY rolls are modified by +1 when you fight with a sword."
+        },
+        {
+          "rank": 2,
+          "effect": "You can SLASH two enemies with your sword with a single action. Roll separately for the two attacks."
+        },
+        {
+          "rank": 3,
+          "effect": "You can add a D8 Artifact Die to all attack and PARRY rolls with a sword."
+        }
+      ]
+    },
+    {
+      "id": "talent_tailor",
+      "name": "Tailor",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "With a successful CRAFTING roll, you can turn up to D6 units of WOOL into CLOTH. You can also use CRAFTING to sew clothes of normal quality."
+        },
+        {
+          "rank": 2,
+          "effect": "You can make clothes of superior quality, which can be sold at twice the normal price. Your roll is modified by -2."
+        },
+        {
+          "rank": 3,
+          "effect": "You can make clothes of exceptional quality, which can be sold at four times the normal price. Your roll is modified by -4."
+        }
+      ]
+    },
+    {
+      "id": "talent_tanner",
+      "name": "Tanner",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "With a successful CRAFTING roll, you can turn up to D6 units of PELTS into LEATHER. You can also use the CRAFTING skill to make leather armor with normal stats."
+        },
+        {
+          "rank": 2,
+          "effect": "You can make leather armor with an Armor Rating that is one point higher than normal. Takes twice as long, roll modified by -2."
+        },
+        {
+          "rank": 3,
+          "effect": "You can make leather armor with an Armor Rating that is two points higher than normal. Takes four times as long, roll modified by -4."
+        }
+      ]
+    },
+    {
+      "id": "talent_threatening",
+      "name": "Threatening",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "You can roll MIGHT instead of MANIPULATE when you threaten someone to make them do what you want."
+        },
+        {
+          "rank": 2,
+          "effect": "As per rank 1, and your MIGHT roll is modified by +1 when you threaten someone."
+        },
+        {
+          "rank": 3,
+          "effect": "As per rank 2, and you can add a D8 Artifact Die to your roll when you threaten someone."
+        }
+      ]
+    },
+    {
+      "id": "talent_throwing_arm",
+      "name": "Throwing Arm",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Your attack rolls are modified by +1 when you use a thrown weapon or a sling."
+        },
+        {
+          "rank": 2,
+          "effect": "You can throw incredibly far. All attacks with a thrown weapon or a sling have LONG range."
+        },
+        {
+          "rank": 3,
+          "effect": "You can add a D8 Artifact Die to attacks with a thrown weapon or a sling."
+        }
+      ]
+    },
+    {
+      "id": "talent_wanderer",
+      "name": "Wanderer",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "Your ENDURANCE roll is modified by +1 when you force march."
+        },
+        {
+          "rank": 2,
+          "effect": "Your ENDURANCE rolls for forced marches succeed automatically."
+        },
+        {
+          "rank": 3,
+          "effect": "HIKING for a Quarter Day counts as REST for you."
+        }
+      ]
+    }
+  ]
+}

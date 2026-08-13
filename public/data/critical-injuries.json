@@ -1,0 +1,850 @@
+{
+  "slashWounds": [
+    {
+      "id": "crit_slash_11",
+      "range": [
+        11,
+        12
+      ],
+      "injury": "Bleeding forehead",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "None",
+      "healingTime": "-"
+    },
+    {
+      "id": "crit_slash_13",
+      "range": [
+        13,
+        14
+      ],
+      "injury": "Severed nose",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "-1 to MANIPULATE",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_slash_15",
+      "range": [
+        15,
+        16
+      ],
+      "injury": "Severed finger",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "Two-handed weapons cannot be used.",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_slash_21",
+      "range": [
+        21,
+        22
+      ],
+      "injury": "Severed toe",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "To RUN becomes a slow action.",
+      "healingTime": "2D6"
+    },
+    {
+      "id": "crit_slash_23",
+      "range": [
+        23,
+        24
+      ],
+      "injury": "Bleeding thigh",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "To RUN becomes a slow action.",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_slash_25",
+      "range": [
+        25,
+        26
+      ],
+      "injury": "Slashed mouth",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "-2 to MANIPULATE",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_slash_31",
+      "range": [
+        31,
+        32
+      ],
+      "injury": "Severed tendon",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "To RUN becomes a slow action.",
+      "healingTime": "2D6"
+    },
+    {
+      "id": "crit_slash_33",
+      "range": [
+        33,
+        34
+      ],
+      "injury": "Wounded shoulder",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "Two-handed weapons cannot be used.",
+      "healingTime": "2D6"
+    },
+    {
+      "id": "crit_slash_35",
+      "range": [
+        35,
+        36
+      ],
+      "injury": "Severed ear",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "-1 to SCOUTING",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_slash_41",
+      "range": [
+        41,
+        42
+      ],
+      "injury": "Slashed eye",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "-2 to MARKSMANSHIP and SCOUTING",
+      "healingTime": "2D6"
+    },
+    {
+      "id": "crit_slash_43",
+      "range": [
+        43,
+        44
+      ],
+      "injury": "Punctured lung",
+      "lethal": "Yes",
+      "timeLimit": "D6 days",
+      "effects": "-2 to ENDURANCE and MOVE",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_slash_45",
+      "range": [
+        45,
+        46
+      ],
+      "injury": "Severed foot",
+      "lethal": "Yes",
+      "timeLimit": "D6 days",
+      "effects": "To RUN becomes a slow action.",
+      "healingTime": "Permanent"
+    },
+    {
+      "id": "crit_slash_51",
+      "range": [
+        51,
+        52
+      ],
+      "injury": "Bleeding gut",
+      "lethal": "Yes",
+      "timeLimit": "D6 hours",
+      "effects": "1 point of damage at each roll for MIGHT, MOVE and MELEE.",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_slash_53",
+      "range": [
+        53,
+        54
+      ],
+      "injury": "Ruptured intestines",
+      "lethal": "Yes",
+      "timeLimit": "D6 hours",
+      "effects": "Disease with Virulence 6",
+      "healingTime": "2D6"
+    },
+    {
+      "id": "crit_slash_55",
+      "range": [
+        55,
+        56
+      ],
+      "injury": "Severed arm",
+      "lethal": "Yes, -1",
+      "timeLimit": "D6 hours",
+      "effects": "Two-handed weapons cannot be used.",
+      "healingTime": "Permanent"
+    },
+    {
+      "id": "crit_slash_61",
+      "range": [
+        61,
+        62
+      ],
+      "injury": "Severed leg",
+      "lethal": "Yes, -1",
+      "timeLimit": "D6 hours",
+      "effects": "To RUN becomes a slow action.",
+      "healingTime": "Permanent"
+    },
+    {
+      "id": "crit_slash_63",
+      "range": [
+        63,
+        64
+      ],
+      "injury": "Slit throat",
+      "lethal": "Yes, -1",
+      "timeLimit": "D6 turns",
+      "effects": "-2 to ENDURANCE",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_slash_65",
+      "range": [
+        65
+      ],
+      "injury": "Cleft skull",
+      "lethal": "Yes",
+      "timeLimit": "-",
+      "effects": "You die immediately.",
+      "healingTime": "-"
+    },
+    {
+      "id": "crit_slash_66",
+      "range": [
+        66
+      ],
+      "injury": "Decapitation",
+      "lethal": "Yes",
+      "timeLimit": "-",
+      "effects": "Your head leaves your body",
+      "healingTime": "-"
+    }
+  ],
+  "bluntForce": [
+    {
+      "id": "crit_blunt_11",
+      "range": [
+        11,
+        12
+      ],
+      "injury": "Stunned",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "None",
+      "healingTime": "-"
+    },
+    {
+      "id": "crit_blunt_13",
+      "range": [
+        13,
+        14
+      ],
+      "injury": "Breathless",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "None",
+      "healingTime": "-"
+    },
+    {
+      "id": "crit_blunt_15",
+      "range": [
+        15,
+        16
+      ],
+      "injury": "Concussion",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "-2 to SCOUTING",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_blunt_21",
+      "range": [
+        21,
+        22
+      ],
+      "injury": "Broken nose",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "-1 to MANIPULATE",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_blunt_23",
+      "range": [
+        23,
+        24
+      ],
+      "injury": "Broken fingers",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "Two-handed weapons can't be used.",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_blunt_25",
+      "range": [
+        25,
+        26
+      ],
+      "injury": "Broken toes",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "To RUN becomes a slow action.",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_blunt_31",
+      "range": [
+        31,
+        33
+      ],
+      "injury": "Knocked out teeth",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "-1 to MANIPULATE",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_blunt_34",
+      "range": [
+        34,
+        36
+      ],
+      "injury": "Groin hit",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "1 point of damage suffered at every MOVE or MELEE roll.",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_blunt_41",
+      "range": [
+        41,
+        43
+      ],
+      "injury": "Broken ribs",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "-2 to MOVE and MELEE",
+      "healingTime": "2D6"
+    },
+    {
+      "id": "crit_blunt_44",
+      "range": [
+        44,
+        45
+      ],
+      "injury": "Broken arm",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "Two-handed weapons can't be used.",
+      "healingTime": "2D6"
+    },
+    {
+      "id": "crit_blunt_46",
+      "range": [
+        46,
+        51
+      ],
+      "injury": "Broken leg",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "To RUN becomes a slow action.",
+      "healingTime": "2D6"
+    },
+    {
+      "id": "crit_blunt_52",
+      "range": [
+        52,
+        53
+      ],
+      "injury": "Gouged eye",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "-2 to MARKSMANSHIP and SCOUTING",
+      "healingTime": "2D6"
+    },
+    {
+      "id": "crit_blunt_54",
+      "range": [
+        54,
+        55
+      ],
+      "injury": "Crushed foot",
+      "lethal": "Yes",
+      "timeLimit": "D6 days",
+      "effects": "To RUN becomes a slow action.",
+      "healingTime": "3D6"
+    },
+    {
+      "id": "crit_blunt_56",
+      "range": [
+        56,
+        61
+      ],
+      "injury": "Crushed elbow",
+      "lethal": "Yes",
+      "timeLimit": "D6 days",
+      "effects": "Two-handed weapons can't be used.",
+      "healingTime": "Permanent"
+    },
+    {
+      "id": "crit_blunt_62",
+      "range": [
+        62,
+        63
+      ],
+      "injury": "Crushed knee",
+      "lethal": "Yes",
+      "timeLimit": "D6 days",
+      "effects": "To RUN becomes a slow action.",
+      "healingTime": "Permanent"
+    },
+    {
+      "id": "crit_blunt_64",
+      "range": [
+        64
+      ],
+      "injury": "Broken neck",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "Paralyzed from the neck down. If not HEALED in time, the effect is permanent.",
+      "healingTime": "3D6"
+    },
+    {
+      "id": "crit_blunt_65",
+      "range": [
+        65,
+        66
+      ],
+      "injury": "Crushed skull",
+      "lethal": "Yes",
+      "timeLimit": "-",
+      "effects": "Your adventure and your life end here.",
+      "healingTime": "-"
+    }
+  ],
+  "stabWounds": [
+    {
+      "id": "crit_stab_11",
+      "range": [
+        11,
+        13
+      ],
+      "injury": "Pierced ear",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "None",
+      "healingTime": "-"
+    },
+    {
+      "id": "crit_stab_14",
+      "range": [
+        14,
+        16
+      ],
+      "injury": "Skewered foot",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "To RUN becomes a slow action.",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_stab_21",
+      "range": [
+        21,
+        23
+      ],
+      "injury": "Hand run through",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "Two-handed weapons cannot be used.",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_stab_24",
+      "range": [
+        24,
+        26
+      ],
+      "injury": "Pierced cheek",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "-1 to MANIPULATE",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_stab_31",
+      "range": [
+        31,
+        33
+      ],
+      "injury": "Impaled thigh",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "To RUN becomes a slow action.",
+      "healingTime": "2D6"
+    },
+    {
+      "id": "crit_stab_34",
+      "range": [
+        34
+      ],
+      "injury": "Severed tendon",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "To RUN becomes a slow action.",
+      "healingTime": "3D6"
+    },
+    {
+      "id": "crit_stab_35",
+      "range": [
+        35,
+        41
+      ],
+      "injury": "Impaled shoulder",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "Two-handed weapons cannot be used.",
+      "healingTime": "2D6"
+    },
+    {
+      "id": "crit_stab_42",
+      "range": [
+        42,
+        43
+      ],
+      "injury": "Pierced eye",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "-2 to MARKSMANSHIP and SCOUTING",
+      "healingTime": "2D6"
+    },
+    {
+      "id": "crit_stab_44",
+      "range": [
+        44,
+        45
+      ],
+      "injury": "Skewered groin",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "1 point of damage suffered at every MOVE or MELEE roll.",
+      "healingTime": "2D6"
+    },
+    {
+      "id": "crit_stab_46",
+      "range": [
+        46,
+        51
+      ],
+      "injury": "Punctured lung",
+      "lethal": "Yes",
+      "timeLimit": "D6 days",
+      "effects": "-2 to ENDURANCE and MOVE",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_stab_52",
+      "range": [
+        52,
+        54
+      ],
+      "injury": "Bleeding gut",
+      "lethal": "Yes",
+      "timeLimit": "D6 hours",
+      "effects": "1 point of damage at each roll for MIGHT, MOVE and MELEE.",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_stab_55",
+      "range": [
+        55,
+        56
+      ],
+      "injury": "Ruptured intestines",
+      "lethal": "Yes",
+      "timeLimit": "D6 hours",
+      "effects": "Disease with Virulence 6",
+      "healingTime": "2D6"
+    },
+    {
+      "id": "crit_stab_61",
+      "range": [
+        61
+      ],
+      "injury": "Severed artery (arm)",
+      "lethal": "Yes, -1",
+      "timeLimit": "D6 minutes",
+      "effects": "Two-handed weapons cannot be used.",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_stab_62",
+      "range": [
+        62
+      ],
+      "injury": "Severed artery (leg)",
+      "lethal": "Yes, -1",
+      "timeLimit": "D6 minutes",
+      "effects": "To RUN becomes a slow action.",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_stab_63",
+      "range": [
+        63,
+        64
+      ],
+      "injury": "Impaled neck",
+      "lethal": "Yes, -1",
+      "timeLimit": "D6 turns",
+      "effects": "-2 to ENDURANCE",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_stab_65",
+      "range": [
+        65,
+        66
+      ],
+      "injury": "Pierced heart",
+      "lethal": "Yes",
+      "timeLimit": "-",
+      "effects": "Your heart beats for the last time.",
+      "healingTime": "-"
+    }
+  ],
+  "others": [
+    {
+      "id": "crit_other_11",
+      "range": [
+        "-"
+      ],
+      "injury": "Non-typical Damage",
+      "lethal": "Yes",
+      "timeLimit": "D6 days",
+      "effects": "You remain unconscious until you die or are HEALED.",
+      "healingTime": "-"
+    },
+    {
+      "id": "crit_other_14",
+      "range": [
+        "-"
+      ],
+      "injury": "Pushed Damage",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "None.",
+      "healingTime": "-"
+    }
+  ],
+  "horror": [
+    {
+      "id": "crit_horror_11",
+      "range": [
+        11,
+        16
+      ],
+      "injury": "Trembling",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "Penalty -1 to all rolls for Agility.",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_horror_21",
+      "range": [
+        21
+      ],
+      "injury": "White hair",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "None.",
+      "healingTime": "Permanent"
+    },
+    {
+      "id": "crit_horror_22",
+      "range": [
+        22,
+        24
+      ],
+      "injury": "Anxious",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "Penalty -1 to all rolls for Wits.",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_horror_25",
+      "range": [
+        25,
+        31
+      ],
+      "injury": "Sullen",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "Penalty -1 to all rolls for Empathy.",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_horror_32",
+      "range": [
+        32,
+        35
+      ],
+      "injury": "Nightmares",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "Make an INSIGHT roll every Quarter Day spent SLEEPING. Failure means that the SLEEP doesn't count.",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_horror_36",
+      "range": [
+        36,
+        41
+      ],
+      "injury": "Nocturnal",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "You can only SLEEP during the light part of the day.",
+      "healingTime": "2D6"
+    },
+    {
+      "id": "crit_horror_42",
+      "range": [
+        42,
+        43
+      ],
+      "injury": "Phobic",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "You are terrified by something related to what Broke you. The GM decides what it is. You suffer 1 point of damage to Wits each round within NEAR range of the object of your phobia.",
+      "healingTime": "2D6"
+    },
+    {
+      "id": "crit_horror_44",
+      "range": [
+        44,
+        45
+      ],
+      "injury": "Drunkard",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "You must drink wine or mead every day, or suffer 1 point of damage to Agility.",
+      "healingTime": "3D6"
+    },
+    {
+      "id": "crit_horror_46",
+      "range": [
+        46,
+        51
+      ],
+      "injury": "Claustrophobic",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "Every turn (15 minutes) in a confined environment, you suffer 1 point of damage to Wits.",
+      "healingTime": "2D6"
+    },
+    {
+      "id": "crit_horror_52",
+      "range": [
+        52
+      ],
+      "injury": "Mythomania",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "You cannot stop yourself from lying. About everything. The effect should be roleplayed.",
+      "healingTime": "2D6"
+    },
+    {
+      "id": "crit_horror_53",
+      "range": [
+        53,
+        54
+      ],
+      "injury": "Paranoia",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "You are certain that someone is out to get you. The effect should be roleplayed.",
+      "healingTime": "2D6"
+    },
+    {
+      "id": "crit_horror_55",
+      "range": [
+        55
+      ],
+      "injury": "Delusion",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "You are totally convinced of something that is totally untrue, for example that a certain kin doesn't exist.",
+      "healingTime": "3D6"
+    },
+    {
+      "id": "crit_horror_56",
+      "range": [
+        56
+      ],
+      "injury": "Hallucinations",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "Make an INSIGHT roll every Quarter Day. If you fail, you suffer a powerful hallucination. The GM determines the details.",
+      "healingTime": "3D6"
+    },
+    {
+      "id": "crit_horror_61",
+      "range": [
+        61,
+        62
+      ],
+      "injury": "Altered personality",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "Your personality is altered in a fundamental way. Determine how together with the GM. The effect should be roleplayed.",
+      "healingTime": "Permanent"
+    },
+    {
+      "id": "crit_horror_63",
+      "range": [
+        63
+      ],
+      "injury": "Amnesia",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "You lose all memory, and cannot recollect who you or the other adventurers are. The effect should be roleplayed.",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_horror_64",
+      "range": [
+        64,
+        65
+      ],
+      "injury": "Catatonic",
+      "lethal": "No",
+      "timeLimit": "-",
+      "effects": "You stare blankly into oblivion, and do not respond to any stimuli.",
+      "healingTime": "D6"
+    },
+    {
+      "id": "crit_horror_66",
+      "range": [
+        66
+      ],
+      "injury": "Heart attack",
+      "lethal": "Yes",
+      "timeLimit": "-",
+      "effects": "Your heart stops, and you die of pure fright.",
+      "healingTime": "-"
+    }
+  ]
+}

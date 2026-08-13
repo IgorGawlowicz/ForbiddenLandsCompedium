@@ -1,0 +1,584 @@
+{
+  "terrainTypes": [
+    {
+      "id": "terrain_plains",
+      "name": "Plains",
+      "movement": "Open terrain",
+      "forage": -1,
+      "hunt": 1
+    },
+    {
+      "id": "terrain_forest",
+      "name": "Forest",
+      "movement": "Open terrain",
+      "forage": 1,
+      "hunt": 1
+    },
+    {
+      "id": "terrain_dark_forest",
+      "name": "Dark Forest",
+      "movement": "Difficult terrain",
+      "forage": -1,
+      "hunt": 0
+    },
+    {
+      "id": "terrain_hills",
+      "name": "Hills",
+      "movement": "Open terrain",
+      "forage": 0,
+      "hunt": 0
+    },
+    {
+      "id": "terrain_mountains",
+      "name": "Mountains",
+      "movement": "Difficult terrain",
+      "forage": -2,
+      "hunt": -1
+    },
+    {
+      "id": "terrain_high_mountains",
+      "name": "High Mountains",
+      "movement": "Impassable",
+      "forage": "-",
+      "hunt": "-"
+    },
+    {
+      "id": "terrain_lake_river",
+      "name": "Lake/River",
+      "movement": "Requires a boat or raft",
+      "forage": "-",
+      "hunt": 0
+    },
+    {
+      "id": "terrain_marshlands",
+      "name": "Marshlands",
+      "movement": "Difficult terrain",
+      "forage": 1,
+      "hunt": -1
+    },
+    {
+      "id": "terrain_quagmire",
+      "name": "Quagmire",
+      "movement": "Requires a raft",
+      "forage": -1,
+      "hunt": 0
+    },
+    {
+      "id": "terrain_ruins",
+      "name": "Ruins",
+      "movement": "Difficult terrain",
+      "forage": -2,
+      "hunt": -1
+    }
+  ],
+  "hiking": {
+    "openTerrain": {
+      "foot": "2 Hexagons/Quarter",
+      "horseback": "3 Hexagons/Quarter"
+    },
+    "difficultTerrain": {
+      "foot": "1 Hexagon/Quarter",
+      "horseback": "1 Hexagon/Quarter"
+    }
+  },
+  "lightAndDarkness": {
+    "description": "In the dark, travel through the wilderness is dangerous. The pathfinder's rolls get a -2 penalty during dark Quarter Days.",
+    "table": {
+      "spring": {
+        "Morning": "Light",
+        "Daytime": "Light",
+        "Evening": "Dark",
+        "Nighttime": "Dark"
+      },
+      "summer": {
+        "Morning": "Light",
+        "Daytime": "Light",
+        "Evening": "Light",
+        "Nighttime": "Dark"
+      },
+      "autumn": {
+        "Morning": "Light",
+        "Daytime": "Light",
+        "Evening": "Dark",
+        "Nighttime": "Dark"
+      },
+      "winter": {
+        "Morning": "Dark",
+        "Daytime": "Light",
+        "Evening": "Dark",
+        "Nighttime": "Dark"
+      }
+    }
+  },
+  "leadingTheWayMishaps": [
+    {
+      "id": "lead_mishap_11",
+      "range": [
+        11,
+        12
+      ],
+      "mishap": "Quicksand",
+      "effect": "The ground gives way under your feet. You have walked into an area of quicksand. You are completely stuck, and you must roll MIGHT to escape. If you fail, you suffer 1 point of damage to Agility and must roll again. Whoever pulls free can help anyone who is still stuck. You also need to go around the treacherous area and won't make any progress on the map during this Quarter Day."
+    },
+    {
+      "id": "lead_mishap_13",
+      "range": [
+        13,
+        21
+      ],
+      "mishap": "Blocked Terrain",
+      "effect": "The way forward is blocked by rocks, fallen trees, thick shrubbery, or flooding (depending on the terrain type in the hex). You must roll MIGHT or MOVE to be able to move forward. If you fail, you suffer 1 point of damage to Strength and must roll again. Anyone who rolls successfully can help anyone who did not. You won't make any progress on the map during this Quarter Day."
+    },
+    {
+      "id": "lead_mishap_22",
+      "range": [
+        22,
+        26
+      ],
+      "mishap": "Lost",
+      "effect": "You realize that you have walked in a circle. You are lost and won't make any progress on the map during this Quarter Day. Your pathfinder must also roll SURVIVAL successfully to find her way out of the hexagon. One roll can be made per Quarter Day."
+    },
+    {
+      "id": "lead_mishap_31",
+      "range": [
+        31,
+        32
+      ],
+      "mishap": "Sprained Ankle",
+      "effect": "Your pathfinder falls or twists her ankle and suffers a critical injury, equivalent to result 25-26 in the table for blunt trauma."
+    },
+    {
+      "id": "lead_mishap_33",
+      "range": [
+        33,
+        34
+      ],
+      "mishap": "Torn Clothes",
+      "effect": "Your clothes are damaged. Your boots break or your robe rips on thorny plants or sharp rocks. You must roll for the effects of cold. Your clothes can be mended by making a successful CRAFTING roll."
+    },
+    {
+      "id": "lead_mishap_35",
+      "range": [
+        35,
+        36
+      ],
+      "mishap": "Landslide",
+      "effect": "You are walking in rough terrain when the ground suddenly opens beneath your feet. You must roll MOVE - if you fail, you suffer an attack with four Base Dice and Weapon Damage 1 (blunt trauma)."
+    },
+    {
+      "id": "lead_mishap_41",
+      "range": [
+        41,
+        45
+      ],
+      "mishap": "Downpour",
+      "effect": "A massive rainfall or snow storm (depending on the time of year) catches you unawares. You must roll for the effects of cold. You must also seek shelter until the storm has passed and won't make any progress on the map during this Quarter Day."
+    },
+    {
+      "id": "lead_mishap_46",
+      "range": [
+        46,
+        52
+      ],
+      "mishap": "Fog",
+      "effect": "You are caught unawares by a thick fog. The distance you cover this Quarter Day is decreased by one hex. In difficult terrain, you're stuck in the hex you started. In addition, each adventurer suffers 1 point of damage to Empathy from the gloomy mist."
+    },
+    {
+      "id": "lead_mishap_53",
+      "range": [
+        53,
+        54
+      ],
+      "mishap": "Wasps' Nest",
+      "effect": "You step right into a nest of wasps. An angry swarm attack the entire group. Each adventurer must make a MOVE roll or suffer an attack with four Base Dice, causing damage to Agility."
+    },
+    {
+      "id": "lead_mishap_55",
+      "range": [
+        55,
+        61
+      ],
+      "mishap": "Mosquito Swarm",
+      "effect": "A large swarm of mosquitoes or gnats attacks you, driving you crazy with their bites and buzzing. They attack with four Base Dice, causing damage to Empathy."
+    },
+    {
+      "id": "lead_mishap_62",
+      "range": [
+        62,
+        64
+      ],
+      "mishap": "Savage Animal",
+      "effect": "A wolf, bear or other wild animal feels threatened, and attacks you. The GM chooses an animal from the table on page 124 of the Gamemaster's Guide."
+    },
+    {
+      "id": "lead_mishap_65",
+      "range": [
+        65,
+        66
+      ],
+      "mishap": "Persistent Animal",
+      "effect": "A squirrel, bird or other small animal follows you around and doesn't leave you alone. The animal causes trouble, described by the GM - it might make a noise at some inappropriate time, eat your food or steal something."
+    }
+  ],
+  "huntingTable": [
+    {
+      "id": "hunt_1",
+      "animal": "Mouse",
+      "difficulty": 1,
+      "requirement": "Weapon or trap",
+      "meat": 1,
+      "pelts": 0
+    },
+    {
+      "id": "hunt_2",
+      "animal": "Crow",
+      "difficulty": 0,
+      "requirement": "Weapon",
+      "meat": 1,
+      "pelts": 0
+    },
+    {
+      "id": "hunt_3",
+      "animal": "Rabbit",
+      "difficulty": 1,
+      "requirement": "Weapon or trap",
+      "meat": 2,
+      "pelts": 1
+    },
+    {
+      "id": "hunt_4",
+      "animal": "Fox",
+      "difficulty": -1,
+      "requirement": "Weapon or trap",
+      "meat": 3,
+      "pelts": 1
+    },
+    {
+      "id": "hunt_5",
+      "animal": "Boar",
+      "difficulty": -1,
+      "requirement": "Weapon",
+      "meat": 4,
+      "pelts": 2,
+      "special": "Boars attack you if you fail."
+    },
+    {
+      "id": "hunt_6",
+      "animal": "Deer",
+      "difficulty": 0,
+      "requirement": "Weapon",
+      "meat": 5,
+      "pelts": 3
+    }
+  ],
+  "huntingMishaps": [
+    {
+      "id": "hunt_mishap_1",
+      "range": [
+        1
+      ],
+      "mishap": "Sprained Ankle",
+      "effect": "You fall or twist your ankle and suffer a critical injury, equivalent to result 25-26 in the table for blunt trauma on page 197."
+    },
+    {
+      "id": "hunt_mishap_2",
+      "range": [
+        2
+      ],
+      "mishap": "Lost Gear/Weapon",
+      "effect": "You lose some of your hunting gear or a weapon. The GM decides which."
+    },
+    {
+      "id": "hunt_mishap_3",
+      "range": [
+        3
+      ],
+      "mishap": "Torn Clothes",
+      "effect": "Your clothes are damaged. Your boots break or your robe rips on thorny plants or sharp rocks. You must roll for the effects of cold. Your clothes can be mended by making a successful CRAFTING roll."
+    },
+    {
+      "id": "hunt_mishap_4",
+      "range": [
+        4
+      ],
+      "mishap": "Trap",
+      "effect": "You step into another hunter's trap. It could be a snare, a net, or a covered pit. You suffer one point of damage to Strength and must make a MOVE roll to get out of the trap."
+    },
+    {
+      "id": "hunt_mishap_5",
+      "range": [
+        5
+      ],
+      "mishap": "Savage Animal",
+      "effect": "A wolf, bear or other wild animal feels threatened, and attacks you. The GM chooses an animal from the table on page 124 of the Gamemaster's Guide."
+    },
+    {
+      "id": "hunt_mishap_6",
+      "range": [
+        6
+      ],
+      "mishap": "Sick Prey",
+      "effect": "You bring down a random animal, but it is sick and whoever eats of its flesh is infected by a disease with a Virulence rating of 3. This is discovered during your next meal."
+    }
+  ],
+  "foragingMishaps": [
+    {
+      "id": "forage_mishap_1",
+      "range": [
+        1
+      ],
+      "mishap": "Poisonous",
+      "effect": "You find one unit of VEGETABLES, but it is poisonous, something you only discover during your next meal. The poison in the VEGETABLES has a Potency of 3."
+    },
+    {
+      "id": "forage_mishap_2",
+      "range": [
+        2
+      ],
+      "mishap": "Leeches",
+      "effect": "Blood sucking leeches bite into your flesh and you suffer 1 point of damage to Strength. The leeches can be removed by making a successful HEALING roll. If you fail the roll you suffer another point of damage, but manage to get them off anyway."
+    },
+    {
+      "id": "forage_mishap_3",
+      "range": [
+        3
+      ],
+      "mishap": "Sprained Ankle",
+      "effect": "You fall or twist your ankle and suffer a critical injury, equivalent to result 25-26 in the table for blunt trauma on page 197."
+    },
+    {
+      "id": "forage_mishap_4",
+      "range": [
+        4
+      ],
+      "mishap": "Torn Clothes",
+      "effect": "Your clothes are damaged. Your boots break or your robe snags on thorny plants or sharp rocks. You must roll for the effects of cold. Your clothes can be mended by making a successful CRAFTING roll."
+    },
+    {
+      "id": "forage_mishap_5",
+      "range": [
+        5
+      ],
+      "mishap": "Savage Animal",
+      "effect": "A wolf, bear or other wild animal feels threatened, and attacks you. The GM chooses an animal from the table on page 124 of the Gamemaster's Guide."
+    },
+    {
+      "id": "forage_mishap_6",
+      "range": [
+        6
+      ],
+      "mishap": "Persistent Animal",
+      "effect": "A squirrel, bird or other small animal follows you around and doesn't leave you alone. The animal causes trouble, described by the GM - it might make a noise at some inappropriate time, eat your food or steal something."
+    }
+  ],
+  "fishingMishaps": [
+    {
+      "id": "fish_mishap_1",
+      "range": [
+        1
+      ],
+      "mishap": "Snagged Hook/Net",
+      "effect": "Your hook or net snags on the bottom. You must make a MIGHT roll to be able to retrieve your fishing gear. If you fail, it is lost."
+    },
+    {
+      "id": "fish_mishap_2",
+      "range": [
+        2
+      ],
+      "mishap": "Hook in Finger",
+      "effect": "You manage to pierce your own finger with the hook, instead of hooking a fish. You suffer one point of damage to Strength. Re-roll if fishing with a net."
+    },
+    {
+      "id": "fish_mishap_3",
+      "range": [
+        3
+      ],
+      "mishap": "Broken Fishing Gear",
+      "effect": "Your fishing gear breaks. You need to repair it (a CRAFTING roll) or get new gear."
+    },
+    {
+      "id": "fish_mishap_4",
+      "range": [
+        4
+      ],
+      "mishap": "Mosquito Swarm",
+      "effect": "A large swarm of mosquitoes or gnats attacks you, driving you crazy with their bites and buzzing. They attack with four Base Dice, causing damage to Empathy."
+    },
+    {
+      "id": "fish_mishap_5",
+      "range": [
+        5
+      ],
+      "mishap": "Splash!",
+      "effect": "You lose your balance and fall into the water. See rules for swimming and drowning."
+    },
+    {
+      "id": "fish_mishap_6",
+      "range": [
+        6
+      ],
+      "mishap": "Attacked",
+      "effect": "A vicious fish or eel attacks you, causing a nasty bleeding wound. You suffer 1 point of damage to Strength."
+    }
+  ],
+  "makingCampMishaps": [
+    {
+      "id": "camp_mishap_11",
+      "range": [
+        11,
+        13
+      ],
+      "mishap": "Spoiled Water",
+      "effect": "The water you are carrying has spoiled. Everyone in the group must reduce their Resource Die for water by one step."
+    },
+    {
+      "id": "camp_mishap_14",
+      "range": [
+        14,
+        16
+      ],
+      "mishap": "Rotten Food",
+      "effect": "Your food has rotted or been infected by insects. Everyone in the group must reduce their Resource Die for food by one step."
+    },
+    {
+      "id": "camp_mishap_21",
+      "range": [
+        21,
+        25
+      ],
+      "mishap": "Bad Campsite",
+      "effect": "Your campsite turns out to be very uncomfortable to sleep in. No one in the group gets any SLEEP at all until you have found a new campsite."
+    },
+    {
+      "id": "camp_mishap_26",
+      "range": [
+        26,
+        32
+      ],
+      "mishap": "Downpour",
+      "effect": "A massive rainfall starts in the middle of the night. The camp is flooded and everything gets soaking wet. All adventurers must roll for the effects of cold, and no one gets any SLEEP this night."
+    },
+    {
+      "id": "camp_mishap_33",
+      "range": [
+        33,
+        36
+      ],
+      "mishap": "Fire Dies",
+      "effect": "The firewood is wet, and your campfire goes out. Everyone in the group must roll for the effects of cold."
+    },
+    {
+      "id": "camp_mishap_41",
+      "range": [
+        41,
+        42
+      ],
+      "mishap": "Fire!",
+      "effect": "Suddenly, the flames from your campfire spread out of control. Your tents, sleeping furs and other gear catch fire. Each adventurer suffers an attack with five Base Dice (Weapon Damage 1). Each adventurer must also make a MOVE roll to save her gear. Failure means that one piece of equipment (the GM decides which) is lost in the fire."
+    },
+    {
+      "id": "camp_mishap_43",
+      "range": [
+        43,
+        45
+      ],
+      "mishap": "Ants",
+      "effect": "Your camp sits right in the middle of an ant road. You all suffer 1 point of damage to Agility and no one gets any SLEEP here."
+    },
+    {
+      "id": "camp_mishap_46",
+      "range": [
+        46,
+        51
+      ],
+      "mishap": "Lice",
+      "effect": "A randomly selected adventurer has caught lice. It itches horribly, and she gets a rash all over the body. The victim suffers 1 point of damage to Agility each day and cannot SLEEP. A successful HEALING roll stops the effect."
+    },
+    {
+      "id": "camp_mishap_52",
+      "range": [
+        52,
+        54
+      ],
+      "mishap": "Mosquito Swarm",
+      "effect": "A large swarm of mosquitoes or gnats attacks the camp, driving everyone crazy with their bites and buzzing. They attack all adventurers with four Base Dice, causing damage to Empathy."
+    },
+    {
+      "id": "camp_mishap_55",
+      "range": [
+        55,
+        56
+      ],
+      "mishap": "Savage Animal",
+      "effect": "A wolf, bear or other wild animal feels threatened, and attacks you. The GM chooses an animal from the table on page 124 of the Gamemaster's Guide."
+    },
+    {
+      "id": "camp_mishap_61",
+      "range": [
+        61,
+        63
+      ],
+      "mishap": "Lost Gear",
+      "effect": "A randomly selected adventurer has lost a piece of gear. The GM decides what was lost, and if it can be found."
+    },
+    {
+      "id": "camp_mishap_64",
+      "range": [
+        64,
+        66
+      ],
+      "mishap": "Broken Gear",
+      "effect": "An item belonging to a randomly selected adventurer is broken. The GM decides what item it is. The item can be repaired with a CRAFTING roll."
+    }
+  ],
+  "seaTravelMishaps": [
+    {
+      "id": "sea_mishap_1",
+      "range": [
+        1
+      ],
+      "mishap": "Navigational Error",
+      "effect": "You sail off course and make no progress on the map during this Quarter Day."
+    },
+    {
+      "id": "sea_mishap_2",
+      "range": [
+        2
+      ],
+      "mishap": "Sudden Squall",
+      "effect": "A sudden squall makes your boat tilt suddenly. One important item falls into the water. The GM decides what it is."
+    },
+    {
+      "id": "sea_mishap_3",
+      "range": [
+        3
+      ],
+      "mishap": "Whirlpool",
+      "effect": "Your boat is caught in a whirlpool. The skipper must make a SURVIVAL roll (modified by the SAILOR talent). Failure means the boat runs aground and has to be repaired (a CRAFTING roll) before your journey can continue."
+    },
+    {
+      "id": "sea_mishap_4",
+      "range": [
+        4
+      ],
+      "mishap": "Leak",
+      "effect": "Your boat springs a leak and takes on water. The leak must be repaired (a CRAFTING roll), which takes one turn (15 minutes), but your journey can continue while you do so. If the leak is not repaired, the boat sinks after D6 hours."
+    },
+    {
+      "id": "sea_mishap_5",
+      "range": [
+        5
+      ],
+      "mishap": "Overboard",
+      "effect": "Someone in the group (GM's choice) falls overboard after a large wave hits the boat. See rules for swimming and drowning."
+    },
+    {
+      "id": "sea_mishap_6",
+      "range": [
+        6
+      ],
+      "mishap": "Grounding",
+      "effect": "Your boat runs aground and must be abandoned or repaired with a CRAFTING roll. The boat must be on the shore to be repaired."
+    }
+  ]
+}

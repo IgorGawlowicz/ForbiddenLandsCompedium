@@ -1,0 +1,110 @@
+{
+  "functions": [
+    {
+      "id": "function_bakery",
+      "name": "Bakery",
+      "rawMaterials": "200 Stone, 40 Wood",
+      "tools": "Sledgehammer, saw",
+      "time": "One week",
+      "requirement": "Fireplace, Builder talent",
+      "effect": "Each Quarter Day that the BAKERY is staffed, up to a dozen units of FLOUR can be converted into FOOD (bread)."
+    },
+    {
+      "id": "function_dovecote",
+      "name": "Dovecote",
+      "rawMaterials": "30 Wood",
+      "tools": "Saw, hammer",
+      "time": "One day",
+      "reputation": 1,
+      "requirement": "Successful ANIMAL HANDLING roll",
+      "effect": "Contains about a dozen pigeons. These can be transported in cages during journeys. When a homing pigeon is released, it flies home to the DOVECOTE."
+    },
+    {
+      "id": "function_dungeon",
+      "name": "Dungeon",
+      "rawMaterials": "50 Stone, 20 Iron",
+      "tools": "Sledgehammer, saw, hammer",
+      "time": "One week",
+      "reputation": 1,
+      "effect": "Holds up to four prisoners securely locked away."
+    },
+    {
+      "id": "function_field",
+      "name": "Field",
+      "rawMaterials": "-",
+      "tools": "Pickaxe and shovel",
+      "time": "One month",
+      "effect": "At one occasion during the FALL, you can harvest 300 units of GRAIN. The work takes one week and can be done by a PC or a FARMER."
+    },
+    {
+      "id": "function_fireplace",
+      "name": "Fireplace",
+      "rawMaterials": "20 Stone",
+      "time": "One day",
+      "effect": "Eliminates the effects of cold and darkness in the stronghold."
+    },
+    {
+      "id": "function_forge",
+      "name": "Forge",
+      "rawMaterials": "60 Iron, 400 Stone",
+      "tools": "Sledgehammer, hammer",
+      "time": "One week",
+      "reputation": 1,
+      "requirement": "Fireplace, Builder talent",
+      "effect": "Each Quarter Day staffed, up to a dozen units of IRON ORE can be turned into IRON."
+    },
+    {
+      "id": "function_ramparts",
+      "name": "Ramparts",
+      "rawMaterials": "600 Stone",
+      "time": "One month",
+      "reputation": 1,
+      "requirement": "Builder talent",
+      "effect": "Increases the Defense Rating of the stronghold by +2."
+    }
+  ],
+  "hirelings": [
+    {
+      "id": "hireling_baker",
+      "name": "Baker",
+      "salary": "6 copper",
+      "supply": "Common",
+      "effect": "Staffs the BAKERY."
+    },
+    {
+      "id": "hireling_guard",
+      "name": "Guard",
+      "salary": "1 silver",
+      "supply": "Common",
+      "effect": "An armed guard who watches your stronghold. GUARDS affect the Defense Rating of your stronghold."
+    },
+    {
+      "id": "hireling_handyman",
+      "name": "Handyman",
+      "salary": "3 copper",
+      "supply": "Common",
+      "effect": "Handles the general upkeep of the stronghold."
+    },
+    {
+      "id": "hireling_hunter",
+      "name": "Hunter",
+      "salary": "6 copper",
+      "supply": "Common",
+      "effect": "Produces one unit of MEAT and PELT per Quarter Day's work in the wilderness."
+    },
+    {
+      "id": "hireling_master_builder",
+      "name": "Master Builder",
+      "salary": "2 silver",
+      "supply": "Uncommon",
+      "effect": "Can build functions in the stronghold. The MASTER BUILDER automatically succeeds at building a function."
+    },
+    {
+      "id": "hireling_smith",
+      "name": "Smith",
+      "salary": "1 silver",
+      "supply": "Uncommon",
+      "effect": "Staffs the FORGE. Can also craft weapons, armor and other iron items."
+    }
+  ]
+}

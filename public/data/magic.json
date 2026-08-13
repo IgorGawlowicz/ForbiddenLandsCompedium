@@ -1,0 +1,778 @@
+{
+  "magicMishaps": [
+    {
+      "id": "mishap_11",
+      "range": [
+        11,
+        13
+      ],
+      "effect": "Someone witnesses your magic and tells others. Your Reputation increases one step."
+    },
+    {
+      "id": "mishap_14",
+      "range": [
+        14,
+        15
+      ],
+      "effect": "Your magic makes you very HUNGRY."
+    },
+    {
+      "id": "mishap_16",
+      "range": [
+        16,
+        21
+      ],
+      "effect": "The spell suddenly makes you very THIRSTY."
+    },
+    {
+      "id": "mishap_22",
+      "range": [
+        22,
+        23
+      ],
+      "effect": "The magic disturbs your sleep. You won't be able to sleep for D6 days, which makes you SLEEPY."
+    },
+    {
+      "id": "mishap_24",
+      "range": [
+        24,
+        25
+      ],
+      "effect": "Your spell drains your energy, inflicting 1 point of damage to Agility."
+    },
+    {
+      "id": "mishap_26",
+      "range": [
+        26,
+        31
+      ],
+      "effect": "Your magic hurts your body and you suffer 1 point of damage to Strength."
+    },
+    {
+      "id": "mishap_32",
+      "range": [
+        32,
+        33
+      ],
+      "effect": "You are overwhelmed by the power of your own magic and feel that people around you are mere ants compared to you. You suffer 1 point of damage to Empathy."
+    },
+    {
+      "id": "mishap_34",
+      "range": [
+        34,
+        35
+      ],
+      "effect": "The spell unleashes demonic visions which inflict 1 point of damage to Wits."
+    },
+    {
+      "id": "mishap_36",
+      "range": [
+        36,
+        41
+      ],
+      "effect": "The spell triggers a magical disease with a Virulence of 2D6. You and everyone within ARM'S LENGTH of you for the next Quarter Day are exposed to the contagion."
+    },
+    {
+      "id": "mishap_42",
+      "range": [
+        42,
+        45
+      ],
+      "effect": "The spell also affects a friend or other unintended victim. A healing or helping spell affects an enemy alongside the intended target."
+    },
+    {
+      "id": "mishap_46",
+      "range": [
+        46
+      ],
+      "effect": "Your magic permanently alters your appearance. The GM decides how."
+    },
+    {
+      "id": "mishap_51",
+      "range": [
+        51
+      ],
+      "effect": "The spell blinds you. You act as in total darkness for the next full day."
+    },
+    {
+      "id": "mishap_52",
+      "range": [
+        52,
+        55
+      ],
+      "effect": "The spell ravages your mind. Immediately roll for a critical injury (mental trauma)."
+    },
+    {
+      "id": "mishap_56",
+      "range": [
+        56
+      ],
+      "effect": "The force of the magic breaks bones in your body. Immediately roll for a critical injury (blunt force)."
+    },
+    {
+      "id": "mishap_61",
+      "range": [
+        61
+      ],
+      "effect": "Your magic attracts a demon from another dimension. The GM can create a demon randomly or create it herself. The demon appears within the next Quarter Day and will create all kinds of trouble."
+    },
+    {
+      "id": "mishap_62",
+      "range": [
+        62,
+        65
+      ],
+      "effect": "The spell backfires. An offensive spell affects you instead of your intended target. A protective or healing spell wounds instead of healing. A shape-shift goes horribly wrong and you become a dumb animal. A summoned undead, demon, or illusion turns against you. The GM specifies the details."
+    },
+    {
+      "id": "mishap_66",
+      "range": [
+        66
+      ],
+      "effect": "Your magic rips open a rift to another dimension, and a demon pulls you over to the other side. Time to make a new character. Your old character will come back as an NPC after D66 days but will be changed."
+    }
+  ],
+  "generalSpells": [
+    {
+      "id": "spell_magical_seal",
+      "name": "Magical Seal",
+      "rank": 1,
+      "range": "Arm's Length",
+      "duration": "Quarter Day",
+      "ingredient": "Piece of chalk",
+      "effect": "Using this spell, you protect a person or a location from magic. The Power Level of any spells cast against that person or place during the Quarter Day is decreased by the Power Level of the MAGICAL SEAL."
+    },
+    {
+      "id": "spell_sense_magic",
+      "name": "Sense Magic",
+      "rank": 1,
+      "range": "Short",
+      "duration": "Immediate",
+      "ingredient": "Divining rod",
+      "effect": "As a sorcerer or druid, you automatically sense whenever someone uses magic within SHORT range or if an item you hold is charged with magical power. If you want to know more about what kind of magic is involved, you must cast the SENSE MAGIC spell."
+    },
+    {
+      "id": "spell_dispel_magic",
+      "name": "Dispel Magic",
+      "rank": 2,
+      "isPowerWord": true,
+      "range": "Short",
+      "duration": "Immediate",
+      "ingredient": "Iron filings",
+      "effect": "You can interfere with the spells cast by other magic users. This spell is reactive and breaks the initiative order. You decrease the Power Level of your opponent's spell with the Power Level of your DISPEL."
+    },
+    {
+      "id": "spell_obscure_magic",
+      "name": "Obscure Magic",
+      "rank": 2,
+      "range": "Personal",
+      "duration": "Immediate",
+      "ingredient": "Piece of cloth",
+      "effect": "If you want to cast a spell unnoticed, you must OBSCURE your magic. This requires 1 extra Willpower Point that does not count toward the Power Level of the spell."
+    },
+    {
+      "id": "spell_bind_magic",
+      "name": "Bind Magic",
+      "rank": 3,
+      "isRitual": true,
+      "range": "Personal",
+      "duration": "Varies",
+      "ingredient": "Quill or chisel",
+      "effect": "Skilled Sorcerers and Druids can BIND spells to dead objects to create magical traps or powerful magical artifacts. You cast the spell like any other and choose how many Willpower Points to spend, but you must also spend extra WP to bind your spell to an object."
+    },
+    {
+      "id": "spell_transfer",
+      "name": "Transfer",
+      "rank": 3,
+      "range": "Arm's Length",
+      "duration": "Immediate",
+      "ingredient": "A drop of your blood",
+      "effect": "You can use this spell to steal Willpower Points from others or to give your WP to someone else. The base cost to cast the spell is 1 WP, and you can then take or give as many WP as you want."
+    }
+  ],
+  "disciplines": {
+    "healing": [
+      {
+        "id": "spell_cleanse_spirit",
+        "name": "Cleanse Spirit",
+        "rank": 1,
+        "range": "Arm's Length",
+        "duration": "Immediate",
+        "ingredient": "Burning candle",
+        "effect": "You can focus the forces of nature to enlighten dark souls. You immediately heal a number of Wits or Empathy points equal to the Power Level of your spell. You cannot heal yourself."
+      },
+      {
+        "id": "spell_healing_hands",
+        "name": "Healing Hands",
+        "rank": 1,
+        "range": "Arm's Length",
+        "duration": "Immediate",
+        "ingredient": "Clay",
+        "effect": "You can heal damage to Strength or Agility by laying your hands on the wounded. You immediately heal a number of points equal to the Power Level. This spell does not affect critical injuries. You cannot heal yourself."
+      },
+      {
+        "id": "spell_natures_cure",
+        "name": "Nature's Cure",
+        "rank": 1,
+        "range": "Arm's Length",
+        "duration": "Immediate",
+        "ingredient": "Healing herbs",
+        "effect": "You heal a sickness or cure the effects of poison. The Power Level of your spell must be equal to or higher than the Virulence or Potency rating divided by 3. Round down."
+      },
+      {
+        "id": "spell_banish_demon",
+        "name": "Banish Demon",
+        "rank": 2,
+        "range": "Near",
+        "duration": "Immediate",
+        "ingredient": "Holy symbol",
+        "effect": "This spell inflicts damage to Strength equal to the Power Level on a demonic target. This includes demons that do not suffer damage from physical weapons. The spell has no effect on demon-tainted creatures, only on true demons."
+      },
+      {
+        "id": "spell_mend_wounds",
+        "name": "Mend Wounds",
+        "rank": 2,
+        "range": "Arm's Length",
+        "duration": "Immediate",
+        "ingredient": "White moss",
+        "effect": "You can focus your magic powers to heal broken bones and bleeding wounds. This spell immediately heals a critical injury. A lethal injury requires Power Level 2."
+      },
+      {
+        "id": "spell_purge_undead",
+        "name": "Purge Undead",
+        "rank": 2,
+        "range": "Near",
+        "duration": "Immediate",
+        "ingredient": "Holy symbol",
+        "effect": "This spell inflicts damage to Strength equal to the Power Level on one undead target."
+      },
+      {
+        "id": "spell_resurrection",
+        "name": "Resurrection",
+        "rank": 3,
+        "range": "Arm's Length",
+        "duration": "Immediate",
+        "ingredient": "Item owned by the target",
+        "effect": "You can channel nature's forces to resurrect a dead person — not as undead, but truly alive. Within the same Quarter Day requires Power Level 1, within a full day requires Power Level 2, and within a week requires Power Level 3. If over a week has passed, the body is too decomposed."
+      },
+      {
+        "id": "spell_serenity",
+        "name": "Serenity",
+        "rank": 3,
+        "range": "Near",
+        "duration": "Immediate",
+        "ingredient": "Amulet",
+        "effect": "You spread harmony and serenity around you with this spell, which helps you in social conflicts. The victim of the spell will do what you want, without a roll to MANIPULATE. The spell can only be used against living humanoids."
+      },
+      {
+        "id": "spell_weathermaster",
+        "name": "Weathermaster",
+        "rank": 3,
+        "range": "Distant",
+        "duration": "Quarter Day",
+        "ingredient": "Feather",
+        "effect": "You are so in tune with the forces of nature that you can summon a drastic weather shift in the map hexagon where you are."
+      }
+    ],
+    "shapeshifting": [
+      {
+        "id": "spell_animal_speech",
+        "name": "Animal Speech",
+        "rank": 1,
+        "range": "Near",
+        "duration": "One turn (15 minutes)",
+        "ingredient": "Claw or tooth",
+        "effect": "This spell allows you to speak with a mammal. You can ask a number of questions equal to the Power Level of the spell. The animals never lie."
+      },
+      {
+        "id": "spell_cats_paw",
+        "name": "Cat's Paw",
+        "rank": 1,
+        "range": "Personal",
+        "duration": "Immediate",
+        "ingredient": "Cat's claw",
+        "effect": "You can meld your mind with the spirit of the cat, and move without a sound. You can cast this spell instead of rolling SNEAK, and you will succeed automatically. Each Power Level counts as one X."
+      },
+      {
+        "id": "spell_hawks_eye",
+        "name": "Hawk's Eye",
+        "rank": 1,
+        "range": "Distant",
+        "duration": "One turn (15 minutes)",
+        "ingredient": "Bird's claw",
+        "effect": "You can meld your mind with that of a hawk and gain its inhuman sight. You can see the details of anything within DISTANT range."
+      },
+      {
+        "id": "spell_beastmaster",
+        "name": "Beastmaster",
+        "rank": 2,
+        "range": "Near",
+        "duration": "One turn (15 minutes)",
+        "ingredient": "Claw or tooth",
+        "effect": "You can bend animals, both wild and tame, to your will. You cannot control an animal with a Strength higher than twice the Power Level. You can only control one animal at a time. This spell cannot be used against monsters."
+      },
+      {
+        "id": "spell_bears_claw",
+        "name": "Bear's Claw",
+        "rank": 2,
+        "range": "Arm's Length",
+        "duration": "Immediate",
+        "ingredient": "Bear's claw",
+        "effect": "You can strike your enemy with the force of a great bear. You hit automatically and cause damage equal to the Power Level. The attack cannot be PARRIED or DODGED, but armor has normal effect."
+      },
+      {
+        "id": "spell_deers_dash",
+        "name": "Deer's Dash",
+        "rank": 2,
+        "range": "Personal",
+        "duration": "Immediate",
+        "ingredient": "Horn of a Deer",
+        "effect": "You can run with the speed of a deer for a short distance. This spell allows you to RUN (one action) with a Movement Rate equal to the Power Level plus 1. Casting this spell does not count as an action in itself."
+      },
+      {
+        "id": "spell_primal_soul",
+        "name": "Primal Soul",
+        "rank": 3,
+        "range": "Long",
+        "duration": "One turn (15 minutes)",
+        "ingredient": "Claw or tooth",
+        "effect": "You can awaken primal emotions in the minds of others. The Power Level must be equal to or higher than the victim's current Wits score. For example, you can bring out the rage of a boar, the laziness of a cat or the timidity of a sparrow. Exactly how the victim reacts is up to the GM. If you want to affect the mood of a crowd in a more general way, a small crowd requires a Power Level of 2, a big crowd requires 3, and a whole village 4."
+      },
+      {
+        "id": "spell_animal_form",
+        "name": "Animal Form",
+        "rank": 3,
+        "range": "Personal",
+        "duration": "Immediate",
+        "ingredient": "Claw or tooth",
+        "effect": "You can shapeshift completely, and take the form of an animal. You cannot choose an animal with a Strength higher than twice the Power Level. You get the Strength and Agility of the animal while you are in animal form. Your Wits and Empathy drop to 1 each while in animal form. You also get access to the animal's natural attacks. Shifting back to your normal form requires that you cast the spell again."
+      }
+    ],
+    "awareness": [
+      {
+        "id": "spell_lightbringer",
+        "name": "Lightbringer",
+        "rank": 1,
+        "range": "Near",
+        "duration": "One turn per Power Level",
+        "ingredient": "Wand (can be reused)",
+        "effect": "You summon a bright light that dispels all shadows within NEAR range, i.e., in the same Zone as you."
+      },
+      {
+        "id": "spell_true_sight",
+        "name": "True Sight",
+        "rank": 1,
+        "range": "Distant",
+        "duration": "One round",
+        "ingredient": "Magnifying glass",
+        "effect": "You can enhance your vision to be unnaturally sharp, and see details at DISTANT range as if you stood right next to the object. TRUE SIGHT also lets you see in darkness, through smoke and fog, and automatically see through any kind of disguise or shapeshift. You must have a clear line of sight to whatever you want to look at."
+      },
+      {
+        "id": "spell_words_on_wind",
+        "name": "Words on the Wind",
+        "rank": 1,
+        "range": "Distant",
+        "duration": "One turn per Power Level",
+        "ingredient": "Funnel or sea shell",
+        "effect": "You can enhance your hearing magically and hear specific sounds up to DISTANT range as clearly as if you stood right where they emanate from."
+      },
+      {
+        "id": "spell_farsight",
+        "name": "Farsight",
+        "rank": 2,
+        "range": "Varies",
+        "duration": "One turn (15 minutes)",
+        "ingredient": "Map",
+        "effect": "You can let your inner eye wander across vast distances. Power Level 1 lets you view a place at LONG range. Power Level 2 reaches across the same map hex. Further away requires Power Level 3. Viewing a location that you haven't been to before increases the required Power Level by 2. Your visions are often fragmented and cryptic."
+      },
+      {
+        "id": "spell_true_path",
+        "name": "True Path",
+        "rank": 2,
+        "range": "Personal",
+        "duration": "Immediate",
+        "ingredient": "Scales (can be reused)",
+        "effect": "This spell can guide you to the right path when you face a difficult decision. Once you have cast the spell, the GM must tell you which decision or choice she believes is the wisest."
+      },
+      {
+        "id": "spell_visions_past",
+        "name": "Visions of the Past",
+        "rank": 2,
+        "range": "Short",
+        "duration": "One turn (15 minutes)",
+        "ingredient": "Item from the time",
+        "effect": "You can see events that have transpired in the past at the location where you are. Power Level 1 lets you see one day back in time, Power Level 2 one year, and Power Level 3 hundreds of years. Your visions are often fragmented and cryptic."
+      },
+      {
+        "id": "spell_divination",
+        "name": "Divination",
+        "rank": 3,
+        "isRitual": true,
+        "range": "Near",
+        "duration": "One turn (15 minutes)",
+        "ingredient": "Crystal ball or fish guts",
+        "effect": "If you perform a seance, you can see visions of the future. You ask the GM questions about yourself or someone else present at the seance. The GM answers as best she can. The answer must be brief, and is often ambiguous and cryptic. The answer can also come in the form of a sign of happiness, or a foreboding sign of ill fortune."
+      },
+      {
+        "id": "spell_intuition",
+        "name": "Intuition",
+        "rank": 3,
+        "range": "Personal",
+        "duration": "Immediate",
+        "ingredient": "Related item",
+        "effect": "You can ask a short 'yes' or 'no' question about anything in the world. The GM must answer 'yes,' 'no,' or 'maybe.' She cannot lie. The GM can choose 'maybe' even if she knows the answer, but believes that the true answer may disrupt the game. Note that true or false is not an objective fact, but is defined by who is asking the question."
+      },
+      {
+        "id": "spell_telepathy",
+        "name": "Telepathy",
+        "rank": 3,
+        "range": "Near",
+        "duration": "One turn (15 minutes)",
+        "ingredient": "Item belonging to the victim",
+        "effect": "You can read the surface thoughts of another person for a few minutes. Digging deeper for memories is harder, and requires Power Level 2 or even more. You can also use this spell to send your own thoughts to another person. In that case, the range is LONG if you know the target well. By sending thoughts of pain and suffering, you can inflict damage to Wits or Empathy equal to the Power Level. No effect on monsters."
+      }
+    ],
+    "symbolism": [
+      {
+        "id": "spell_entice",
+        "name": "Entice",
+        "rank": 1,
+        "range": "Short",
+        "duration": "Immediate",
+        "ingredient": "Symbol",
+        "effect": "The symbol lures the victim, who must make an INSIGHT roll with a negative modification equal to the Power Level. If the roll fails, the victim must RUN to within ARM'S LENGTH of the symbol, spending all his normal actions to do so. When the victim reaches the symbol, or if the symbol is moved, the effect is broken. No effect on monsters."
+      },
+      {
+        "id": "spell_horrify",
+        "name": "Horrify",
+        "rank": 1,
+        "range": "Short",
+        "duration": "Immediate",
+        "ingredient": "Symbol",
+        "effect": "The symbol awakens a deep fear in the victim, who suffers damage to Wits equal to the Power Level. No effect on monsters."
+      },
+      {
+        "id": "spell_paralyze",
+        "name": "Paralyze",
+        "rank": 1,
+        "range": "Short",
+        "duration": "Immediate",
+        "ingredient": "Symbol",
+        "effect": "The hypnotizing power of the symbol mesmerizes your opponent. At Power Level 1, the victim loses his fast action in the round, or in the next round if he has already used it. At Power Level 2, he loses his slow action. At Power Level 3, he loses both actions, and at Power Level 4, he also loses any bonus actions from talents. No effect on monsters."
+      },
+      {
+        "id": "spell_blind",
+        "name": "Blind",
+        "rank": 2,
+        "range": "Short",
+        "duration": "Quarter Day",
+        "ingredient": "Symbol",
+        "effect": "The victim must make an INSIGHT roll with a negative modification equal to the Power Level. If the roll fails, the symbol blinds the victim. The effect of this blindness is the same as for being in total darkness. On victims without Wits, such as animals, the effect is automatic, but the spell has no effect on monsters."
+      },
+      {
+        "id": "spell_illusion",
+        "name": "Illusion",
+        "rank": 2,
+        "range": "Short",
+        "duration": "One turn (15 minutes)",
+        "ingredient": "Symbol",
+        "effect": "You make the victim see or hear something that isn't there, or hide something that otherwise would be seen. A small item requires Power Level 1, humanoid size requires Power Level 2, house size requires Power Level 3. Only one person is affected. The victim can see through the illusion with an INSIGHT roll, but gets a penalty equal to the Power Level. No effect on monsters."
+      },
+      {
+        "id": "spell_mind_trick",
+        "name": "Mind Trick",
+        "rank": 2,
+        "isPowerWord": true,
+        "range": "Short",
+        "duration": "One round",
+        "ingredient": "Symbol",
+        "effect": "You can force an NPC to refrain from an action she would otherwise have performed. It must be a discreet action, something you can forget by being absent-minded. An example could be that a guard lets a PC pass without confirming who she is or that someone leaves their keys on a table. The spell cannot be used in combat."
+      },
+      {
+        "id": "spell_puppeteer",
+        "name": "Puppeteer",
+        "rank": 3,
+        "range": "Near",
+        "duration": "One round",
+        "ingredient": "Symbol",
+        "effect": "You can take complete control of your victim's actions. The victim must make an INSIGHT roll with a negative modification equal to the Power Level. If the roll fails, the victim becomes a puppet without control of his own body. This control only lasts until the victim's next ordinary turn in the initiative order, and covers one fast and one slow action. The victim cannot perform reactive actions or bonus actions from talents before the PUPPETEER's actions are performed. No effect on monsters."
+      },
+      {
+        "id": "spell_power_rune",
+        "name": "Power Rune",
+        "rank": 3,
+        "isRitual": true,
+        "range": "Arm's Length",
+        "duration": "Immediate",
+        "ingredient": "Symbol",
+        "effect": "You can charge a symbol with power. The symbol must be drawn on or carved into an object, which is then charged with a number of Willpower Points equal to the Power Level. You can use the symbol later to cast spells, emptying its stored Willpower Points. You don't need to BIND magic to use this spell. Other spellbinders skilled in the art of runes can use your POWER RUNES if they can access them, so keep them to yourself!"
+      },
+      {
+        "id": "spell_portal",
+        "name": "Portal",
+        "rank": 3,
+        "isRitual": true,
+        "range": "Near",
+        "duration": "Quarter Day per Power Level",
+        "ingredient": "Symbol",
+        "effect": "This powerful ritual tears a hole in the veil between worlds and opens a path between them. This is a very risky undertaking, since you run the risk of running into all sorts of demons and other malevolent creatures on the other side. The spell BIND DEMON is very useful here. Another use for this spell is creating a new PORTAL on the other side, which can lead you anywhere you want in the Forbidden Lands."
+      }
+    ],
+    "stoneSong": [
+      {
+        "id": "spell_dust_from_deep",
+        "name": "Dust from the Deep",
+        "rank": 1,
+        "range": "Near",
+        "duration": "One round",
+        "ingredient": "A fistful of sand",
+        "effect": "The spell blows a thick cloud of rock dust from the ground to cover the Zone you are in. The dust blocks sight through the Zone and lets you flee combat without rolling for MOVE. This spell can only be used in the MOUNTAIN terrain type or inside a CAVE."
+      },
+      {
+        "id": "spell_stun",
+        "name": "Stun",
+        "rank": 1,
+        "range": "Short",
+        "duration": "Immediate",
+        "ingredient": "Horn",
+        "effect": "Your mighty voice is so strong that people around you are stunned. Your song causes 1 point of damage to Agility per Power Level. You can distribute the damage across as many opponents as you want. The targets may attempt to resist the effect by rolling for INSIGHT — each X rolled negates 1 point of damage. No effect against monsters."
+      },
+      {
+        "id": "spell_voice_mountain",
+        "name": "Voice of the Mountain",
+        "rank": 1,
+        "isRitual": true,
+        "range": "Varies",
+        "duration": "Quarter Day",
+        "ingredient": "Flute",
+        "effect": "You can speak to the mountain and listen to its words. The mountain can answer simple questions about what has happened at the location before (events over the last day require Power Level 1, events one year back require Power Level 2, events even further back require Power Level 3) or what is happening in the area right now (SHORT range requires Power Level 1, LONG range Power Level 2, anything within the map hex Power Level 3). This spell can only be used in the MOUNTAIN terrain type or inside a CAVE."
+      },
+      {
+        "id": "spell_stonesmith",
+        "name": "Stonesmith",
+        "rank": 2,
+        "isRitual": true,
+        "range": "Varies",
+        "duration": "Immediate",
+        "ingredient": "Lyre",
+        "effect": "Your song can shape stone according to your will. This spell lets you create a wall, build a bridge, or raise a staircase from the ground. You can only create crude constructions. Power Level 1 will summon a construction in the same Zone as you. Every Power Level beyond that allows you to create something that stretches into one more neighboring Zone. For example, Power Level 4 lets you summon a construction reaching across four Zones."
+      },
+      {
+        "id": "spell_stone_storm",
+        "name": "Stone Storm",
+        "rank": 2,
+        "range": "Short",
+        "duration": "Immediate",
+        "ingredient": "Pebbles",
+        "effect": "Your song can move rocks so fast that you can hurl stones and rocks at an enemy in combat. The damage (to Strength) from your attack is equal to the Power Level. Armor works normally. This spell can only be used where there are loose stones for you to throw."
+      },
+      {
+        "id": "spell_wither",
+        "name": "Wither",
+        "rank": 2,
+        "range": "Near",
+        "duration": "Immediate",
+        "ingredient": "Harp",
+        "effect": "Your song can wither stone, allowing you to break down walls and fortifications within NEAR range. The thickness of the barrier determines the Power Level required — every half-meter requires one Power Level."
+      },
+      {
+        "id": "spell_earthquake",
+        "name": "Earthquake",
+        "rank": 3,
+        "range": "Short",
+        "duration": "Immediate",
+        "ingredient": "Drum",
+        "effect": "Your song is charged with so much power that you make the very ground shake and tear. You can use the spell to tear down a wall or fortifications or inflict damage on a victim. The damage caused is equal to the Power Level."
+      },
+      {
+        "id": "spell_iron_song",
+        "name": "Iron Song",
+        "rank": 3,
+        "isRitual": true,
+        "range": "Varies",
+        "duration": "Immediate",
+        "ingredient": "Hammer",
+        "effect": "Your voice doesn't only affect stone, but also metals that have been mined from the mountain. This ritual allows you to create weapons and other items of metal, but also, for example, to bend prison bars and open shackles. You can create all metal weapons from the weapons tables with a Gear Bonus equal to the Power Level, up to a maximum of +3. The weapon's other stats are according to the weapons table. When you use IRON SONG, you must have access to the right raw materials, as if you are using CRAFTING to create an object."
+      },
+      {
+        "id": "spell_summon_golem",
+        "name": "Summon Golem",
+        "rank": 3,
+        "range": "Near",
+        "duration": "Quarter Day",
+        "ingredient": "Stone figurine",
+        "effect": "Your song can summon servant creatures from the very rock. This golem obeys your orders during the present Quarter Day, then it turns into an inanimate statue. The golem can only perform basic tasks and it must remain within your View. The stats depend on Power Level: Power Level 1 creates Strength 2, Agility 1, Armor Rating 3. Every increase in Power Level increases both Strength and Armor Rating by 1. You can also use the Power Level to create more golems at the same time — every increase in Power Level creates an additional golem. This spell can only be used in MOUNTAIN terrain or in a CAVE."
+      }
+    ],
+    "bloodMagic": [
+      {
+        "id": "spell_firewalker",
+        "name": "Firewalker",
+        "rank": 1,
+        "range": "Personal",
+        "duration": "Quarter Day",
+        "ingredient": "Drop of blood",
+        "effect": "You can make yourself completely immune to heat and cold. You take no damage from fire."
+      },
+      {
+        "id": "spell_stir_blood",
+        "name": "Stir the Blood",
+        "rank": 1,
+        "range": "Short",
+        "duration": "One turn (15 minutes)",
+        "ingredient": "Chalice of wine",
+        "effect": "Using this spell, you stir your victim's blood and bring out strong emotions such as lust, fear or rage. The victim must give in to these emotions in some way — exactly how depends on the individual and the situation. The GM determines the details. The spell has no effect in combat and cannot be used against monsters."
+      },
+      {
+        "id": "spell_bind_demon",
+        "name": "Bind Demon",
+        "rank": 2,
+        "range": "Short",
+        "duration": "Quarter Day",
+        "ingredient": "Pentagram",
+        "effect": "This spell allows you to bend demonic creatures from other worlds to your will. The demon can resist the spell with a successful INSIGHT roll with a negative modification equal to the Power Level. Keep in mind that demons rarely react well to magicians' attempts to BIND them, so be ready for any consequences."
+      },
+      {
+        "id": "spell_blood_bond",
+        "name": "Blood Bond",
+        "rank": 2,
+        "range": "Arm's Length",
+        "duration": "Immediate",
+        "ingredient": "Your own or the target's blood",
+        "effect": "You can transfer blood, and the inherent energy of it, to or from another being of the same kin as yourself. You can transfer a number of attribute points (of any attribute) equal to the Power Level to or from the target. The starting attribute rating cannot be surpassed. Attribute points lost in this way can be recovered normally. An unwilling victim can make an INSIGHT roll with a negative modification equal to the Power Level to resist. The spell can be used to get a Broken person up on her feet, but it has no effect on critical injuries."
+      },
+      {
+        "id": "spell_immolate",
+        "name": "Immolate",
+        "rank": 2,
+        "range": "Near",
+        "duration": "Immediate",
+        "ingredient": "Torch or open fire",
+        "effect": "You can heat up your victim's blood to the point where he literally bursts into flames. The spell inflicts damage to Strength equal to the Power Level and keeps inflicting 1 point of damage per round until the victim puts the fire out with a successful MOVE roll (slow action). Armor does not protect against this spell."
+      },
+      {
+        "id": "spell_blood_channeling",
+        "name": "Blood Channeling",
+        "rank": 3,
+        "range": "Personal",
+        "duration": "One round",
+        "ingredient": "Living victim",
+        "effect": "This spell concentrates the energy of the sorcerer's own blood. You gain a number of Willpower Points equal to twice the Power Level. The effect is temporary, however. Your newly won Willpower Points must be used in the next round, or they are lost. If you use a living sacrifice as an ingredient for your spell, it must be sacrificed before you cast the spell. A small animal is enough."
+      },
+      {
+        "id": "spell_blood_curse",
+        "name": "Blood Curse",
+        "rank": 3,
+        "isRitual": true,
+        "range": "Unlimited",
+        "duration": "Quarter Day per Power Level",
+        "ingredient": "Hair from or part of the victim's body",
+        "effect": "You place a blood curse on your victim, who must be a living humanoid. You must know your victim's name and know where he is, at least approximately. The victim suffers damage to an attribute of your choice. The amount of damage equals the Power Level and the victim takes 1 point of damage per Quarter Day until the full effect is reached."
+      },
+      {
+        "id": "spell_bind_soul",
+        "name": "Bind Soul",
+        "rank": 3,
+        "isRitual": true,
+        "range": "Arm's Length",
+        "duration": "Varies",
+        "ingredient": "Sacrificial knife",
+        "effect": "Through this ritual, you can extract a victim's soul from his blood and capture it in a vessel of some kind (such as a mirror, a jewel, or a weapon). Your victim must make an INSIGHT roll with a negative modification equal to the Power Level. If the roll fails, the victim is bound to the vessel for a Quarter Day. Making the effect last one full day requires Power Level 2 or higher, and if you want the victim to remain in the vessel forever — or up to a time of your choosing — it requires Power Level 3. You can specify a condition that must be filled to free the soul. The victim can be freed by a DISPEL MAGIC. While the soul is bound, the body is unconscious and can be killed with a COUP DE GRACE or possessed by another restless spirit."
+      }
+    ],
+    "deathMagic": [
+      {
+        "id": "spell_befoul",
+        "name": "Befoul",
+        "rank": 1,
+        "range": "Near",
+        "duration": "Immediate",
+        "ingredient": "Rotten food",
+        "effect": "You can let death and decay seep into food. You can BEFOUL a unit of FOOD per Power Level making it unfit for consumption. The FOOD turns into a poison with a Potency equal to the Power Level multiplied by 3."
+      },
+      {
+        "id": "spell_chill_grave",
+        "name": "Chill of the Grave",
+        "rank": 1,
+        "range": "Arm's Length",
+        "duration": "One round per Power Level",
+        "ingredient": "A piece of crystal",
+        "effect": "You let the unrelenting cold of death seep into your victim. The victim becomes COLD, immediately suffering 1 point of damage to both Strength and Wits as a result. The victim continues to suffer 1 point of damage to these attributes each round, until the total amount of damage (to each attribute) equals the Power Level. No effect on monsters."
+      },
+      {
+        "id": "spell_contaminate",
+        "name": "Contaminate",
+        "rank": 1,
+        "range": "Arm's Length",
+        "duration": "Immediate",
+        "ingredient": "Sick animal",
+        "effect": "You can create horrid contagions with which to torment your enemies. Your victim, who must be a living humanoid, contracts a disease with a Virulence equal to the Power Level multiplied by 3. Feel free to describe the nature of the contagion in detail."
+      },
+      {
+        "id": "spell_ghoulish_aura",
+        "name": "Ghoulish Aura",
+        "rank": 1,
+        "range": "Short",
+        "duration": "Immediate",
+        "ingredient": "Hood",
+        "effect": "Your murky appearance instills unease and fear in your victim. He suffers damage to Empathy equal to the Power Level. This spell can only be used against living humanoids."
+      },
+      {
+        "id": "spell_hand_doom",
+        "name": "Hand of Doom",
+        "rank": 2,
+        "range": "Near",
+        "duration": "Immediate",
+        "ingredient": "Severed hand",
+        "effect": "You can claw your way to your victim's heart magically and squeeze the life from him. This spell inflicts damage to Strength equal to the Power Level. You can extend the range to SHORT if you spend an extra Willpower Point (this does not count towards the Power Level). This spell can only be used against living humanoids."
+      },
+      {
+        "id": "spell_raise_dead",
+        "name": "Raise the Dead",
+        "rank": 2,
+        "isRitual": true,
+        "range": "Near",
+        "duration": "Quarter Day",
+        "ingredient": "Item belonging to the dead",
+        "effect": "The main task of Death Magic is awakening the dead. In its simplest form, this ritual is used to reanimate one dead humanoid or animal, which will become a rank 1 undead. For each Power Level beyond the first, you can reanimate one more undead, or increase the rank of all undead raised by the spell by one. A rank 1 undead has little to no mental capacity, but will obey simple commands and can use weapons and simple tools. The undead has the same Strength it did in life, Agility is decreased by 1 (no lower than 1), and it has no Wits or Empathy. Skills based on Strength and Agility are retained. Rank 2 undead can be enhanced: STRONGER (+1 Strength), SMARTER (regains Wits/Empathy with all scores lowered by 1), or DURABLE (duration doubled). RAISE THE DEAD can also be used to take control of 'restless dead.'"
+      },
+      {
+        "id": "spell_speak_dead",
+        "name": "Speak to the Dead",
+        "rank": 2,
+        "range": "Near",
+        "duration": "One turn (15 minutes)",
+        "ingredient": "Body part from a dead person",
+        "effect": "You can speak with the dead. You must be within NEAR range of where the victim died or lies buried. You must know the victim's name. You can speak with the dead for a few minutes and ask a few simple questions. The GM decides what the dead can and will answer — the dead aren't always cooperative! If the victim's remains are reasonably intact you can speak directly with the corpse, otherwise you hear the dead as a disembodied ghost voice in your head. This spell cannot be used against undead."
+      },
+      {
+        "id": "spell_steal_life",
+        "name": "Steal Life",
+        "rank": 3,
+        "isRitual": true,
+        "range": "Near",
+        "duration": "Immediate",
+        "ingredient": "A living animal",
+        "effect": "You can suck the life from living plants and animals around you. You gain a number of Willpower Points equal to twice the Power Level. The ritual can only be used in an environment where there is vegetation and so cannot be used indoors or on a rocky mountain side. When you perform the ritual all animals and plants within NEAR range — in the same Zone as you — die. This also applies to humans and other kin."
+      },
+      {
+        "id": "spell_terror",
+        "name": "Terror",
+        "rank": 3,
+        "range": "Short",
+        "duration": "Immediate",
+        "ingredient": "Skull",
+        "effect": "You can instill a horrible, unbearable fear in your victim, whose mind is flooded by images of his own aging and death. The victim suffers damage to both Wits and Empathy equal to the Power Level. This spell only works on living humanoids."
+      },
+      {
+        "id": "spell_weight_ages",
+        "name": "Weight of Ages",
+        "rank": 3,
+        "range": "Arm's Length",
+        "duration": "Immediate",
+        "ingredient": "Scalp with white hair",
+        "effect": "You can speed up the aging process of a living being. The victim immediately ages 10 years per Power Level. If the victim as a result of this changes his age category, he permanently loses one point in an attribute of his choice. If the victim ages past twice the maximum age for an Adult (for example, 100 years for a human), he withers and dies. This spell has no effect on elves or monsters."
+      }
+    ]
+  }
+}
