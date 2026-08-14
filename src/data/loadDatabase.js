@@ -22,6 +22,7 @@ export async function loadDatabase() {
 
   return {
     metadata: parts.metadata ?? {},
+    references: parts.references ?? { index: { byId: {}, byType: {}, aliases: {} }, unresolved: [] },
     characters: parts.characters ?? { kins: [], professions: [], skills: [] },
     talents: parts.talents ?? { kinTalents: [], professionTalents: {}, generalTalents: [] },
     combat: parts.combat ?? { weapons: { melee: [], ranged: [] }, armor: [], shields: [], conditions: [] },

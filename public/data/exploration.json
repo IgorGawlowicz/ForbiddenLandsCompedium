@@ -5,70 +5,92 @@
       "name": "Plains",
       "movement": "Open terrain",
       "forage": -1,
-      "hunt": 1
+      "hunt": 1,
+      "references": []
     },
     {
       "id": "terrain_forest",
       "name": "Forest",
       "movement": "Open terrain",
       "forage": 1,
-      "hunt": 1
+      "hunt": 1,
+      "references": []
     },
     {
       "id": "terrain_dark_forest",
       "name": "Dark Forest",
       "movement": "Difficult terrain",
       "forage": -1,
-      "hunt": 0
+      "hunt": 0,
+      "references": []
     },
     {
       "id": "terrain_hills",
       "name": "Hills",
       "movement": "Open terrain",
       "forage": 0,
-      "hunt": 0
+      "hunt": 0,
+      "references": []
     },
     {
       "id": "terrain_mountains",
       "name": "Mountains",
       "movement": "Difficult terrain",
       "forage": -2,
-      "hunt": -1
+      "hunt": -1,
+      "references": [
+        {
+          "targetId": "spell_dust_from_deep",
+          "type": "spell",
+          "context": "Required for some spells"
+        }
+      ]
     },
     {
       "id": "terrain_high_mountains",
       "name": "High Mountains",
       "movement": "Impassable",
       "forage": "-",
-      "hunt": "-"
+      "hunt": "-",
+      "references": []
     },
     {
       "id": "terrain_lake_river",
       "name": "Lake/River",
       "movement": "Requires a boat or raft",
       "forage": "-",
-      "hunt": 0
+      "hunt": 0,
+      "references": [
+        {
+          "targetId": "rule_fish",
+          "type": "rule",
+          "context": "Can fish here"
+        }
+      ]
     },
     {
       "id": "terrain_marshlands",
       "name": "Marshlands",
       "movement": "Difficult terrain",
       "forage": 1,
-      "hunt": -1
+      "hunt": -1,
+      "references": []
     },
     {
       "id": "terrain_quagmire",
       "name": "Quagmire",
       "movement": "Requires a raft",
       "forage": -1,
-      "hunt": 0
+      "hunt": 0,
+      "references": []
     },
     {
       "id": "terrain_ruins",
       "name": "Ruins",
       "movement": "Difficult terrain",
       "forage": -2,
-      "hunt": -1
+      "hunt": -1,
+      "references": []
     }
   ],
   "hiking": {
@@ -108,7 +130,14 @@
         "Evening": "Dark",
         "Nighttime": "Dark"
       }
-    }
+    },
+    "references": [
+      {
+        "targetId": "rule_darkness",
+        "type": "rule",
+        "context": "Darkness rules"
+      }
+    ]
   },
   "leadingTheWayMishaps": [
     {
@@ -118,7 +147,14 @@
         12
       ],
       "mishap": "Quicksand",
-      "effect": "The ground gives way under your feet. You have walked into an area of quicksand. You are completely stuck, and you must roll MIGHT to escape. If you fail, you suffer 1 point of damage to Agility and must roll again. Whoever pulls free can help anyone who is still stuck. You also need to go around the treacherous area and won't make any progress on the map during this Quarter Day."
+      "effect": "The ground gives way under your feet. You have walked into an area of quicksand. You are completely stuck, and you must roll MIGHT to escape. If you fail, you suffer 1 point of damage to Agility and must roll again. Whoever pulls free can help anyone who is still stuck. You also need to go around the treacherous area and won't make any progress on the map during this Quarter Day.",
+      "references": [
+        {
+          "targetId": "skill_might",
+          "type": "skill",
+          "context": "Uses Might"
+        }
+      ]
     },
     {
       "id": "lead_mishap_13",
@@ -127,7 +163,19 @@
         21
       ],
       "mishap": "Blocked Terrain",
-      "effect": "The way forward is blocked by rocks, fallen trees, thick shrubbery, or flooding (depending on the terrain type in the hex). You must roll MIGHT or MOVE to be able to move forward. If you fail, you suffer 1 point of damage to Strength and must roll again. Anyone who rolls successfully can help anyone who did not. You won't make any progress on the map during this Quarter Day."
+      "effect": "The way forward is blocked by rocks, fallen trees, thick shrubbery, or flooding (depending on the terrain type in the hex). You must roll MIGHT or MOVE to be able to move forward. If you fail, you suffer 1 point of damage to Strength and must roll again. Anyone who rolls successfully can help anyone who did not. You won't make any progress on the map during this Quarter Day.",
+      "references": [
+        {
+          "targetId": "skill_might",
+          "type": "skill",
+          "context": "Uses Might"
+        },
+        {
+          "targetId": "skill_move",
+          "type": "skill",
+          "context": "Uses Move"
+        }
+      ]
     },
     {
       "id": "lead_mishap_22",
@@ -136,7 +184,14 @@
         26
       ],
       "mishap": "Lost",
-      "effect": "You realize that you have walked in a circle. You are lost and won't make any progress on the map during this Quarter Day. Your pathfinder must also roll SURVIVAL successfully to find her way out of the hexagon. One roll can be made per Quarter Day."
+      "effect": "You realize that you have walked in a circle. You are lost and won't make any progress on the map during this Quarter Day. Your pathfinder must also roll SURVIVAL successfully to find her way out of the hexagon. One roll can be made per Quarter Day.",
+      "references": [
+        {
+          "targetId": "skill_survival",
+          "type": "skill",
+          "context": "Uses Survival"
+        }
+      ]
     },
     {
       "id": "lead_mishap_31",
@@ -145,7 +200,14 @@
         32
       ],
       "mishap": "Sprained Ankle",
-      "effect": "Your pathfinder falls or twists her ankle and suffers a critical injury, equivalent to result 25-26 in the table for blunt trauma."
+      "effect": "Your pathfinder falls or twists her ankle and suffers a critical injury, equivalent to result 25-26 in the table for blunt trauma.",
+      "references": [
+        {
+          "targetId": "bluntForce",
+          "type": "critical",
+          "context": "Roll on Blunt Force critical table"
+        }
+      ]
     },
     {
       "id": "lead_mishap_33",
@@ -154,7 +216,19 @@
         34
       ],
       "mishap": "Torn Clothes",
-      "effect": "Your clothes are damaged. Your boots break or your robe rips on thorny plants or sharp rocks. You must roll for the effects of cold. Your clothes can be mended by making a successful CRAFTING roll."
+      "effect": "Your clothes are damaged. Your boots break or your robe rips on thorny plants or sharp rocks. You must roll for the effects of cold. Your clothes can be mended by making a successful CRAFTING roll.",
+      "references": [
+        {
+          "targetId": "skill_crafting",
+          "type": "skill",
+          "context": "Can be repaired with Crafting"
+        },
+        {
+          "targetId": "condition_cold",
+          "type": "condition",
+          "context": "Risk of cold"
+        }
+      ]
     },
     {
       "id": "lead_mishap_35",
@@ -163,7 +237,14 @@
         36
       ],
       "mishap": "Landslide",
-      "effect": "You are walking in rough terrain when the ground suddenly opens beneath your feet. You must roll MOVE - if you fail, you suffer an attack with four Base Dice and Weapon Damage 1 (blunt trauma)."
+      "effect": "You are walking in rough terrain when the ground suddenly opens beneath your feet. You must roll MOVE - if you fail, you suffer an attack with four Base Dice and Weapon Damage 1 (blunt trauma).",
+      "references": [
+        {
+          "targetId": "skill_move",
+          "type": "skill",
+          "context": "Uses Move"
+        }
+      ]
     },
     {
       "id": "lead_mishap_41",
@@ -172,7 +253,14 @@
         45
       ],
       "mishap": "Downpour",
-      "effect": "A massive rainfall or snow storm (depending on the time of year) catches you unawares. You must roll for the effects of cold. You must also seek shelter until the storm has passed and won't make any progress on the map during this Quarter Day."
+      "effect": "A massive rainfall or snow storm (depending on the time of year) catches you unawares. You must roll for the effects of cold. You must also seek shelter until the storm has passed and won't make any progress on the map during this Quarter Day.",
+      "references": [
+        {
+          "targetId": "condition_cold",
+          "type": "condition",
+          "context": "Risk of cold"
+        }
+      ]
     },
     {
       "id": "lead_mishap_46",
@@ -181,7 +269,14 @@
         52
       ],
       "mishap": "Fog",
-      "effect": "You are caught unawares by a thick fog. The distance you cover this Quarter Day is decreased by one hex. In difficult terrain, you're stuck in the hex you started. In addition, each adventurer suffers 1 point of damage to Empathy from the gloomy mist."
+      "effect": "You are caught unawares by a thick fog. The distance you cover this Quarter Day is decreased by one hex. In difficult terrain, you're stuck in the hex you started. In addition, each adventurer suffers 1 point of damage to Empathy from the gloomy mist.",
+      "references": [
+        {
+          "targetId": "empathy",
+          "type": "attribute",
+          "context": "Damages Empathy"
+        }
+      ]
     },
     {
       "id": "lead_mishap_53",
@@ -190,7 +285,14 @@
         54
       ],
       "mishap": "Wasps' Nest",
-      "effect": "You step right into a nest of wasps. An angry swarm attack the entire group. Each adventurer must make a MOVE roll or suffer an attack with four Base Dice, causing damage to Agility."
+      "effect": "You step right into a nest of wasps. An angry swarm attack the entire group. Each adventurer must make a MOVE roll or suffer an attack with four Base Dice, causing damage to Agility.",
+      "references": [
+        {
+          "targetId": "skill_move",
+          "type": "skill",
+          "context": "Uses Move"
+        }
+      ]
     },
     {
       "id": "lead_mishap_55",
@@ -199,7 +301,14 @@
         61
       ],
       "mishap": "Mosquito Swarm",
-      "effect": "A large swarm of mosquitoes or gnats attacks you, driving you crazy with their bites and buzzing. They attack with four Base Dice, causing damage to Empathy."
+      "effect": "A large swarm of mosquitoes or gnats attacks you, driving you crazy with their bites and buzzing. They attack with four Base Dice, causing damage to Empathy.",
+      "references": [
+        {
+          "targetId": "empathy",
+          "type": "attribute",
+          "context": "Damages Empathy"
+        }
+      ]
     },
     {
       "id": "lead_mishap_62",
@@ -208,7 +317,8 @@
         64
       ],
       "mishap": "Savage Animal",
-      "effect": "A wolf, bear or other wild animal feels threatened, and attacks you. The GM chooses an animal from the table on page 124 of the Gamemaster's Guide."
+      "effect": "A wolf, bear or other wild animal feels threatened, and attacks you. The GM chooses an animal from the table on page 124 of the Gamemaster's Guide.",
+      "references": []
     },
     {
       "id": "lead_mishap_65",
@@ -217,7 +327,8 @@
         66
       ],
       "mishap": "Persistent Animal",
-      "effect": "A squirrel, bird or other small animal follows you around and doesn't leave you alone. The animal causes trouble, described by the GM - it might make a noise at some inappropriate time, eat your food or steal something."
+      "effect": "A squirrel, bird or other small animal follows you around and doesn't leave you alone. The animal causes trouble, described by the GM - it might make a noise at some inappropriate time, eat your food or steal something.",
+      "references": []
     }
   ],
   "huntingTable": [
@@ -227,7 +338,8 @@
       "difficulty": 1,
       "requirement": "Weapon or trap",
       "meat": 1,
-      "pelts": 0
+      "pelts": 0,
+      "references": []
     },
     {
       "id": "hunt_2",
@@ -235,7 +347,8 @@
       "difficulty": 0,
       "requirement": "Weapon",
       "meat": 1,
-      "pelts": 0
+      "pelts": 0,
+      "references": []
     },
     {
       "id": "hunt_3",
@@ -243,7 +356,8 @@
       "difficulty": 1,
       "requirement": "Weapon or trap",
       "meat": 2,
-      "pelts": 1
+      "pelts": 1,
+      "references": []
     },
     {
       "id": "hunt_4",
@@ -251,7 +365,8 @@
       "difficulty": -1,
       "requirement": "Weapon or trap",
       "meat": 3,
-      "pelts": 1
+      "pelts": 1,
+      "references": []
     },
     {
       "id": "hunt_5",
@@ -260,7 +375,8 @@
       "requirement": "Weapon",
       "meat": 4,
       "pelts": 2,
-      "special": "Boars attack you if you fail."
+      "special": "Boars attack you if you fail.",
+      "references": []
     },
     {
       "id": "hunt_6",
@@ -268,7 +384,8 @@
       "difficulty": 0,
       "requirement": "Weapon",
       "meat": 5,
-      "pelts": 3
+      "pelts": 3,
+      "references": []
     }
   ],
   "huntingMishaps": [
@@ -278,7 +395,14 @@
         1
       ],
       "mishap": "Sprained Ankle",
-      "effect": "You fall or twist your ankle and suffer a critical injury, equivalent to result 25-26 in the table for blunt trauma on page 197."
+      "effect": "You fall or twist your ankle and suffer a critical injury, equivalent to result 25-26 in the table for blunt trauma on page 197.",
+      "references": [
+        {
+          "targetId": "bluntForce",
+          "type": "critical",
+          "context": "Roll on Blunt Force critical table"
+        }
+      ]
     },
     {
       "id": "hunt_mishap_2",
@@ -286,7 +410,8 @@
         2
       ],
       "mishap": "Lost Gear/Weapon",
-      "effect": "You lose some of your hunting gear or a weapon. The GM decides which."
+      "effect": "You lose some of your hunting gear or a weapon. The GM decides which.",
+      "references": []
     },
     {
       "id": "hunt_mishap_3",
@@ -294,7 +419,19 @@
         3
       ],
       "mishap": "Torn Clothes",
-      "effect": "Your clothes are damaged. Your boots break or your robe rips on thorny plants or sharp rocks. You must roll for the effects of cold. Your clothes can be mended by making a successful CRAFTING roll."
+      "effect": "Your clothes are damaged. Your boots break or your robe rips on thorny plants or sharp rocks. You must roll for the effects of cold. Your clothes can be mended by making a successful CRAFTING roll.",
+      "references": [
+        {
+          "targetId": "skill_crafting",
+          "type": "skill",
+          "context": "Can be repaired with Crafting"
+        },
+        {
+          "targetId": "condition_cold",
+          "type": "condition",
+          "context": "Risk of cold"
+        }
+      ]
     },
     {
       "id": "hunt_mishap_4",
@@ -302,7 +439,14 @@
         4
       ],
       "mishap": "Trap",
-      "effect": "You step into another hunter's trap. It could be a snare, a net, or a covered pit. You suffer one point of damage to Strength and must make a MOVE roll to get out of the trap."
+      "effect": "You step into another hunter's trap. It could be a snare, a net, or a covered pit. You suffer one point of damage to Strength and must make a MOVE roll to get out of the trap.",
+      "references": [
+        {
+          "targetId": "skill_move",
+          "type": "skill",
+          "context": "Uses Move"
+        }
+      ]
     },
     {
       "id": "hunt_mishap_5",
@@ -310,7 +454,8 @@
         5
       ],
       "mishap": "Savage Animal",
-      "effect": "A wolf, bear or other wild animal feels threatened, and attacks you. The GM chooses an animal from the table on page 124 of the Gamemaster's Guide."
+      "effect": "A wolf, bear or other wild animal feels threatened, and attacks you. The GM chooses an animal from the table on page 124 of the Gamemaster's Guide.",
+      "references": []
     },
     {
       "id": "hunt_mishap_6",
@@ -318,7 +463,14 @@
         6
       ],
       "mishap": "Sick Prey",
-      "effect": "You bring down a random animal, but it is sick and whoever eats of its flesh is infected by a disease with a Virulence rating of 3. This is discovered during your next meal."
+      "effect": "You bring down a random animal, but it is sick and whoever eats of its flesh is infected by a disease with a Virulence rating of 3. This is discovered during your next meal.",
+      "references": [
+        {
+          "targetId": "rule_disease",
+          "type": "rule",
+          "context": "Inflicts disease"
+        }
+      ]
     }
   ],
   "foragingMishaps": [
@@ -328,7 +480,14 @@
         1
       ],
       "mishap": "Poisonous",
-      "effect": "You find one unit of VEGETABLES, but it is poisonous, something you only discover during your next meal. The poison in the VEGETABLES has a Potency of 3."
+      "effect": "You find one unit of VEGETABLES, but it is poisonous, something you only discover during your next meal. The poison in the VEGETABLES has a Potency of 3.",
+      "references": [
+        {
+          "targetId": "rule_poison",
+          "type": "rule",
+          "context": "Inflicts poison"
+        }
+      ]
     },
     {
       "id": "forage_mishap_2",
@@ -336,7 +495,14 @@
         2
       ],
       "mishap": "Leeches",
-      "effect": "Blood sucking leeches bite into your flesh and you suffer 1 point of damage to Strength. The leeches can be removed by making a successful HEALING roll. If you fail the roll you suffer another point of damage, but manage to get them off anyway."
+      "effect": "Blood sucking leeches bite into your flesh and you suffer 1 point of damage to Strength. The leeches can be removed by making a successful HEALING roll. If you fail the roll you suffer another point of damage, but manage to get them off anyway.",
+      "references": [
+        {
+          "targetId": "skill_healing",
+          "type": "skill",
+          "context": "Can be healed with Healing"
+        }
+      ]
     },
     {
       "id": "forage_mishap_3",
@@ -344,7 +510,14 @@
         3
       ],
       "mishap": "Sprained Ankle",
-      "effect": "You fall or twist your ankle and suffer a critical injury, equivalent to result 25-26 in the table for blunt trauma on page 197."
+      "effect": "You fall or twist your ankle and suffer a critical injury, equivalent to result 25-26 in the table for blunt trauma on page 197.",
+      "references": [
+        {
+          "targetId": "bluntForce",
+          "type": "critical",
+          "context": "Roll on Blunt Force critical table"
+        }
+      ]
     },
     {
       "id": "forage_mishap_4",
@@ -352,7 +525,19 @@
         4
       ],
       "mishap": "Torn Clothes",
-      "effect": "Your clothes are damaged. Your boots break or your robe snags on thorny plants or sharp rocks. You must roll for the effects of cold. Your clothes can be mended by making a successful CRAFTING roll."
+      "effect": "Your clothes are damaged. Your boots break or your robe snags on thorny plants or sharp rocks. You must roll for the effects of cold. Your clothes can be mended by making a successful CRAFTING roll.",
+      "references": [
+        {
+          "targetId": "skill_crafting",
+          "type": "skill",
+          "context": "Can be repaired with Crafting"
+        },
+        {
+          "targetId": "condition_cold",
+          "type": "condition",
+          "context": "Risk of cold"
+        }
+      ]
     },
     {
       "id": "forage_mishap_5",
@@ -360,7 +545,8 @@
         5
       ],
       "mishap": "Savage Animal",
-      "effect": "A wolf, bear or other wild animal feels threatened, and attacks you. The GM chooses an animal from the table on page 124 of the Gamemaster's Guide."
+      "effect": "A wolf, bear or other wild animal feels threatened, and attacks you. The GM chooses an animal from the table on page 124 of the Gamemaster's Guide.",
+      "references": []
     },
     {
       "id": "forage_mishap_6",
@@ -368,7 +554,8 @@
         6
       ],
       "mishap": "Persistent Animal",
-      "effect": "A squirrel, bird or other small animal follows you around and doesn't leave you alone. The animal causes trouble, described by the GM - it might make a noise at some inappropriate time, eat your food or steal something."
+      "effect": "A squirrel, bird or other small animal follows you around and doesn't leave you alone. The animal causes trouble, described by the GM - it might make a noise at some inappropriate time, eat your food or steal something.",
+      "references": []
     }
   ],
   "fishingMishaps": [
@@ -378,7 +565,14 @@
         1
       ],
       "mishap": "Snagged Hook/Net",
-      "effect": "Your hook or net snags on the bottom. You must make a MIGHT roll to be able to retrieve your fishing gear. If you fail, it is lost."
+      "effect": "Your hook or net snags on the bottom. You must make a MIGHT roll to be able to retrieve your fishing gear. If you fail, it is lost.",
+      "references": [
+        {
+          "targetId": "skill_might",
+          "type": "skill",
+          "context": "Uses Might"
+        }
+      ]
     },
     {
       "id": "fish_mishap_2",
@@ -386,7 +580,8 @@
         2
       ],
       "mishap": "Hook in Finger",
-      "effect": "You manage to pierce your own finger with the hook, instead of hooking a fish. You suffer one point of damage to Strength. Re-roll if fishing with a net."
+      "effect": "You manage to pierce your own finger with the hook, instead of hooking a fish. You suffer one point of damage to Strength. Re-roll if fishing with a net.",
+      "references": []
     },
     {
       "id": "fish_mishap_3",
@@ -394,7 +589,14 @@
         3
       ],
       "mishap": "Broken Fishing Gear",
-      "effect": "Your fishing gear breaks. You need to repair it (a CRAFTING roll) or get new gear."
+      "effect": "Your fishing gear breaks. You need to repair it (a CRAFTING roll) or get new gear.",
+      "references": [
+        {
+          "targetId": "skill_crafting",
+          "type": "skill",
+          "context": "Can be repaired with Crafting"
+        }
+      ]
     },
     {
       "id": "fish_mishap_4",
@@ -402,7 +604,14 @@
         4
       ],
       "mishap": "Mosquito Swarm",
-      "effect": "A large swarm of mosquitoes or gnats attacks you, driving you crazy with their bites and buzzing. They attack with four Base Dice, causing damage to Empathy."
+      "effect": "A large swarm of mosquitoes or gnats attacks you, driving you crazy with their bites and buzzing. They attack with four Base Dice, causing damage to Empathy.",
+      "references": [
+        {
+          "targetId": "empathy",
+          "type": "attribute",
+          "context": "Damages Empathy"
+        }
+      ]
     },
     {
       "id": "fish_mishap_5",
@@ -410,7 +619,14 @@
         5
       ],
       "mishap": "Splash!",
-      "effect": "You lose your balance and fall into the water. See rules for swimming and drowning."
+      "effect": "You lose your balance and fall into the water. See rules for swimming and drowning.",
+      "references": [
+        {
+          "targetId": "rule_drowning",
+          "type": "rule",
+          "context": "Triggers drowning rules"
+        }
+      ]
     },
     {
       "id": "fish_mishap_6",
@@ -418,7 +634,8 @@
         6
       ],
       "mishap": "Attacked",
-      "effect": "A vicious fish or eel attacks you, causing a nasty bleeding wound. You suffer 1 point of damage to Strength."
+      "effect": "A vicious fish or eel attacks you, causing a nasty bleeding wound. You suffer 1 point of damage to Strength.",
+      "references": []
     }
   ],
   "makingCampMishaps": [
@@ -429,7 +646,14 @@
         13
       ],
       "mishap": "Spoiled Water",
-      "effect": "The water you are carrying has spoiled. Everyone in the group must reduce their Resource Die for water by one step."
+      "effect": "The water you are carrying has spoiled. Everyone in the group must reduce their Resource Die for water by one step.",
+      "references": [
+        {
+          "targetId": "rule_consumables",
+          "type": "rule",
+          "context": "Affects Resource Dice"
+        }
+      ]
     },
     {
       "id": "camp_mishap_14",
@@ -438,7 +662,14 @@
         16
       ],
       "mishap": "Rotten Food",
-      "effect": "Your food has rotted or been infected by insects. Everyone in the group must reduce their Resource Die for food by one step."
+      "effect": "Your food has rotted or been infected by insects. Everyone in the group must reduce their Resource Die for food by one step.",
+      "references": [
+        {
+          "targetId": "rule_consumables",
+          "type": "rule",
+          "context": "Affects Resource Dice"
+        }
+      ]
     },
     {
       "id": "camp_mishap_21",
@@ -447,7 +678,14 @@
         25
       ],
       "mishap": "Bad Campsite",
-      "effect": "Your campsite turns out to be very uncomfortable to sleep in. No one in the group gets any SLEEP at all until you have found a new campsite."
+      "effect": "Your campsite turns out to be very uncomfortable to sleep in. No one in the group gets any SLEEP at all until you have found a new campsite.",
+      "references": [
+        {
+          "targetId": "rule_sleep",
+          "type": "rule",
+          "context": "Prevents sleep"
+        }
+      ]
     },
     {
       "id": "camp_mishap_26",
@@ -456,7 +694,19 @@
         32
       ],
       "mishap": "Downpour",
-      "effect": "A massive rainfall starts in the middle of the night. The camp is flooded and everything gets soaking wet. All adventurers must roll for the effects of cold, and no one gets any SLEEP this night."
+      "effect": "A massive rainfall starts in the middle of the night. The camp is flooded and everything gets soaking wet. All adventurers must roll for the effects of cold, and no one gets any SLEEP this night.",
+      "references": [
+        {
+          "targetId": "condition_cold",
+          "type": "condition",
+          "context": "Risk of cold"
+        },
+        {
+          "targetId": "rule_sleep",
+          "type": "rule",
+          "context": "Prevents sleep"
+        }
+      ]
     },
     {
       "id": "camp_mishap_33",
@@ -465,7 +715,14 @@
         36
       ],
       "mishap": "Fire Dies",
-      "effect": "The firewood is wet, and your campfire goes out. Everyone in the group must roll for the effects of cold."
+      "effect": "The firewood is wet, and your campfire goes out. Everyone in the group must roll for the effects of cold.",
+      "references": [
+        {
+          "targetId": "condition_cold",
+          "type": "condition",
+          "context": "Risk of cold"
+        }
+      ]
     },
     {
       "id": "camp_mishap_41",
@@ -474,7 +731,14 @@
         42
       ],
       "mishap": "Fire!",
-      "effect": "Suddenly, the flames from your campfire spread out of control. Your tents, sleeping furs and other gear catch fire. Each adventurer suffers an attack with five Base Dice (Weapon Damage 1). Each adventurer must also make a MOVE roll to save her gear. Failure means that one piece of equipment (the GM decides which) is lost in the fire."
+      "effect": "Suddenly, the flames from your campfire spread out of control. Your tents, sleeping furs and other gear catch fire. Each adventurer suffers an attack with five Base Dice (Weapon Damage 1). Each adventurer must also make a MOVE roll to save her gear. Failure means that one piece of equipment (the GM decides which) is lost in the fire.",
+      "references": [
+        {
+          "targetId": "skill_move",
+          "type": "skill",
+          "context": "Uses Move to save gear"
+        }
+      ]
     },
     {
       "id": "camp_mishap_43",
@@ -483,7 +747,14 @@
         45
       ],
       "mishap": "Ants",
-      "effect": "Your camp sits right in the middle of an ant road. You all suffer 1 point of damage to Agility and no one gets any SLEEP here."
+      "effect": "Your camp sits right in the middle of an ant road. You all suffer 1 point of damage to Agility and no one gets any SLEEP here.",
+      "references": [
+        {
+          "targetId": "rule_sleep",
+          "type": "rule",
+          "context": "Prevents sleep"
+        }
+      ]
     },
     {
       "id": "camp_mishap_46",
@@ -492,7 +763,19 @@
         51
       ],
       "mishap": "Lice",
-      "effect": "A randomly selected adventurer has caught lice. It itches horribly, and she gets a rash all over the body. The victim suffers 1 point of damage to Agility each day and cannot SLEEP. A successful HEALING roll stops the effect."
+      "effect": "A randomly selected adventurer has caught lice. It itches horribly, and she gets a rash all over the body. The victim suffers 1 point of damage to Agility each day and cannot SLEEP. A successful HEALING roll stops the effect.",
+      "references": [
+        {
+          "targetId": "skill_healing",
+          "type": "skill",
+          "context": "Can be healed with Healing"
+        },
+        {
+          "targetId": "rule_sleep",
+          "type": "rule",
+          "context": "Prevents sleep"
+        }
+      ]
     },
     {
       "id": "camp_mishap_52",
@@ -501,7 +784,14 @@
         54
       ],
       "mishap": "Mosquito Swarm",
-      "effect": "A large swarm of mosquitoes or gnats attacks the camp, driving everyone crazy with their bites and buzzing. They attack all adventurers with four Base Dice, causing damage to Empathy."
+      "effect": "A large swarm of mosquitoes or gnats attacks the camp, driving everyone crazy with their bites and buzzing. They attack all adventurers with four Base Dice, causing damage to Empathy.",
+      "references": [
+        {
+          "targetId": "empathy",
+          "type": "attribute",
+          "context": "Damages Empathy"
+        }
+      ]
     },
     {
       "id": "camp_mishap_55",
@@ -510,7 +800,8 @@
         56
       ],
       "mishap": "Savage Animal",
-      "effect": "A wolf, bear or other wild animal feels threatened, and attacks you. The GM chooses an animal from the table on page 124 of the Gamemaster's Guide."
+      "effect": "A wolf, bear or other wild animal feels threatened, and attacks you. The GM chooses an animal from the table on page 124 of the Gamemaster's Guide.",
+      "references": []
     },
     {
       "id": "camp_mishap_61",
@@ -519,7 +810,8 @@
         63
       ],
       "mishap": "Lost Gear",
-      "effect": "A randomly selected adventurer has lost a piece of gear. The GM decides what was lost, and if it can be found."
+      "effect": "A randomly selected adventurer has lost a piece of gear. The GM decides what was lost, and if it can be found.",
+      "references": []
     },
     {
       "id": "camp_mishap_64",
@@ -528,7 +820,14 @@
         66
       ],
       "mishap": "Broken Gear",
-      "effect": "An item belonging to a randomly selected adventurer is broken. The GM decides what item it is. The item can be repaired with a CRAFTING roll."
+      "effect": "An item belonging to a randomly selected adventurer is broken. The GM decides what item it is. The item can be repaired with a CRAFTING roll.",
+      "references": [
+        {
+          "targetId": "skill_crafting",
+          "type": "skill",
+          "context": "Can be repaired with Crafting"
+        }
+      ]
     }
   ],
   "seaTravelMishaps": [
@@ -538,7 +837,8 @@
         1
       ],
       "mishap": "Navigational Error",
-      "effect": "You sail off course and make no progress on the map during this Quarter Day."
+      "effect": "You sail off course and make no progress on the map during this Quarter Day.",
+      "references": []
     },
     {
       "id": "sea_mishap_2",
@@ -546,7 +846,8 @@
         2
       ],
       "mishap": "Sudden Squall",
-      "effect": "A sudden squall makes your boat tilt suddenly. One important item falls into the water. The GM decides what it is."
+      "effect": "A sudden squall makes your boat tilt suddenly. One important item falls into the water. The GM decides what it is.",
+      "references": []
     },
     {
       "id": "sea_mishap_3",
@@ -554,7 +855,24 @@
         3
       ],
       "mishap": "Whirlpool",
-      "effect": "Your boat is caught in a whirlpool. The skipper must make a SURVIVAL roll (modified by the SAILOR talent). Failure means the boat runs aground and has to be repaired (a CRAFTING roll) before your journey can continue."
+      "effect": "Your boat is caught in a whirlpool. The skipper must make a SURVIVAL roll (modified by the SAILOR talent). Failure means the boat runs aground and has to be repaired (a CRAFTING roll) before your journey can continue.",
+      "references": [
+        {
+          "targetId": "skill_survival",
+          "type": "skill",
+          "context": "Uses Survival"
+        },
+        {
+          "targetId": "talent_sailor",
+          "type": "talent",
+          "context": "Modified by Sailor talent"
+        },
+        {
+          "targetId": "skill_crafting",
+          "type": "skill",
+          "context": "Can be repaired with Crafting"
+        }
+      ]
     },
     {
       "id": "sea_mishap_4",
@@ -562,7 +880,14 @@
         4
       ],
       "mishap": "Leak",
-      "effect": "Your boat springs a leak and takes on water. The leak must be repaired (a CRAFTING roll), which takes one turn (15 minutes), but your journey can continue while you do so. If the leak is not repaired, the boat sinks after D6 hours."
+      "effect": "Your boat springs a leak and takes on water. The leak must be repaired (a CRAFTING roll), which takes one turn (15 minutes), but your journey can continue while you do so. If the leak is not repaired, the boat sinks after D6 hours.",
+      "references": [
+        {
+          "targetId": "skill_crafting",
+          "type": "skill",
+          "context": "Can be repaired with Crafting"
+        }
+      ]
     },
     {
       "id": "sea_mishap_5",
@@ -570,7 +895,14 @@
         5
       ],
       "mishap": "Overboard",
-      "effect": "Someone in the group (GM's choice) falls overboard after a large wave hits the boat. See rules for swimming and drowning."
+      "effect": "Someone in the group (GM's choice) falls overboard after a large wave hits the boat. See rules for swimming and drowning.",
+      "references": [
+        {
+          "targetId": "rule_drowning",
+          "type": "rule",
+          "context": "Triggers drowning rules"
+        }
+      ]
     },
     {
       "id": "sea_mishap_6",
@@ -578,7 +910,14 @@
         6
       ],
       "mishap": "Grounding",
-      "effect": "Your boat runs aground and must be abandoned or repaired with a CRAFTING roll. The boat must be on the shore to be repaired."
+      "effect": "Your boat runs aground and must be abandoned or repaired with a CRAFTING roll. The boat must be on the shore to be repaired.",
+      "references": [
+        {
+          "targetId": "skill_crafting",
+          "type": "skill",
+          "context": "Can be repaired with Crafting"
+        }
+      ]
     }
   ]
 }

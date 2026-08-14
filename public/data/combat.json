@@ -11,6 +11,13 @@
         "cost": 0,
         "features": [
           "Blunt"
+        ],
+        "references": [
+          {
+            "targetId": "talent_brawler",
+            "type": "talent",
+            "context": "Enhanced by Brawler talent"
+          }
         ]
       },
       {
@@ -24,6 +31,18 @@
         "features": [
           "Light",
           "Pointed"
+        ],
+        "references": [
+          {
+            "targetId": "talent_knife_fighter",
+            "type": "talent",
+            "context": "Enhanced by Knife Fighter talent"
+          },
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -38,6 +57,18 @@
           "Light",
           "Edged",
           "Pointed"
+        ],
+        "references": [
+          {
+            "targetId": "talent_knife_fighter",
+            "type": "talent",
+            "context": "Enhanced by Knife Fighter talent"
+          },
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -51,6 +82,13 @@
         "features": [
           "Edged",
           "Pointed"
+        ],
+        "references": [
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -65,6 +103,18 @@
           "Edged",
           "Pointed",
           "Parrying"
+        ],
+        "references": [
+          {
+            "targetId": "talent_sword_fighter",
+            "type": "talent",
+            "context": "Enhanced by Sword Fighter talent"
+          },
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -79,6 +129,18 @@
           "Edged",
           "Pointed",
           "Parrying"
+        ],
+        "references": [
+          {
+            "targetId": "talent_sword_fighter",
+            "type": "talent",
+            "context": "Enhanced by Sword Fighter talent"
+          },
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -94,6 +156,18 @@
           "Edged",
           "Pointed",
           "Parrying"
+        ],
+        "references": [
+          {
+            "targetId": "talent_sword_fighter",
+            "type": "talent",
+            "context": "Enhanced by Sword Fighter talent"
+          },
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -109,6 +183,18 @@
           "Edged",
           "Pointed",
           "Parrying"
+        ],
+        "references": [
+          {
+            "targetId": "talent_sword_fighter",
+            "type": "talent",
+            "context": "Enhanced by Sword Fighter talent"
+          },
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -124,6 +210,13 @@
           "Pointed",
           "Hook",
           "Parrying"
+        ],
+        "references": [
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -137,6 +230,18 @@
         "features": [
           "Edged",
           "Hook"
+        ],
+        "references": [
+          {
+            "targetId": "talent_axe_fighter",
+            "type": "talent",
+            "context": "Enhanced by Axe Fighter talent"
+          },
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -151,6 +256,18 @@
           "Heavy",
           "Edged",
           "Hook"
+        ],
+        "references": [
+          {
+            "targetId": "talent_axe_fighter",
+            "type": "talent",
+            "context": "Enhanced by Axe Fighter talent"
+          },
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -165,6 +282,18 @@
           "Heavy",
           "Edged",
           "Hook"
+        ],
+        "references": [
+          {
+            "targetId": "talent_axe_fighter",
+            "type": "talent",
+            "context": "Enhanced by Axe Fighter talent"
+          },
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -177,6 +306,18 @@
         "cost": 4,
         "features": [
           "Blunt"
+        ],
+        "references": [
+          {
+            "targetId": "talent_hammer_fighter",
+            "type": "talent",
+            "context": "Enhanced by Hammer Fighter talent"
+          },
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -189,6 +330,18 @@
         "cost": 8,
         "features": [
           "Blunt"
+        ],
+        "references": [
+          {
+            "targetId": "talent_hammer_fighter",
+            "type": "talent",
+            "context": "Enhanced by Hammer Fighter talent"
+          },
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -202,6 +355,18 @@
         "features": [
           "Blunt",
           "Hook"
+        ],
+        "references": [
+          {
+            "targetId": "talent_hammer_fighter",
+            "type": "talent",
+            "context": "Enhanced by Hammer Fighter talent"
+          },
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -214,6 +379,13 @@
         "cost": 16,
         "features": [
           "Blunt"
+        ],
+        "references": [
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -226,6 +398,18 @@
         "cost": 1,
         "features": [
           "Blunt"
+        ],
+        "references": [
+          {
+            "targetId": "talent_brawler",
+            "type": "talent",
+            "context": "Enhanced by Brawler talent"
+          },
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -239,6 +423,18 @@
         "features": [
           "Heavy",
           "Blunt"
+        ],
+        "references": [
+          {
+            "targetId": "talent_hammer_fighter",
+            "type": "talent",
+            "context": "Enhanced by Hammer Fighter talent"
+          },
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -253,6 +449,18 @@
           "Heavy",
           "Blunt",
           "Hook"
+        ],
+        "references": [
+          {
+            "targetId": "talent_hammer_fighter",
+            "type": "talent",
+            "context": "Enhanced by Hammer Fighter talent"
+          },
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -267,6 +475,13 @@
           "Blunt",
           "Hook",
           "Parrying"
+        ],
+        "references": [
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -279,6 +494,18 @@
         "cost": 2,
         "features": [
           "Pointed"
+        ],
+        "references": [
+          {
+            "targetId": "talent_spear_fighter",
+            "type": "talent",
+            "context": "Enhanced by Spear Fighter talent"
+          },
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -291,6 +518,18 @@
         "cost": 4,
         "features": [
           "Pointed"
+        ],
+        "references": [
+          {
+            "targetId": "talent_spear_fighter",
+            "type": "talent",
+            "context": "Enhanced by Spear Fighter talent"
+          },
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -304,6 +543,18 @@
         "features": [
           "Heavy",
           "Pointed"
+        ],
+        "references": [
+          {
+            "targetId": "talent_spear_fighter",
+            "type": "talent",
+            "context": "Enhanced by Spear Fighter talent"
+          },
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -319,6 +570,18 @@
           "Pointed",
           "Edged",
           "Hook"
+        ],
+        "references": [
+          {
+            "targetId": "talent_spear_fighter",
+            "type": "talent",
+            "context": "Enhanced by Spear Fighter talent"
+          },
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       },
       {
@@ -332,6 +595,18 @@
         "features": [
           "Pointed",
           "Hook"
+        ],
+        "references": [
+          {
+            "targetId": "talent_spear_fighter",
+            "type": "talent",
+            "context": "Enhanced by Spear Fighter talent"
+          },
+          {
+            "targetId": "skill_melee",
+            "type": "skill",
+            "context": "Uses Melee skill"
+          }
         ]
       }
     ],
@@ -346,6 +621,13 @@
         "cost": 0,
         "features": [
           "Light"
+        ],
+        "references": [
+          {
+            "targetId": "skill_marksmanship",
+            "type": "skill",
+            "context": "Uses Marksmanship skill"
+          }
         ]
       },
       {
@@ -358,6 +640,18 @@
         "cost": 1,
         "features": [
           "Light"
+        ],
+        "references": [
+          {
+            "targetId": "talent_throwing_arm",
+            "type": "talent",
+            "context": "Enhanced by Throwing Arm talent"
+          },
+          {
+            "targetId": "skill_marksmanship",
+            "type": "skill",
+            "context": "Uses Marksmanship skill"
+          }
         ]
       },
       {
@@ -368,7 +662,19 @@
         "damage": 2,
         "range": "Short",
         "cost": 2,
-        "features": []
+        "features": [],
+        "references": [
+          {
+            "targetId": "talent_throwing_arm",
+            "type": "talent",
+            "context": "Enhanced by Throwing Arm talent"
+          },
+          {
+            "targetId": "skill_marksmanship",
+            "type": "skill",
+            "context": "Uses Marksmanship skill"
+          }
+        ]
       },
       {
         "id": "weapon_throwing_spear",
@@ -378,7 +684,19 @@
         "damage": 1,
         "range": "Short",
         "cost": 3,
-        "features": []
+        "features": [],
+        "references": [
+          {
+            "targetId": "talent_throwing_arm",
+            "type": "talent",
+            "context": "Enhanced by Throwing Arm talent"
+          },
+          {
+            "targetId": "skill_marksmanship",
+            "type": "skill",
+            "context": "Uses Marksmanship skill"
+          }
+        ]
       },
       {
         "id": "weapon_sling",
@@ -390,6 +708,23 @@
         "cost": 1,
         "features": [
           "Light"
+        ],
+        "references": [
+          {
+            "targetId": "talent_throwing_arm",
+            "type": "talent",
+            "context": "Enhanced by Throwing Arm talent"
+          },
+          {
+            "targetId": "talent_fast_shooter",
+            "type": "talent",
+            "context": "Enhanced by Fast Shooter talent"
+          },
+          {
+            "targetId": "skill_marksmanship",
+            "type": "skill",
+            "context": "Uses Marksmanship skill"
+          }
         ]
       },
       {
@@ -402,6 +737,23 @@
         "cost": 6,
         "features": [
           "Light"
+        ],
+        "references": [
+          {
+            "targetId": "talent_sharpshooter",
+            "type": "talent",
+            "context": "Enhanced by Sharpshooter talent"
+          },
+          {
+            "targetId": "talent_fast_shooter",
+            "type": "talent",
+            "context": "Enhanced by Fast Shooter talent"
+          },
+          {
+            "targetId": "skill_marksmanship",
+            "type": "skill",
+            "context": "Uses Marksmanship skill"
+          }
         ]
       },
       {
@@ -412,7 +764,24 @@
         "damage": 1,
         "range": "Long",
         "cost": 12,
-        "features": []
+        "features": [],
+        "references": [
+          {
+            "targetId": "talent_sharpshooter",
+            "type": "talent",
+            "context": "Enhanced by Sharpshooter talent"
+          },
+          {
+            "targetId": "talent_fast_shooter",
+            "type": "talent",
+            "context": "Enhanced by Fast Shooter talent"
+          },
+          {
+            "targetId": "skill_marksmanship",
+            "type": "skill",
+            "context": "Uses Marksmanship skill"
+          }
+        ]
       },
       {
         "id": "weapon_light_crossbow",
@@ -424,6 +793,18 @@
         "cost": 24,
         "features": [
           "Loading is a slow action."
+        ],
+        "references": [
+          {
+            "targetId": "talent_sharpshooter",
+            "type": "talent",
+            "context": "Enhanced by Sharpshooter talent"
+          },
+          {
+            "targetId": "skill_marksmanship",
+            "type": "skill",
+            "context": "Uses Marksmanship skill"
+          }
         ]
       },
       {
@@ -437,6 +818,18 @@
         "features": [
           "Heavy",
           "Loading is a slow action."
+        ],
+        "references": [
+          {
+            "targetId": "talent_sharpshooter",
+            "type": "talent",
+            "context": "Enhanced by Sharpshooter talent"
+          },
+          {
+            "targetId": "skill_marksmanship",
+            "type": "skill",
+            "context": "Uses Marksmanship skill"
+          }
         ]
       }
     ]
@@ -450,6 +843,13 @@
       "bodyPart": "Body",
       "features": [
         "Light"
+      ],
+      "references": [
+        {
+          "targetId": "talent_tanner",
+          "type": "talent",
+          "context": "Can be crafted by Tanner"
+        }
       ]
     },
     {
@@ -458,7 +858,14 @@
       "armorRating": 3,
       "cost": 5,
       "bodyPart": "Body",
-      "features": []
+      "features": [],
+      "references": [
+        {
+          "targetId": "talent_tanner",
+          "type": "talent",
+          "context": "Can be crafted by Tanner"
+        }
+      ]
     },
     {
       "id": "armor_chainmail",
@@ -468,6 +875,13 @@
       "bodyPart": "Body",
       "features": [
         "Armor Rating 3 against arrows and Stabs"
+      ],
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Can be crafted by Smith"
+        }
       ]
     },
     {
@@ -479,6 +893,13 @@
       "features": [
         "Heavy",
         "Modifies Move by -2"
+      ],
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Can be crafted by Smith"
+        }
       ]
     },
     {
@@ -489,6 +910,13 @@
       "bodyPart": "Head",
       "features": [
         "Light"
+      ],
+      "references": [
+        {
+          "targetId": "talent_tanner",
+          "type": "talent",
+          "context": "Can be crafted by Tanner"
+        }
       ]
     },
     {
@@ -499,6 +927,13 @@
       "bodyPart": "Head",
       "features": [
         "Light"
+      ],
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Can be crafted by Smith"
+        }
       ]
     },
     {
@@ -507,7 +942,14 @@
       "armorRating": 3,
       "cost": 18,
       "bodyPart": "Head",
-      "features": []
+      "features": [],
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Can be crafted by Smith"
+        }
+      ]
     },
     {
       "id": "armor_great_helm",
@@ -517,6 +959,13 @@
       "bodyPart": "Head",
       "features": [
         "Modifies Scout by -2"
+      ],
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Can be crafted by Smith"
+        }
       ]
     }
   ],
@@ -530,6 +979,18 @@
       "cost": 6,
       "features": [
         "Light"
+      ],
+      "references": [
+        {
+          "targetId": "talent_shield_fighter",
+          "type": "talent",
+          "context": "Enhanced by Shield Fighter talent"
+        },
+        {
+          "targetId": "act_parry",
+          "type": "combat_action",
+          "context": "Used for Parry"
+        }
       ]
     },
     {
@@ -539,7 +1000,19 @@
       "damage": 0,
       "range": "Arm's Length",
       "cost": 15,
-      "features": []
+      "features": [],
+      "references": [
+        {
+          "targetId": "talent_shield_fighter",
+          "type": "talent",
+          "context": "Enhanced by Shield Fighter talent"
+        },
+        {
+          "targetId": "act_parry",
+          "type": "combat_action",
+          "context": "Used for Parry"
+        }
+      ]
     }
   ],
   "conditions": [
@@ -550,6 +1023,13 @@
         "Cannot recover Strength except through magic",
         "Suffer 1 point of damage to Strength per week",
         "If Strength is Broken while HUNGRY, die after another week without food"
+      ],
+      "references": [
+        {
+          "targetId": "mishap_14",
+          "type": "mishap",
+          "context": "Can be caused by magic mishap"
+        }
       ]
     },
     {
@@ -559,6 +1039,13 @@
         "Cannot recover any attributes except through magic",
         "Take 1 point of damage to both Strength and Agility every day",
         "If Strength or Agility is Broken while THIRSTY, die after another day without water"
+      ],
+      "references": [
+        {
+          "targetId": "mishap_16",
+          "type": "mishap",
+          "context": "Can be caused by magic mishap"
+        }
       ]
     },
     {
@@ -568,6 +1055,13 @@
         "Cannot recover Wits except through magic",
         "Take 1 point of damage to your Wits each day",
         "If Wits is Broken while SLEEPY, you must sleep for at least one Quarter Day to get back up"
+      ],
+      "references": [
+        {
+          "targetId": "mishap_22",
+          "type": "mishap",
+          "context": "Can be caused by magic mishap"
+        }
       ]
     },
     {
@@ -577,6 +1071,13 @@
         "Immediately take 1 point of damage to both Strength and Wits",
         "Cannot recover Strength or Wits",
         "If Strength is Broken while COLD, die the next time you have to roll"
+      ],
+      "references": [
+        {
+          "targetId": "spell_chill_grave",
+          "type": "spell",
+          "context": "Can be caused by Chill of the Grave spell"
+        }
       ]
     }
   ]

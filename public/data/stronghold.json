@@ -7,7 +7,19 @@
       "tools": "Sledgehammer, saw",
       "time": "One week",
       "requirement": "Fireplace, Builder talent",
-      "effect": "Each Quarter Day that the BAKERY is staffed, up to a dozen units of FLOUR can be converted into FOOD (bread)."
+      "effect": "Each Quarter Day that the BAKERY is staffed, up to a dozen units of FLOUR can be converted into FOOD (bread).",
+      "references": [
+        {
+          "targetId": "talent_builder",
+          "type": "talent",
+          "context": "Requires Builder talent"
+        },
+        {
+          "targetId": "function_fireplace",
+          "type": "function",
+          "context": "Requires Fireplace"
+        }
+      ]
     },
     {
       "id": "function_dovecote",
@@ -17,7 +29,14 @@
       "time": "One day",
       "reputation": 1,
       "requirement": "Successful ANIMAL HANDLING roll",
-      "effect": "Contains about a dozen pigeons. These can be transported in cages during journeys. When a homing pigeon is released, it flies home to the DOVECOTE."
+      "effect": "Contains about a dozen pigeons. These can be transported in cages during journeys. When a homing pigeon is released, it flies home to the DOVECOTE.",
+      "references": [
+        {
+          "targetId": "skill_animal_handling",
+          "type": "skill",
+          "context": "Requires Animal Handling roll"
+        }
+      ]
     },
     {
       "id": "function_dungeon",
@@ -26,7 +45,14 @@
       "tools": "Sledgehammer, saw, hammer",
       "time": "One week",
       "reputation": 1,
-      "effect": "Holds up to four prisoners securely locked away."
+      "effect": "Holds up to four prisoners securely locked away.",
+      "references": [
+        {
+          "targetId": "hireling_jailer",
+          "type": "hireling",
+          "context": "Can be staffed by Jailer"
+        }
+      ]
     },
     {
       "id": "function_field",
@@ -34,14 +60,33 @@
       "rawMaterials": "-",
       "tools": "Pickaxe and shovel",
       "time": "One month",
-      "effect": "At one occasion during the FALL, you can harvest 300 units of GRAIN. The work takes one week and can be done by a PC or a FARMER."
+      "effect": "At one occasion during the FALL, you can harvest 300 units of GRAIN. The work takes one week and can be done by a PC or a FARMER.",
+      "references": [
+        {
+          "targetId": "hireling_farmer",
+          "type": "hireling",
+          "context": "Can be staffed by Farmer"
+        }
+      ]
     },
     {
       "id": "function_fireplace",
       "name": "Fireplace",
       "rawMaterials": "20 Stone",
       "time": "One day",
-      "effect": "Eliminates the effects of cold and darkness in the stronghold."
+      "effect": "Eliminates the effects of cold and darkness in the stronghold.",
+      "references": [
+        {
+          "targetId": "condition_cold",
+          "type": "condition",
+          "context": "Protects against cold"
+        },
+        {
+          "targetId": "rule_darkness",
+          "type": "rule",
+          "context": "Eliminates darkness"
+        }
+      ]
     },
     {
       "id": "function_forge",
@@ -51,7 +96,24 @@
       "time": "One week",
       "reputation": 1,
       "requirement": "Fireplace, Builder talent",
-      "effect": "Each Quarter Day staffed, up to a dozen units of IRON ORE can be turned into IRON."
+      "effect": "Each Quarter Day staffed, up to a dozen units of IRON ORE can be turned into IRON.",
+      "references": [
+        {
+          "targetId": "talent_builder",
+          "type": "talent",
+          "context": "Requires Builder talent"
+        },
+        {
+          "targetId": "function_fireplace",
+          "type": "function",
+          "context": "Requires Fireplace"
+        },
+        {
+          "targetId": "hireling_smith",
+          "type": "hireling",
+          "context": "Can be staffed by Smith"
+        }
+      ]
     },
     {
       "id": "function_ramparts",
@@ -60,7 +122,19 @@
       "time": "One month",
       "reputation": 1,
       "requirement": "Builder talent",
-      "effect": "Increases the Defense Rating of the stronghold by +2."
+      "effect": "Increases the Defense Rating of the stronghold by +2.",
+      "references": [
+        {
+          "targetId": "talent_builder",
+          "type": "talent",
+          "context": "Requires Builder talent"
+        },
+        {
+          "targetId": "rule_stronghold_battles",
+          "type": "rule",
+          "context": "Increases Defense Rating"
+        }
+      ]
     }
   ],
   "hirelings": [
@@ -69,42 +143,94 @@
       "name": "Baker",
       "salary": "6 copper",
       "supply": "Common",
-      "effect": "Staffs the BAKERY."
+      "effect": "Staffs the BAKERY.",
+      "references": [
+        {
+          "targetId": "function_bakery",
+          "type": "function",
+          "context": "Staffs Bakery"
+        }
+      ]
     },
     {
       "id": "hireling_guard",
       "name": "Guard",
       "salary": "1 silver",
       "supply": "Common",
-      "effect": "An armed guard who watches your stronghold. GUARDS affect the Defense Rating of your stronghold."
+      "effect": "An armed guard who watches your stronghold. GUARDS affect the Defense Rating of your stronghold.",
+      "references": [
+        {
+          "targetId": "rule_stronghold_battles",
+          "type": "rule",
+          "context": "Increases Defense Rating"
+        }
+      ]
     },
     {
       "id": "hireling_handyman",
       "name": "Handyman",
       "salary": "3 copper",
       "supply": "Common",
-      "effect": "Handles the general upkeep of the stronghold."
+      "effect": "Handles the general upkeep of the stronghold.",
+      "references": [
+        {
+          "targetId": "rule_stronghold_upkeep",
+          "type": "rule",
+          "context": "Manages upkeep"
+        }
+      ]
     },
     {
       "id": "hireling_hunter",
       "name": "Hunter",
       "salary": "6 copper",
       "supply": "Common",
-      "effect": "Produces one unit of MEAT and PELT per Quarter Day's work in the wilderness."
+      "effect": "Produces one unit of MEAT and PELT per Quarter Day's work in the wilderness.",
+      "references": [
+        {
+          "targetId": "rule_hunt",
+          "type": "rule",
+          "context": "Produces meat and pelts"
+        }
+      ]
     },
     {
       "id": "hireling_master_builder",
       "name": "Master Builder",
       "salary": "2 silver",
       "supply": "Uncommon",
-      "effect": "Can build functions in the stronghold. The MASTER BUILDER automatically succeeds at building a function."
+      "effect": "Can build functions in the stronghold. The MASTER BUILDER automatically succeeds at building a function.",
+      "references": [
+        {
+          "targetId": "talent_builder",
+          "type": "talent",
+          "context": "Has Builder talent"
+        },
+        {
+          "targetId": "rule_stronghold_functions",
+          "type": "rule",
+          "context": "Builds functions"
+        }
+      ]
     },
     {
       "id": "hireling_smith",
       "name": "Smith",
       "salary": "1 silver",
       "supply": "Uncommon",
-      "effect": "Staffs the FORGE. Can also craft weapons, armor and other iron items."
+      "effect": "Staffs the FORGE. Can also craft weapons, armor and other iron items.",
+      "references": [
+        {
+          "targetId": "function_forge",
+          "type": "function",
+          "context": "Staffs Forge"
+        },
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Has Smith talent"
+        }
+      ]
     }
   ]
 }

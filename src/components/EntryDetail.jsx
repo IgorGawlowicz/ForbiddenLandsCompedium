@@ -124,15 +124,7 @@ function LightDarknessTable({ data }) {
   );
 }
 
-function MishapFields({ data }) {
-  return (
-    <>
-      <Field label="Roll" value={formatRange(data.range)} />
-      {data.mishap && <Field label="Mishap" value={data.mishap} />}
-      <Field label="Effect" value={data.effect} />
-    </>
-  );
-}
+import ReferenceLinks from "./ReferenceLinks";
 
 function formatRange(range) {
   if (range == null) return "";
@@ -142,6 +134,16 @@ function formatRange(range) {
     return range.join(", ");
   }
   return String(range);
+}
+
+function MishapFields({ data }) {
+  return (
+    <>
+      <Field label="Roll" value={formatRange(data.range)} />
+      {data.mishap && <Field label="Mishap" value={data.mishap} />}
+      <Field label="Effect" value={data.effect} />
+    </>
+  );
 }
 
 function RuleFields({ data }) {
@@ -237,7 +239,7 @@ function RuleFields({ data }) {
   );
 }
 
-export default function EntryDetail({ entry }) {
+export default function EntryDetail({ entry, references, onOpenReference }) {
   const { category, data } = entry;
 
   const isMishap = category.includes("Mishap");
@@ -446,6 +448,8 @@ export default function EntryDetail({ entry }) {
             <Field label="Healing Time" value={data.healingTime} />
           </>
         )}
+
+        <ReferenceLinks references={references} onOpenReference={onOpenReference} />
       </dl>
     </article>
   );

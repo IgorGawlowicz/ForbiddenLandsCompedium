@@ -10,7 +10,19 @@
       "time": "Quarter Day",
       "talent": "Smith, Bowyer",
       "tools": "Forge, knife",
-      "effect": "Increases the Arrows Resource Die by one step."
+      "effect": "Increases the Arrows Resource Die by one step.",
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Requires Smith talent"
+        },
+        {
+          "targetId": "talent_bowyer",
+          "type": "talent",
+          "context": "Requires Bowyer talent"
+        }
+      ]
     },
     {
       "id": "item_arrows_wooden",
@@ -22,7 +34,14 @@
       "time": "Quarter Day",
       "talent": "Bowyer",
       "tools": "Knife",
-      "effect": "Increases the Arrows Resource Die by one step."
+      "effect": "Increases the Arrows Resource Die by one step.",
+      "references": [
+        {
+          "targetId": "talent_bowyer",
+          "type": "talent",
+          "context": "Requires Bowyer talent"
+        }
+      ]
     },
     {
       "id": "item_quiver",
@@ -33,7 +52,14 @@
       "rawMaterials": "1/2 Leather",
       "time": "Quarter Day",
       "talent": "Tailor",
-      "tools": "Knife"
+      "tools": "Knife",
+      "references": [
+        {
+          "targetId": "talent_tailor",
+          "type": "talent",
+          "context": "Requires Tailor talent"
+        }
+      ]
     },
     {
       "id": "item_grappling_hook",
@@ -45,7 +71,14 @@
       "time": "Quarter Day",
       "talent": "Smith",
       "tools": "Forge",
-      "effect": "Gear Bonus +1 when climbing."
+      "effect": "Gear Bonus +1 when climbing.",
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Requires Smith talent"
+        }
+      ]
     },
     {
       "id": "item_rope",
@@ -57,7 +90,14 @@
       "time": "Quarter Day",
       "talent": "Tailor",
       "tools": "Knife",
-      "effect": "Gear Bonus +1 when climbing."
+      "effect": "Gear Bonus +1 when climbing.",
+      "references": [
+        {
+          "targetId": "talent_tailor",
+          "type": "talent",
+          "context": "Requires Tailor talent"
+        }
+      ]
     },
     {
       "id": "item_candle",
@@ -68,7 +108,8 @@
       "rawMaterials": "1/10 Cloth, 1/4 Tallow",
       "time": "Quarter Day",
       "tools": "Fire",
-      "effect": "Illuminates within Arm's Length for a Quarter Day."
+      "effect": "Illuminates within Arm's Length for a Quarter Day.",
+      "references": []
     },
     {
       "id": "item_oil_lamp",
@@ -79,7 +120,8 @@
       "rawMaterials": "1 Stone",
       "time": "One Day",
       "tools": "Fire",
-      "effect": "Illuminates within Near range. Requires lamp oil."
+      "effect": "Illuminates within Near range. Requires lamp oil.",
+      "references": []
     },
     {
       "id": "item_lantern",
@@ -91,7 +133,14 @@
       "time": "One Day",
       "talent": "Smith",
       "tools": "Forge",
-      "effect": "Illuminates within Near range. Requires lamp oil."
+      "effect": "Illuminates within Near range. Requires lamp oil.",
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Requires Smith talent"
+        }
+      ]
     },
     {
       "id": "item_torches",
@@ -102,7 +151,8 @@
       "rawMaterials": "1 Wood",
       "time": "Quarter Day",
       "tools": "Knife or axe",
-      "effect": "Increases the Torches Resource Die one step. Illuminates within Near range. Roll the Resource Die each Turn."
+      "effect": "Increases the Torches Resource Die one step. Illuminates within Near range. Roll the Resource Die each Turn.",
+      "references": []
     },
     {
       "id": "item_sack",
@@ -113,7 +163,14 @@
       "rawMaterials": "1 Cloth",
       "time": "Quarter Day",
       "talent": "Tailor",
-      "tools": "Knife"
+      "tools": "Knife",
+      "references": [
+        {
+          "targetId": "talent_tailor",
+          "type": "talent",
+          "context": "Requires Tailor talent"
+        }
+      ]
     },
     {
       "id": "item_backpack",
@@ -124,7 +181,14 @@
       "rawMaterials": "2 Cloth",
       "time": "Quarter Day",
       "talent": "Tailor",
-      "tools": "Knife"
+      "tools": "Knife",
+      "references": [
+        {
+          "targetId": "talent_tailor",
+          "type": "talent",
+          "context": "Requires Tailor talent"
+        }
+      ]
     },
     {
       "id": "item_waterskin",
@@ -136,7 +200,14 @@
       "time": "Quarter Day",
       "talent": "Tanner",
       "tools": "Needle and thread",
-      "effect": "Needed to carry Water."
+      "effect": "Needed to carry Water.",
+      "references": [
+        {
+          "targetId": "talent_tanner",
+          "type": "talent",
+          "context": "Requires Tanner talent"
+        }
+      ]
     },
     {
       "id": "item_bandages",
@@ -148,7 +219,19 @@
       "time": "Quarter Day",
       "talent": "Tailor",
       "tools": "Knife",
-      "effect": "Gear Bonus +1 to Healing."
+      "effect": "Gear Bonus +1 to Healing.",
+      "references": [
+        {
+          "targetId": "talent_tailor",
+          "type": "talent",
+          "context": "Requires Tailor talent"
+        },
+        {
+          "targetId": "skill_healing",
+          "type": "skill",
+          "context": "Gives bonus to Healing"
+        }
+      ]
     },
     {
       "id": "item_lamp_oil",
@@ -160,7 +243,14 @@
       "time": "Quarter Day",
       "talent": "Tanner",
       "tools": "Fire",
-      "effect": "Lasts a Quarter Day."
+      "effect": "Lasts a Quarter Day.",
+      "references": [
+        {
+          "targetId": "talent_tanner",
+          "type": "talent",
+          "context": "Requires Tanner talent"
+        }
+      ]
     },
     {
       "id": "item_ink_quill",
@@ -172,7 +262,19 @@
       "time": "Quarter Day",
       "talent": "Tanner",
       "tools": "Knife, fire",
-      "effect": "Can be used to write down spells."
+      "effect": "Can be used to write down spells.",
+      "references": [
+        {
+          "targetId": "talent_tanner",
+          "type": "talent",
+          "context": "Requires Tanner talent"
+        },
+        {
+          "targetId": "rule_grimoires",
+          "type": "rule",
+          "context": "Used to write grimoires"
+        }
+      ]
     },
     {
       "id": "item_parchment",
@@ -184,7 +286,19 @@
       "time": "Quarter Day",
       "talent": "Tanner",
       "tools": "Knife",
-      "effect": "Can be used to write down spells."
+      "effect": "Can be used to write down spells.",
+      "references": [
+        {
+          "targetId": "talent_tanner",
+          "type": "talent",
+          "context": "Requires Tanner talent"
+        },
+        {
+          "targetId": "rule_grimoires",
+          "type": "rule",
+          "context": "Used to write grimoires"
+        }
+      ]
     },
     {
       "id": "item_blanket",
@@ -196,7 +310,19 @@
       "time": "Quarter Day",
       "talent": "Tailor",
       "tools": "Knife",
-      "effect": "Gear Bonus +1 against cold."
+      "effect": "Gear Bonus +1 against cold.",
+      "references": [
+        {
+          "targetId": "talent_tailor",
+          "type": "talent",
+          "context": "Requires Tailor talent"
+        },
+        {
+          "targetId": "condition_cold",
+          "type": "condition",
+          "context": "Protects against cold"
+        }
+      ]
     },
     {
       "id": "item_sleeping_fur",
@@ -208,7 +334,19 @@
       "time": "Quarter Day",
       "talent": "Tanner",
       "tools": "Knife",
-      "effect": "Gear Bonus +2 against cold."
+      "effect": "Gear Bonus +2 against cold.",
+      "references": [
+        {
+          "targetId": "talent_tanner",
+          "type": "talent",
+          "context": "Requires Tanner talent"
+        },
+        {
+          "targetId": "condition_cold",
+          "type": "condition",
+          "context": "Protects against cold"
+        }
+      ]
     }
   ],
   "meleeWeapons": [
@@ -221,7 +359,14 @@
       "rawMaterials": "1/2 Iron, 1/2 Wood",
       "time": "Quarter Day",
       "talent": "Smith",
-      "tools": "Forge"
+      "tools": "Forge",
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Requires Smith talent"
+        }
+      ]
     },
     {
       "id": "gear_dagger",
@@ -232,7 +377,14 @@
       "rawMaterials": "1/2 Iron, 1/2 Leather",
       "time": "One Day",
       "talent": "Smith",
-      "tools": "Forge"
+      "tools": "Forge",
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Requires Smith talent"
+        }
+      ]
     },
     {
       "id": "gear_falchion",
@@ -243,7 +395,14 @@
       "rawMaterials": "1 Iron, 1/2 Leather",
       "time": "One Day",
       "talent": "Smith",
-      "tools": "Forge"
+      "tools": "Forge",
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Requires Smith talent"
+        }
+      ]
     },
     {
       "id": "gear_shortsword",
@@ -254,7 +413,14 @@
       "rawMaterials": "1 Iron, 1/2 Leather",
       "time": "Two Days",
       "talent": "Smith",
-      "tools": "Forge"
+      "tools": "Forge",
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Requires Smith talent"
+        }
+      ]
     },
     {
       "id": "gear_broadsword",
@@ -265,7 +431,14 @@
       "rawMaterials": "2 Iron, 1/2 Leather",
       "time": "One Week",
       "talent": "Smith",
-      "tools": "Forge"
+      "tools": "Forge",
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Requires Smith talent"
+        }
+      ]
     },
     {
       "id": "gear_longsword",
@@ -276,7 +449,14 @@
       "rawMaterials": "3 Iron, 1/2 Leather",
       "time": "One Week",
       "talent": "Smith",
-      "tools": "Forge"
+      "tools": "Forge",
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Requires Smith talent"
+        }
+      ]
     },
     {
       "id": "gear_two_handed_sword",
@@ -287,7 +467,14 @@
       "rawMaterials": "4 Iron, 1 Leather",
       "time": "Two Weeks",
       "talent": "Smith",
-      "tools": "Forge"
+      "tools": "Forge",
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Requires Smith talent"
+        }
+      ]
     }
   ],
   "rangedWeapons": [
@@ -300,7 +487,14 @@
       "rawMaterials": "1/2 Iron, 1/2 Wood",
       "time": "Quarter Day",
       "talent": "Smith",
-      "tools": "Forge"
+      "tools": "Forge",
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Requires Smith talent"
+        }
+      ]
     },
     {
       "id": "gear_throwing_axe",
@@ -311,7 +505,14 @@
       "rawMaterials": "1/2 Iron, 1 Wood",
       "time": "Quarter Day",
       "talent": "Smith",
-      "tools": "Forge"
+      "tools": "Forge",
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Requires Smith talent"
+        }
+      ]
     },
     {
       "id": "gear_throwing_spear",
@@ -322,7 +523,14 @@
       "rawMaterials": "1/2 Iron, 1 Wood",
       "time": "Quarter Day",
       "talent": "Smith",
-      "tools": "Forge"
+      "tools": "Forge",
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Requires Smith talent"
+        }
+      ]
     },
     {
       "id": "gear_sling",
@@ -333,7 +541,14 @@
       "rawMaterials": "1/2 Leather",
       "time": "Quarter Day",
       "talent": "Bowyer",
-      "tools": "Knife"
+      "tools": "Knife",
+      "references": [
+        {
+          "targetId": "talent_bowyer",
+          "type": "talent",
+          "context": "Requires Bowyer talent"
+        }
+      ]
     },
     {
       "id": "gear_short_bow",
@@ -344,7 +559,14 @@
       "rawMaterials": "1 Wood, 1/4 Leather",
       "time": "One Day",
       "talent": "Bowyer",
-      "tools": "Knife"
+      "tools": "Knife",
+      "references": [
+        {
+          "targetId": "talent_bowyer",
+          "type": "talent",
+          "context": "Requires Bowyer talent"
+        }
+      ]
     },
     {
       "id": "gear_longbow",
@@ -355,7 +577,14 @@
       "rawMaterials": "2 Wood, 1/4 Leather",
       "time": "Two Days",
       "talent": "Bowyer",
-      "tools": "Knife"
+      "tools": "Knife",
+      "references": [
+        {
+          "targetId": "talent_bowyer",
+          "type": "talent",
+          "context": "Requires Bowyer talent"
+        }
+      ]
     },
     {
       "id": "gear_light_crossbow",
@@ -366,7 +595,19 @@
       "rawMaterials": "1/2 Iron, 1 Wood, 1 Leather",
       "time": "One Week",
       "talent": "Smith, Bowyer",
-      "tools": "Forge"
+      "tools": "Forge",
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Requires Smith talent"
+        },
+        {
+          "targetId": "talent_bowyer",
+          "type": "talent",
+          "context": "Requires Bowyer talent"
+        }
+      ]
     },
     {
       "id": "gear_heavy_crossbow",
@@ -377,7 +618,19 @@
       "rawMaterials": "1 Iron, 2 Wood, 1 Leather",
       "time": "Two Weeks",
       "talent": "Smith, Bowyer",
-      "tools": "Forge"
+      "tools": "Forge",
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Requires Smith talent"
+        },
+        {
+          "targetId": "talent_bowyer",
+          "type": "talent",
+          "context": "Requires Bowyer talent"
+        }
+      ]
     }
   ],
   "armorItems": [
@@ -390,7 +643,19 @@
       "rawMaterials": "1/2 Iron, 1/2 Wood, 1 Leather",
       "time": "Quarter Day",
       "talent": "Smith, Tanner",
-      "tools": "Forge"
+      "tools": "Forge",
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Requires Smith talent"
+        },
+        {
+          "targetId": "talent_tanner",
+          "type": "talent",
+          "context": "Requires Tanner talent"
+        }
+      ]
     },
     {
       "id": "gear_large_shield",
@@ -401,7 +666,19 @@
       "rawMaterials": "1 Iron, 1 Wood, 2 Leather",
       "time": "One Day",
       "talent": "Smith, Tanner",
-      "tools": "Forge"
+      "tools": "Forge",
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Requires Smith talent"
+        },
+        {
+          "targetId": "talent_tanner",
+          "type": "talent",
+          "context": "Requires Tanner talent"
+        }
+      ]
     },
     {
       "id": "gear_leather_armor",
@@ -412,7 +689,14 @@
       "rawMaterials": "2 Leather",
       "time": "One Day",
       "talent": "Tanner",
-      "tools": "Knife, needle and thread"
+      "tools": "Knife, needle and thread",
+      "references": [
+        {
+          "targetId": "talent_tanner",
+          "type": "talent",
+          "context": "Requires Tanner talent"
+        }
+      ]
     },
     {
       "id": "gear_studded_leather",
@@ -423,7 +707,19 @@
       "rawMaterials": "1/2 Iron, 2 Leather",
       "time": "Two Days",
       "talent": "Smith, Tanner",
-      "tools": "Forge, knife, needle and thread"
+      "tools": "Forge, knife, needle and thread",
+      "references": [
+        {
+          "targetId": "talent_smith",
+          "type": "talent",
+          "context": "Requires Smith talent"
+        },
+        {
+          "targetId": "talent_tanner",
+          "type": "talent",
+          "context": "Requires Tanner talent"
+        }
+      ]
     }
   ]
 }

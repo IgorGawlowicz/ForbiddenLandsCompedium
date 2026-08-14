@@ -5,16 +5,16 @@
       "name": "Human",
       "description": "Humans came to Ravenland as intruders. Your ancestors fought against the elves, dwarves, and orcs in the armies from Alderland. When the Blood Mist fell, your ancestors were forced to huddle together for ten generations. But now the Mist has lifted, and the world has opened up again.",
       "keyAttribute": "empathy",
-      "kinTalent": "Adaptive",
+      "kinTalent": "talent_adaptive",
       "typicalProfessions": [
-        "Druid",
-        "Fighter",
-        "Hunter",
-        "Minstrel",
-        "Peddler",
-        "Rider",
-        "Rogue",
-        "Sorcerer"
+        "druid",
+        "fighter",
+        "hunter",
+        "minstrel",
+        "peddler",
+        "rider",
+        "rogue",
+        "sorcerer"
       ],
       "typicalFemaleNames": [
         "Garmelda",
@@ -34,18 +34,65 @@
         "young": "16-25",
         "adult": "26-50",
         "old": "51+"
-      }
+      },
+      "references": [
+        {
+          "targetId": "talent_adaptive",
+          "type": "talent",
+          "context": "Kin talent"
+        },
+        {
+          "targetId": "druid",
+          "type": "profession",
+          "context": "Typical profession"
+        },
+        {
+          "targetId": "fighter",
+          "type": "profession",
+          "context": "Typical profession"
+        },
+        {
+          "targetId": "hunter",
+          "type": "profession",
+          "context": "Typical profession"
+        },
+        {
+          "targetId": "minstrel",
+          "type": "profession",
+          "context": "Typical profession"
+        },
+        {
+          "targetId": "peddler",
+          "type": "profession",
+          "context": "Typical profession"
+        },
+        {
+          "targetId": "rider",
+          "type": "profession",
+          "context": "Typical profession"
+        },
+        {
+          "targetId": "rogue",
+          "type": "profession",
+          "context": "Typical profession"
+        },
+        {
+          "targetId": "sorcerer",
+          "type": "profession",
+          "context": "Typical profession"
+        }
+      ]
     },
     {
       "id": "kin_elf",
       "name": "Elf",
       "description": "At the dawn of time, you fell like a rain of glimmering rubies, scattered across the land by the Red Wanderer of the Heavens. Your task was to cover the barren land in life. You clothed yourself in flesh and brought plants from the ground. Ravenland is your heritage. The despicable ones have stolen it and befouled it. You will cleanse it.",
       "keyAttribute": "agility",
-      "kinTalent": "Inner Peace",
+      "kinTalent": "talent_inner_peace",
       "typicalProfessions": [
-        "Druid",
-        "Minstrel",
-        "Hunter"
+        "druid",
+        "minstrel",
+        "hunter"
       ],
       "typicalFemaleNames": [
         "Bleinella",
@@ -65,18 +112,40 @@
         "young": "16-30",
         "adult": "31-100",
         "old": "101+"
-      }
+      },
+      "references": [
+        {
+          "targetId": "talent_inner_peace",
+          "type": "talent",
+          "context": "Kin talent"
+        },
+        {
+          "targetId": "druid",
+          "type": "profession",
+          "context": "Typical profession"
+        },
+        {
+          "targetId": "minstrel",
+          "type": "profession",
+          "context": "Typical profession"
+        },
+        {
+          "targetId": "hunter",
+          "type": "profession",
+          "context": "Typical profession"
+        }
+      ]
     },
     {
       "id": "kin_halfelf",
       "name": "Half-Elf",
       "description": "You are the best of two kin. Your elven ancestors taught you the ways of magic, granted you wisdom and long life. Your human ancestors gave you vigor. Both your ancestral kin have failed you. The half-elves are the crown of creation and you will strike forth to finally mold the world.",
       "keyAttribute": "wits",
-      "kinTalent": "Psychic Power",
+      "kinTalent": "talent_psychic_power",
       "typicalProfessions": [
-        "Druid",
-        "Rogue",
-        "Sorcerer"
+        "druid",
+        "rogue",
+        "sorcerer"
       ],
       "typicalFemaleNames": [
         "Hivena",
@@ -96,18 +165,40 @@
         "young": "16-30",
         "adult": "31-100",
         "old": "101+"
-      }
+      },
+      "references": [
+        {
+          "targetId": "talent_psychic_power",
+          "type": "talent",
+          "context": "Kin talent"
+        },
+        {
+          "targetId": "druid",
+          "type": "profession",
+          "context": "Typical profession"
+        },
+        {
+          "targetId": "rogue",
+          "type": "profession",
+          "context": "Typical profession"
+        },
+        {
+          "targetId": "sorcerer",
+          "type": "profession",
+          "context": "Typical profession"
+        }
+      ]
     },
     {
       "id": "kin_dwarf",
       "name": "Dwarf",
       "description": "In the beginning, the god Huge gave your ancestors a small pebble and the task of building a world around it. They stoked their forges and sang their stone songs. The humans interrupted your holy task of building the world. You chase the vermin with weapon in hand, and the work continues.",
       "keyAttribute": "strength",
-      "kinTalent": "True Grit",
+      "kinTalent": "talent_true_grit",
       "typicalProfessions": [
-        "Fighter",
-        "Minstrel",
-        "Peddler"
+        "fighter",
+        "minstrel",
+        "peddler"
       ],
       "typicalFemaleNames": [
         "Hamhelds",
@@ -127,18 +218,40 @@
         "young": "20-40",
         "adult": "41-80",
         "old": "81+"
-      }
+      },
+      "references": [
+        {
+          "targetId": "talent_true_grit",
+          "type": "talent",
+          "context": "Kin talent"
+        },
+        {
+          "targetId": "fighter",
+          "type": "profession",
+          "context": "Typical profession"
+        },
+        {
+          "targetId": "minstrel",
+          "type": "profession",
+          "context": "Typical profession"
+        },
+        {
+          "targetId": "peddler",
+          "type": "profession",
+          "context": "Typical profession"
+        }
+      ]
     },
     {
       "id": "kin_halfling",
       "name": "Halfling",
       "description": "Everyone is happy and tubby in your family. You can't stand it anymore. You're going out into the world and never coming back again. You want blood on your knife and gold in your purse, to eat dangerously spicy food and see streets that no one cares to sweep.",
       "keyAttribute": "empathy",
-      "kinTalent": "Hard to Catch",
+      "kinTalent": "talent_hard_to_catch",
       "typicalProfessions": [
-        "Minstrel",
-        "Peddler",
-        "Rogue"
+        "minstrel",
+        "peddler",
+        "rogue"
       ],
       "typicalFemaleNames": [
         "Dondella",
@@ -158,18 +271,40 @@
         "young": "16-25",
         "adult": "26-60",
         "old": "61+"
-      }
+      },
+      "references": [
+        {
+          "targetId": "talent_hard_to_catch",
+          "type": "talent",
+          "context": "Kin talent"
+        },
+        {
+          "targetId": "minstrel",
+          "type": "profession",
+          "context": "Typical profession"
+        },
+        {
+          "targetId": "peddler",
+          "type": "profession",
+          "context": "Typical profession"
+        },
+        {
+          "targetId": "rogue",
+          "type": "profession",
+          "context": "Typical profession"
+        }
+      ]
     },
     {
       "id": "kin_wolfkin",
       "name": "Wolfkin",
       "description": "Weaklings, all of them. You and your pack live as was intended. You hunt. You howl together. Enough is enough. You are leaving to teach the weaklings how everyone should live. And if someone says that the wolfkin did not roam the first forests, they will feel your claws at their throat.",
       "keyAttribute": "agility",
-      "kinTalent": "Hunting Instincts",
+      "kinTalent": "talent_hunting_instincts",
       "typicalProfessions": [
-        "Druid",
-        "Fighter",
-        "Hunter"
+        "druid",
+        "fighter",
+        "hunter"
       ],
       "typicalFemaleNames": [
         "Alani",
@@ -189,18 +324,40 @@
         "young": "13-20",
         "adult": "21-40",
         "old": "41+"
-      }
+      },
+      "references": [
+        {
+          "targetId": "talent_hunting_instincts",
+          "type": "talent",
+          "context": "Kin talent"
+        },
+        {
+          "targetId": "druid",
+          "type": "profession",
+          "context": "Typical profession"
+        },
+        {
+          "targetId": "fighter",
+          "type": "profession",
+          "context": "Typical profession"
+        },
+        {
+          "targetId": "hunter",
+          "type": "profession",
+          "context": "Typical profession"
+        }
+      ]
     },
     {
       "id": "kin_orc",
       "name": "Orc",
       "description": "Elves and dwarves enslaved your ancestors. But when the war came, they needed the courage and strong arms of the orcs. Then they fled when the tide of war turned against them. Now, you are free. You will kill all the humans that have slaughtered your brothers. This is the time of the orcs.",
       "keyAttribute": "strength",
-      "kinTalent": "Unbreakable",
+      "kinTalent": "talent_unbreakable",
       "typicalProfessions": [
-        "Fighter",
-        "Hunter",
-        "Rogue"
+        "fighter",
+        "hunter",
+        "rogue"
       ],
       "typicalFemaleNames": [
         "Gerina",
@@ -220,18 +377,40 @@
         "young": "13-20",
         "adult": "21-45",
         "old": "46+"
-      }
+      },
+      "references": [
+        {
+          "targetId": "talent_unbreakable",
+          "type": "talent",
+          "context": "Kin talent"
+        },
+        {
+          "targetId": "fighter",
+          "type": "profession",
+          "context": "Typical profession"
+        },
+        {
+          "targetId": "hunter",
+          "type": "profession",
+          "context": "Typical profession"
+        },
+        {
+          "targetId": "rogue",
+          "type": "profession",
+          "context": "Typical profession"
+        }
+      ]
     },
     {
       "id": "kin_goblin",
       "name": "Goblin",
       "description": "The elders say you are the dark brothers of the halflings. Like you give a shit! All you know is that you live while the lardbags don't even try. The world's out there, swollen with smells and flavor and silver and thrills. You'll be taking off into the dark.",
       "keyAttribute": "agility",
-      "kinTalent": "Sneaky",
+      "kinTalent": "talent_sneaky",
       "typicalProfessions": [
-        "Hunter",
-        "Rider",
-        "Rogue"
+        "hunter",
+        "rider",
+        "rogue"
       ],
       "typicalFemaleNames": [
         "Hargia",
@@ -251,21 +430,43 @@
         "young": "16-25",
         "adult": "26-60",
         "old": "61+"
-      }
+      },
+      "references": [
+        {
+          "targetId": "talent_sneaky",
+          "type": "talent",
+          "context": "Kin talent"
+        },
+        {
+          "targetId": "hunter",
+          "type": "profession",
+          "context": "Typical profession"
+        },
+        {
+          "targetId": "rider",
+          "type": "profession",
+          "context": "Typical profession"
+        },
+        {
+          "targetId": "rogue",
+          "type": "profession",
+          "context": "Typical profession"
+        }
+      ]
     }
   ],
   "professions": [
     {
-      "id": "prof_druid",
+      "id": "druid",
       "name": "Druid",
       "description": "Ever since the god Clay shaped the world, you and your kin have been tasked with safeguarding nature. You maintain the balance of the world. Your hand can be gentle or cruel, depending on what the situation requires. You hold the forces of nature in your hands.",
       "keyAttribute": "wits",
       "skills": [
-        "Endurance",
-        "Survival",
-        "Insight",
-        "Healing",
-        "Animal Handling"
+        "endurance",
+        "survival",
+        "insight",
+        "healing",
+        "animal_handling"
       ],
       "typicalNicknames": [
         "Windwalker",
@@ -288,22 +489,64 @@
         "water": "D8"
       },
       "talentOptions": [
-        "Path of Healing",
-        "Path of Shifting Shapes",
-        "Path of Sight"
+        "talent_path_healing",
+        "talent_path_shifting_shapes",
+        "talent_path_sight"
+      ],
+      "references": [
+        {
+          "targetId": "endurance",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "survival",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "insight",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "healing",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "animal_handling",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "talent_path_healing",
+          "type": "talent",
+          "context": "Class talent"
+        },
+        {
+          "targetId": "talent_path_shifting_shapes",
+          "type": "talent",
+          "context": "Class talent"
+        },
+        {
+          "targetId": "talent_path_sight",
+          "type": "talent",
+          "context": "Class talent"
+        }
       ]
     },
     {
-      "id": "prof_fighter",
+      "id": "fighter",
       "name": "Fighter",
       "description": "You have followed the way of the sword as long as you can remember. Wiped the blood of countless enemies from your blade. Felt many wounds heal into ugly scars on your body. You fear battle, yet you yearn for it. The battle is your life.",
       "keyAttribute": "strength",
       "skills": [
-        "Might",
-        "Endurance",
-        "Melee",
-        "Crafting",
-        "Move"
+        "might",
+        "endurance",
+        "melee",
+        "crafting",
+        "move"
       ],
       "typicalNicknames": [
         "Gravemaker",
@@ -326,22 +569,64 @@
         "water": "D6"
       },
       "talentOptions": [
-        "Path of the Blade",
-        "Path of the Enemy",
-        "Path of the Shield"
+        "talent_path_blade",
+        "talent_path_enemy",
+        "talent_path_shield"
+      ],
+      "references": [
+        {
+          "targetId": "might",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "endurance",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "melee",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "crafting",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "move",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "talent_path_blade",
+          "type": "talent",
+          "context": "Class talent"
+        },
+        {
+          "targetId": "talent_path_enemy",
+          "type": "talent",
+          "context": "Class talent"
+        },
+        {
+          "targetId": "talent_path_shield",
+          "type": "talent",
+          "context": "Class talent"
+        }
       ]
     },
     {
-      "id": "prof_hunter",
+      "id": "hunter",
       "name": "Hunter",
       "description": "The wild lands are your home. In the forests and the mountains, on the open plains and by the winding rivers — that's where you find inner peace. You know how to move unseen and unheard, and to kill effectively if you need to.",
       "keyAttribute": "agility",
       "skills": [
-        "Stealth",
-        "Move",
-        "Marksmanship",
-        "Scouting",
-        "Survival"
+        "stealth",
+        "move",
+        "marksmanship",
+        "scouting",
+        "survival"
       ],
       "typicalNicknames": [
         "Wolfkiller",
@@ -365,22 +650,64 @@
         "arrows": "D10"
       },
       "talentOptions": [
-        "Path of the Arrow",
-        "Path of the Beast",
-        "Path of the Forest"
+        "talent_path_arrow",
+        "talent_path_beast",
+        "talent_path_forest"
+      ],
+      "references": [
+        {
+          "targetId": "stealth",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "move",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "marksmanship",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "scouting",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "survival",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "talent_path_arrow",
+          "type": "talent",
+          "context": "Class talent"
+        },
+        {
+          "targetId": "talent_path_beast",
+          "type": "talent",
+          "context": "Class talent"
+        },
+        {
+          "targetId": "talent_path_forest",
+          "type": "talent",
+          "context": "Class talent"
+        }
       ]
     },
     {
-      "id": "prof_minstrel",
+      "id": "minstrel",
       "name": "Minstrel",
       "description": "When the road is long, when the wind is fierce or the night is black, everyone needs a light in the darkness. Whether through song, poetry or prose, it's your job to spread a little hope and warmth by the campfire. You have the ability to chase away despair.",
       "keyAttribute": "empathy",
       "skills": [
-        "Lore",
-        "Insight",
-        "Manipulation",
-        "Performance",
-        "Healing"
+        "lore",
+        "insight",
+        "manipulation",
+        "performance",
+        "healing"
       ],
       "typicalNicknames": [
         "Silvertongue",
@@ -403,22 +730,64 @@
         "water": "D6"
       },
       "talentOptions": [
-        "Path of the Hymn",
-        "Path of the Song",
-        "Path of the Warcry"
+        "talent_path_hymn",
+        "talent_path_song",
+        "talent_path_warcry"
+      ],
+      "references": [
+        {
+          "targetId": "lore",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "insight",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "manipulation",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "performance",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "healing",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "talent_path_hymn",
+          "type": "talent",
+          "context": "Class talent"
+        },
+        {
+          "targetId": "talent_path_song",
+          "type": "talent",
+          "context": "Class talent"
+        },
+        {
+          "targetId": "talent_path_warcry",
+          "type": "talent",
+          "context": "Class talent"
+        }
       ]
     },
     {
-      "id": "prof_peddler",
+      "id": "peddler",
       "name": "Peddler",
       "description": "Bargaining, buying for little and selling for more, turning two silvers into three, has always been your way to survive. Now the mist has lifted, and the Forbidden Lands and its treasures are yours for the taking or buying, then selling to the highest bidder.",
       "keyAttribute": "empathy",
       "skills": [
-        "Crafting",
-        "Sleight of Hand",
-        "Scouting",
-        "Insight",
-        "Manipulation"
+        "crafting",
+        "sleight_of_hand",
+        "scouting",
+        "insight",
+        "manipulation"
       ],
       "typicalNicknames": [
         "Goldtooth",
@@ -441,22 +810,64 @@
         "water": "D3"
       },
       "talentOptions": [
-        "Path of Gold",
-        "Path of Lies",
-        "Path of Many Things"
+        "talent_path_gold",
+        "talent_path_lies",
+        "talent_path_many_things"
+      ],
+      "references": [
+        {
+          "targetId": "crafting",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "sleight_of_hand",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "scouting",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "insight",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "manipulation",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "talent_path_gold",
+          "type": "talent",
+          "context": "Class talent"
+        },
+        {
+          "targetId": "talent_path_lies",
+          "type": "talent",
+          "context": "Class talent"
+        },
+        {
+          "targetId": "talent_path_many_things",
+          "type": "talent",
+          "context": "Class talent"
+        }
       ]
     },
     {
-      "id": "prof_rider",
+      "id": "rider",
       "name": "Rider",
       "description": "The legends say that the animals in ancient time mocked the humans for having only two legs. For that reason, your ancestors allied themselves with the horses on the great plains. Now, you have six legs together and hands to wield spear and bow.",
       "keyAttribute": "agility",
       "skills": [
-        "Endurance",
-        "Melee",
-        "Marksmanship",
-        "Survival",
-        "Animal Handling"
+        "endurance",
+        "melee",
+        "marksmanship",
+        "survival",
+        "animal_handling"
       ],
       "typicalNicknames": [
         "Spearhawk",
@@ -480,22 +891,64 @@
         "arrows": "D10"
       },
       "talentOptions": [
-        "Path of the Companion",
-        "Path of the Knight",
-        "Path of the Plains"
+        "talent_path_companion",
+        "talent_path_knight",
+        "talent_path_plains"
+      ],
+      "references": [
+        {
+          "targetId": "endurance",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "melee",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "marksmanship",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "survival",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "animal_handling",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "talent_path_companion",
+          "type": "talent",
+          "context": "Class talent"
+        },
+        {
+          "targetId": "talent_path_knight",
+          "type": "talent",
+          "context": "Class talent"
+        },
+        {
+          "targetId": "talent_path_plains",
+          "type": "talent",
+          "context": "Class talent"
+        }
       ]
     },
     {
-      "id": "prof_rogue",
+      "id": "rogue",
       "name": "Rogue",
       "description": "No one will ever give you what you wish for. To get what you want, you will have to take it for yourself. This is a lesson that you learned at a young age. Now, as an adventurer, your expertise in the arts of moving silently in the shadows has become highly sought after.",
       "keyAttribute": "agility",
       "skills": [
-        "Melee",
-        "Stealth",
-        "Sleight of Hand",
-        "Move",
-        "Manipulation"
+        "melee",
+        "stealth",
+        "sleight_of_hand",
+        "move",
+        "manipulation"
       ],
       "typicalNicknames": [
         "Half-Finger",
@@ -518,22 +971,64 @@
         "water": "D6"
       },
       "talentOptions": [
-        "Path of the Face",
-        "Path of the Killer",
-        "Path of Poison"
+        "talent_path_face",
+        "talent_path_killer",
+        "talent_path_poison"
+      ],
+      "references": [
+        {
+          "targetId": "melee",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "stealth",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "sleight_of_hand",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "move",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "manipulation",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "talent_path_face",
+          "type": "talent",
+          "context": "Class talent"
+        },
+        {
+          "targetId": "talent_path_killer",
+          "type": "talent",
+          "context": "Class talent"
+        },
+        {
+          "targetId": "talent_path_poison",
+          "type": "talent",
+          "context": "Class talent"
+        }
       ]
     },
     {
-      "id": "prof_sorcerer",
+      "id": "sorcerer",
       "name": "Sorcerer",
       "description": "Let them stare at you in fear and disgust. Let them shy away from you, afraid that your dark arts will infect them. They fear you, but they need you. Who else can force nature itself to bend to their will? You have seen what is beyond the veils of the world.",
       "keyAttribute": "wits",
       "skills": [
-        "Crafting",
-        "Sleight of Hand",
-        "Lore",
-        "Insight",
-        "Manipulation"
+        "crafting",
+        "sleight_of_hand",
+        "lore",
+        "insight",
+        "manipulation"
       ],
       "typicalNicknames": [
         "Rootheart",
@@ -556,109 +1051,303 @@
         "water": "D8"
       },
       "talentOptions": [
-        "Path of Blood",
-        "Path of Death",
-        "Path of Signs",
-        "Path of Stone"
+        "talent_path_blood",
+        "talent_path_death",
+        "talent_path_signs",
+        "talent_path_stone"
+      ],
+      "references": [
+        {
+          "targetId": "crafting",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "sleight_of_hand",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "lore",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "insight",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "manipulation",
+          "type": "skill",
+          "context": "Class skill"
+        },
+        {
+          "targetId": "talent_path_blood",
+          "type": "talent",
+          "context": "Class talent"
+        },
+        {
+          "targetId": "talent_path_death",
+          "type": "talent",
+          "context": "Class talent"
+        },
+        {
+          "targetId": "talent_path_signs",
+          "type": "talent",
+          "context": "Class talent"
+        },
+        {
+          "targetId": "talent_path_stone",
+          "type": "talent",
+          "context": "Class talent"
+        }
       ]
     }
   ],
   "skills": [
     {
-      "id": "skill_might",
+      "id": "might",
       "name": "Might",
       "attribute": "strength",
-      "description": "You use MIGHT to lift, pull, push, or hold tight to something. If your roll succeeds, you perform this feat of strength."
+      "description": "You use MIGHT to lift, pull, push, or hold tight to something. If your roll succeeds, you perform this feat of strength.",
+      "references": [
+        {
+          "targetId": "strength",
+          "type": "attribute",
+          "context": "Associated attribute"
+        }
+      ]
     },
     {
-      "id": "skill_endurance",
+      "id": "endurance",
       "name": "Endurance",
       "attribute": "strength",
-      "description": "When the road is long and hard, when your legs can't carry you any longer, roll for ENDURANCE. Roll for this skill when you travel in extreme weather or when you are forced to suffer bitter cold."
+      "description": "When the road is long and hard, when your legs can't carry you any longer, roll for ENDURANCE. Roll for this skill when you travel in extreme weather or when you are forced to suffer bitter cold.",
+      "references": [
+        {
+          "targetId": "strength",
+          "type": "attribute",
+          "context": "Associated attribute"
+        },
+        {
+          "targetId": "condition_cold",
+          "type": "condition",
+          "context": "Used to resist cold"
+        }
+      ]
     },
     {
-      "id": "skill_melee",
+      "id": "melee",
       "name": "Melee",
       "attribute": "strength",
-      "description": "To be able to defend yourself with weapon in hand is important to all adventurers. Roll MELEE when you attack or parry in close combat. If the roll succeeds, you hit your adversary and do Weapon Damage."
+      "description": "To be able to defend yourself with weapon in hand is important to all adventurers. Roll MELEE when you attack or parry in close combat. If the roll succeeds, you hit your adversary and do Weapon Damage.",
+      "references": [
+        {
+          "targetId": "strength",
+          "type": "attribute",
+          "context": "Associated attribute"
+        }
+      ]
     },
     {
-      "id": "skill_crafting",
+      "id": "crafting",
       "name": "Crafting",
       "attribute": "strength",
-      "description": "You often have to make your own gear in the Forbidden Lands, and repair it if it breaks. To do so requires the CRAFTING skill."
+      "description": "You often have to make your own gear in the Forbidden Lands, and repair it if it breaks. To do so requires the CRAFTING skill.",
+      "references": [
+        {
+          "targetId": "strength",
+          "type": "attribute",
+          "context": "Associated attribute"
+        }
+      ]
     },
     {
-      "id": "skill_stealth",
+      "id": "stealth",
       "name": "Stealth",
       "attribute": "agility",
-      "description": "It is often wise to avoid combat and sneak past the enemy instead. Roll an opposed roll with your STEALTH skill against your adversary's SCOUT."
+      "description": "It is often wise to avoid combat and sneak past the enemy instead. Roll an opposed roll with your STEALTH skill against your adversary's SCOUT.",
+      "references": [
+        {
+          "targetId": "agility",
+          "type": "attribute",
+          "context": "Associated attribute"
+        },
+        {
+          "targetId": "scouting",
+          "type": "skill",
+          "context": "Opposed by"
+        }
+      ]
     },
     {
-      "id": "skill_sleight_of_hand",
+      "id": "sleight_of_hand",
       "name": "Sleight of Hand",
       "attribute": "agility",
-      "description": "When you are trying to steal the queen's jewel unnoticed, pick a lock, or perform any other action that requires fine motor skills, you roll SLEIGHT OF HAND."
+      "description": "When you are trying to steal the queen's jewel unnoticed, pick a lock, or perform any other action that requires fine motor skills, you roll SLEIGHT OF HAND.",
+      "references": [
+        {
+          "targetId": "agility",
+          "type": "attribute",
+          "context": "Associated attribute"
+        }
+      ]
     },
     {
-      "id": "skill_move",
+      "id": "move",
       "name": "Move",
       "attribute": "agility",
-      "description": "When you are going to jump, climb, move fast, or perform any other action that requires speed or motor control, you roll MOVE. You can also use MOVE to duck in close combat and run away from conflict."
+      "description": "When you are going to jump, climb, move fast, or perform any other action that requires speed or motor control, you roll MOVE. You can also use MOVE to duck in close combat and run away from conflict.",
+      "references": [
+        {
+          "targetId": "agility",
+          "type": "attribute",
+          "context": "Associated attribute"
+        },
+        {
+          "targetId": "act_dodge",
+          "type": "combat_action",
+          "context": "Used for dodging"
+        }
+      ]
     },
     {
-      "id": "skill_marksmanship",
+      "id": "marksmanship",
       "name": "Marksmanship",
       "attribute": "agility",
-      "description": "Using a bow and arrow, sling, or a simple rock, you can stop enemies at a distance. Roll MARKSMANSHIP when you throw or fire a weapon at an enemy at a distance."
+      "description": "Using a bow and arrow, sling, or a simple rock, you can stop enemies at a distance. Roll MARKSMANSHIP when you throw or fire a weapon at an enemy at a distance.",
+      "references": [
+        {
+          "targetId": "agility",
+          "type": "attribute",
+          "context": "Associated attribute"
+        }
+      ]
     },
     {
-      "id": "skill_scouting",
+      "id": "scouting",
       "name": "Scouting",
       "attribute": "wits",
-      "description": "As an adventurer in the Forbidden Lands, you always have to be on your guard. You use your SCOUTING skill to discover anyone sneaking up on you. You can also use this skill when you see something at a distance and want to know more about it."
+      "description": "As an adventurer in the Forbidden Lands, you always have to be on your guard. You use your SCOUTING skill to discover anyone sneaking up on you. You can also use this skill when you see something at a distance and want to know more about it.",
+      "references": [
+        {
+          "targetId": "wits",
+          "type": "attribute",
+          "context": "Associated attribute"
+        },
+        {
+          "targetId": "stealth",
+          "type": "skill",
+          "context": "Opposes stealth"
+        }
+      ]
     },
     {
-      "id": "skill_lore",
+      "id": "lore",
       "name": "Lore",
       "attribute": "wits",
-      "description": "Myths and legends are not just tales to amuse around the campfire. They often contain vital knowledge. Roll for LORE when you want to know more about an adventure site, an important NPC or an artifact."
+      "description": "Myths and legends are not just tales to amuse around the campfire. They often contain vital knowledge. Roll for LORE when you want to know more about an adventure site, an important NPC or an artifact.",
+      "references": [
+        {
+          "targetId": "wits",
+          "type": "attribute",
+          "context": "Associated attribute"
+        }
+      ]
     },
     {
-      "id": "skill_survival",
+      "id": "survival",
       "name": "Survival",
       "attribute": "wits",
-      "description": "The Forbidden Lands are dangerous ground, where wild beasts roam the land. You can roll SURVIVAL in a number of different situations when you are traveling in the wilderness."
+      "description": "The Forbidden Lands are dangerous ground, where wild beasts roam the land. You can roll SURVIVAL in a number of different situations when you are traveling in the wilderness.",
+      "references": [
+        {
+          "targetId": "wits",
+          "type": "attribute",
+          "context": "Associated attribute"
+        }
+      ]
     },
     {
-      "id": "skill_insight",
+      "id": "insight",
       "name": "Insight",
       "attribute": "wits",
-      "description": "Being able to read other people and see through lies and deceit can be an important ability. Roll INSIGHT when someone is trying to MANIPULATE you. You can also use this skill to determine an NPC's state of mind."
+      "description": "Being able to read other people and see through lies and deceit can be an important ability. Roll INSIGHT when someone is trying to MANIPULATE you. You can also use this skill to determine an NPC's state of mind.",
+      "references": [
+        {
+          "targetId": "wits",
+          "type": "attribute",
+          "context": "Associated attribute"
+        },
+        {
+          "targetId": "manipulation",
+          "type": "skill",
+          "context": "Opposes manipulation"
+        }
+      ]
     },
     {
-      "id": "skill_manipulation",
+      "id": "manipulation",
       "name": "Manipulation",
       "attribute": "empathy",
-      "description": "Life in the Forbidden Lands is bloody, but you can often reach your goals without violence, through charm, threats, or sensible reasoning. Make an opposed roll with your MANIPULATION against your adversary's INSIGHT."
+      "description": "Life in the Forbidden Lands is bloody, but you can often reach your goals without violence, through charm, threats, or sensible reasoning. Make an opposed roll with your MANIPULATION against your adversary's INSIGHT.",
+      "references": [
+        {
+          "targetId": "empathy",
+          "type": "attribute",
+          "context": "Associated attribute"
+        },
+        {
+          "targetId": "insight",
+          "type": "skill",
+          "context": "Opposed by"
+        }
+      ]
     },
     {
-      "id": "skill_performance",
+      "id": "performance",
       "name": "Performance",
       "attribute": "empathy",
-      "description": "Singing and performing are highly valued in the Forbidden Lands. The PERFORMANCE skill can be used to recover Wits or Empathy, or to taunt enemies in combat."
+      "description": "Singing and performing are highly valued in the Forbidden Lands. The PERFORMANCE skill can be used to recover Wits or Empathy, or to taunt enemies in combat.",
+      "references": [
+        {
+          "targetId": "empathy",
+          "type": "attribute",
+          "context": "Associated attribute"
+        }
+      ]
     },
     {
-      "id": "skill_healing",
+      "id": "healing",
       "name": "Healing",
       "attribute": "empathy",
-      "description": "The Forbidden Lands are a dangerous place. The HEALING skill can be used to recover from being Broken, or to save a life after a critical injury."
+      "description": "The Forbidden Lands are a dangerous place. The HEALING skill can be used to recover from being Broken, or to save a life after a critical injury.",
+      "references": [
+        {
+          "targetId": "empathy",
+          "type": "attribute",
+          "context": "Associated attribute"
+        }
+      ]
     },
     {
-      "id": "skill_animal_handling",
+      "id": "animal_handling",
       "name": "Animal Handling",
       "attribute": "empathy",
-      "description": "The ANIMAL HANDLING skill can be used to ride mounts, command tame animals, and tame wild animals. It replaces MOVE when you attempt difficult maneuvers on beastback."
+      "description": "The ANIMAL HANDLING skill can be used to ride mounts, command tame animals, and tame wild animals. It replaces MOVE when you attempt difficult maneuvers on beastback.",
+      "references": [
+        {
+          "targetId": "empathy",
+          "type": "attribute",
+          "context": "Associated attribute"
+        },
+        {
+          "targetId": "move",
+          "type": "skill",
+          "context": "Replaces for mounted maneuvers"
+        }
+      ]
     }
   ]
 }

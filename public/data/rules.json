@@ -8,27 +8,38 @@
         {
           "id": "rule_success",
           "name": "Success",
-          "description": "To succeed with your action, you must roll at least one six (%). If you roll more than one % you can achieve additional effects."
+          "description": "To succeed with your action, you must roll at least one six (%). If you roll more than one % you can achieve additional effects.",
+          "references": []
         },
         {
           "id": "rule_failure",
           "name": "Failure",
-          "description": "If you roll no % something goes wrong. Failure must not stop the story completely - there must be a way forward at the cost of time, risk, or silver."
+          "description": "If you roll no % something goes wrong. Failure must not stop the story completely - there must be a way forward at the cost of time, risk, or silver.",
+          "references": []
         },
         {
           "id": "rule_ones",
           "name": "Ones (Banes)",
-          "description": "Ones (@) have no effect on your first roll, only if you choose to push your roll. A one is called a bane."
+          "description": "Ones (@) have no effect on your first roll, only if you choose to push your roll. A one is called a bane.",
+          "references": [
+            {
+              "targetId": "rule_pushing_rolls",
+              "type": "rule",
+              "context": "Only matters when pushing"
+            }
+          ]
         },
         {
           "id": "rule_dice_colors",
           "name": "Dice Colors",
-          "description": "Use dice of three different colors: Base Dice (from attributes), Skill Dice (from skills), and Gear Dice (from gear)."
+          "description": "Use dice of three different colors: Base Dice (from attributes), Skill Dice (from skills), and Gear Dice (from gear).",
+          "references": []
         },
         {
           "id": "rule_roll_without_skill",
           "name": "Rolls Without Skill",
-          "description": "If you don't have the required skill, roll your Base Dice and any applicable Gear Dice."
+          "description": "If you don't have the required skill, roll your Base Dice and any applicable Gear Dice.",
+          "references": []
         }
       ]
     },
@@ -40,27 +51,45 @@
         {
           "id": "rule_push_ones",
           "name": "Banes Activate",
-          "description": "After you push, look at all dice on the table. @ becomes active - it doesn't matter if it came in the first or second roll."
+          "description": "After you push, look at all dice on the table. @ becomes active - it doesn't matter if it came in the first or second roll.",
+          "references": []
         },
         {
           "id": "rule_push_damage",
           "name": "Damage from Pushing",
-          "description": "For every @ on Base Dice when you push, suffer 1 point of damage to the attribute used."
+          "description": "For every @ on Base Dice when you push, suffer 1 point of damage to the attribute used.",
+          "references": [
+            {
+              "targetId": "rule_willpower",
+              "type": "rule",
+              "context": "Also generates Willpower"
+            }
+          ]
         },
         {
           "id": "rule_push_weapon_damage",
           "name": "Weapon Damage from Pushing",
-          "description": "For every @ on Weapon Dice when you push, your weapon's bonus is decreased by one."
+          "description": "For every @ on Weapon Dice when you push, your weapon's bonus is decreased by one.",
+          "references": []
         },
         {
           "id": "rule_push_once",
           "name": "Only Once",
-          "description": "You can only push your roll once."
+          "description": "You can only push your roll once.",
+          "references": []
         },
         {
           "id": "rule_skill_dice_ones",
           "name": "Skill Dice Ones",
-          "description": "Ones on Skill Dice never count as @."
+          "description": "Ones on Skill Dice never count as @.",
+          "references": []
+        }
+      ],
+      "references": [
+        {
+          "targetId": "rule_dice_rolling",
+          "type": "rule",
+          "context": "Extension of dice rolling"
         }
       ]
     },
@@ -71,15 +100,36 @@
       "rules": [
         {
           "id": "rule_wp_max",
-          "description": "You can never have more than 10 WP."
+          "description": "You can never have more than 10 WP.",
+          "references": []
         },
         {
           "id": "rule_wp_gm",
-          "description": "The GM has her own pool of WP and can push rolls to get more WP."
+          "description": "The GM has her own pool of WP and can push rolls to get more WP.",
+          "references": []
         },
         {
           "id": "rule_wp_stronghold",
-          "description": "You can gain additional WP from your stronghold."
+          "description": "You can gain additional WP from your stronghold.",
+          "references": [
+            {
+              "targetId": "rule_stronghold_effects",
+              "type": "rule",
+              "context": "Strongholds grant WP"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "targetId": "rule_pushing_rolls",
+          "type": "rule",
+          "context": "Generated by pushing"
+        },
+        {
+          "targetId": "talent_psychic_power",
+          "type": "talent",
+          "context": "Affected by Psychic Power talent"
         }
       ]
     },
@@ -90,15 +140,25 @@
       "rules": [
         {
           "id": "rule_mod_skill_only",
-          "description": "Modifications only ever affect Skill Dice - never Base Dice or Gear Dice."
+          "description": "Modifications only ever affect Skill Dice - never Base Dice or Gear Dice.",
+          "references": []
         },
         {
           "id": "rule_mod_stacking",
-          "description": "Several modifications add together."
+          "description": "Several modifications add together.",
+          "references": []
         },
         {
           "id": "rule_mod_negative",
-          "description": "If you end up with zero Skill Dice, roll just Base Dice. If below zero, negative dice eliminate % from Base/Gear Dice."
+          "description": "If you end up with zero Skill Dice, roll just Base Dice. If below zero, negative dice eliminate % from Base/Gear Dice.",
+          "references": []
+        }
+      ],
+      "references": [
+        {
+          "targetId": "rule_helping",
+          "type": "rule",
+          "context": "Helping gives modifications"
         }
       ]
     },
@@ -109,15 +169,30 @@
       "rules": [
         {
           "id": "rule_help_bonus",
-          "description": "For each person helping, you get +1 modification."
+          "description": "For each person helping, you get +1 modification.",
+          "references": [
+            {
+              "targetId": "rule_modifications",
+              "type": "rule",
+              "context": "Gives modifications"
+            }
+          ]
         },
         {
           "id": "rule_help_max",
-          "description": "No more than three people can help, max +3 modification."
+          "description": "No more than three people can help, max +3 modification.",
+          "references": []
         },
         {
           "id": "rule_help_combat",
-          "description": "In combat, helping counts as the same type of action (fast or slow)."
+          "description": "In combat, helping counts as the same type of action (fast or slow).",
+          "references": [
+            {
+              "targetId": "rule_actions",
+              "type": "rule",
+              "context": "Uses action types"
+            }
+          ]
         }
       ]
     },
@@ -128,11 +203,31 @@
       "rules": [
         {
           "id": "rule_opposed_elimination",
-          "description": "Every % your adversary rolls eliminates one of your %."
+          "description": "Every % your adversary rolls eliminates one of your %.",
+          "references": []
         },
         {
           "id": "rule_opposed_attacker_only",
-          "description": "Only you (the attacker) can push your roll."
+          "description": "Only you (the attacker) can push your roll.",
+          "references": [
+            {
+              "targetId": "rule_pushing_rolls",
+              "type": "rule",
+              "context": "Only attacker can push"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "targetId": "skill_manipulation",
+          "type": "skill",
+          "context": "Used for Manipulation"
+        },
+        {
+          "targetId": "skill_stealth",
+          "type": "skill",
+          "context": "Used for Stealth"
         }
       ]
     },
@@ -143,11 +238,20 @@
       "rules": [
         {
           "id": "rule_pride_fail",
-          "description": "If you fail despite using Pride, you must cross out your Pride."
+          "description": "If you fail despite using Pride, you must cross out your Pride.",
+          "references": []
         },
         {
           "id": "rule_pride_recovery",
-          "description": "You must play a whole session without Pride, then choose a new one."
+          "description": "You must play a whole session without Pride, then choose a new one.",
+          "references": []
+        }
+      ],
+      "references": [
+        {
+          "targetId": "rule_experience",
+          "type": "rule",
+          "context": "Can earn XP by using Pride"
         }
       ]
     },
@@ -158,19 +262,35 @@
       "rules": [
         {
           "id": "rule_reputation_recognition",
-          "description": "When arriving at a new settlement, roll a number of D6 equal to Reputation. One or more sixes means people have heard of you."
+          "description": "When arriving at a new settlement, roll a number of D6 equal to Reputation. One or more sixes means people have heard of you.",
+          "references": []
         },
         {
           "id": "rule_reputation_kin",
-          "description": "If the settlement is primarily another kin, Reputation counts as two steps lower."
+          "description": "If the settlement is primarily another kin, Reputation counts as two steps lower.",
+          "references": []
         },
         {
           "id": "rule_reputation_group",
-          "description": "Roll only for the adventurer with the highest Reputation score for the entire group."
+          "description": "Roll only for the adventurer with the highest Reputation score for the entire group.",
+          "references": []
         },
         {
           "id": "rule_reputation_growth",
-          "description": "Your Reputation increases after performing great or terrible deeds."
+          "description": "Your Reputation increases after performing great or terrible deeds.",
+          "references": []
+        }
+      ],
+      "references": [
+        {
+          "targetId": "skill_manipulation",
+          "type": "skill",
+          "context": "Affects Manipulation"
+        },
+        {
+          "targetId": "mishap_11",
+          "type": "mishap",
+          "context": "Can increase from magic mishap"
         }
       ]
     }
@@ -183,19 +303,47 @@
       "rules": [
         {
           "id": "rule_age_attributes",
-          "description": "Young: 15 attribute points. Adult: 14 attribute points. Old: 13 attribute points."
+          "description": "Young: 15 attribute points. Adult: 14 attribute points. Old: 13 attribute points.",
+          "references": [
+            {
+              "targetId": "rule_attributes",
+              "type": "rule",
+              "context": "Determines attribute points"
+            }
+          ]
         },
         {
           "id": "rule_age_skills",
-          "description": "Young: 8 skill points. Adult: 10 skill points. Old: 12 skill points."
+          "description": "Young: 8 skill points. Adult: 10 skill points. Old: 12 skill points.",
+          "references": [
+            {
+              "targetId": "rule_skills_creation",
+              "type": "rule",
+              "context": "Determines skill points"
+            }
+          ]
         },
         {
           "id": "rule_age_talents",
-          "description": "Young: 1 general talent. Adult: 2 general talents. Old: 3 general talents."
+          "description": "Young: 1 general talent. Adult: 2 general talents. Old: 3 general talents.",
+          "references": [
+            {
+              "targetId": "rule_talents_creation",
+              "type": "rule",
+              "context": "Determines talents"
+            }
+          ]
         },
         {
           "id": "rule_age_reputation",
-          "description": "Young: 0 Reputation. Adult: 1 Reputation. Old: 2 Reputation."
+          "description": "Young: 0 Reputation. Adult: 1 Reputation. Old: 2 Reputation.",
+          "references": [
+            {
+              "targetId": "rule_reputation",
+              "type": "rule",
+              "context": "Determines starting Reputation"
+            }
+          ]
         }
       ]
     },
@@ -206,19 +354,34 @@
       "rules": [
         {
           "id": "rule_attr_min",
-          "description": "You can assign no less than 2 points to any attribute."
+          "description": "You can assign no less than 2 points to any attribute.",
+          "references": []
         },
         {
           "id": "rule_attr_max",
-          "description": "You can assign no more than 4 points to any attribute."
+          "description": "You can assign no more than 4 points to any attribute.",
+          "references": []
         },
         {
           "id": "rule_attr_key",
-          "description": "You can assign 5 points to the key attribute for your kin or profession."
+          "description": "You can assign 5 points to the key attribute for your kin or profession.",
+          "references": [
+            {
+              "targetId": "kin_human",
+              "type": "kin",
+              "context": "Kins have key attributes"
+            },
+            {
+              "targetId": "prof_druid",
+              "type": "profession",
+              "context": "Professions have key attributes"
+            }
+          ]
         },
         {
           "id": "rule_attr_key_both",
-          "description": "If the same attribute is key for both kin and profession, you can assign up to 6 points."
+          "description": "If the same attribute is key for both kin and profession, you can assign up to 6 points.",
+          "references": []
         }
       ]
     },
@@ -229,11 +392,19 @@
       "rules": [
         {
           "id": "rule_skill_profession",
-          "description": "You can assign up to three points to each skill listed for your profession."
+          "description": "You can assign up to three points to each skill listed for your profession.",
+          "references": [
+            {
+              "targetId": "prof_druid",
+              "type": "profession",
+              "context": "Professions list skills"
+            }
+          ]
         },
         {
           "id": "rule_skill_other",
-          "description": "You can assign a single point each to any other skills."
+          "description": "You can assign a single point each to any other skills.",
+          "references": []
         }
       ]
     },
@@ -244,11 +415,20 @@
       "rules": [
         {
           "id": "rule_talent_rank",
-          "description": "You start with rank 1 in each talent."
+          "description": "You start with rank 1 in each talent.",
+          "references": []
         },
         {
           "id": "rule_talent_advance",
-          "description": "You can forgo one general talent to start with rank 2 in another."
+          "description": "You can forgo one general talent to start with rank 2 in another.",
+          "references": []
+        }
+      ],
+      "references": [
+        {
+          "targetId": "talent_adaptive",
+          "type": "talent",
+          "context": "Example of kin talent"
         }
       ]
     },
@@ -259,23 +439,34 @@
       "rules": [
         {
           "id": "rule_enc_heavy",
-          "description": "HEAVY items count as two regular items."
+          "description": "HEAVY items count as two regular items.",
+          "references": []
         },
         {
           "id": "rule_enc_light",
-          "description": "LIGHT items count as half a regular item - two per row."
+          "description": "LIGHT items count as half a regular item - two per row.",
+          "references": []
         },
         {
           "id": "rule_enc_tiny",
-          "description": "TINY items don't affect encumbrance."
+          "description": "TINY items don't affect encumbrance.",
+          "references": []
         },
         {
           "id": "rule_enc_coins",
-          "description": "Single coins are TINY. 100 coins = LIGHT, 200 = normal, 400 = HEAVY."
+          "description": "Single coins are TINY. 100 coins = LIGHT, 200 = normal, 400 = HEAVY.",
+          "references": []
         },
         {
           "id": "rule_enc_over",
-          "description": "If over encumbered, roll ENDURANCE whenever you RUN or HIKE."
+          "description": "If over encumbered, roll ENDURANCE whenever you RUN or HIKE.",
+          "references": [
+            {
+              "targetId": "skill_endurance",
+              "type": "skill",
+              "context": "Uses Endurance"
+            }
+          ]
         }
       ]
     },
@@ -286,19 +477,29 @@
       "rules": [
         {
           "id": "rule_consume_roll",
-          "description": "When you eat, drink, shoot, or light, roll the Resource Die. On 1-2, decrease one step."
+          "description": "When you eat, drink, shoot, or light, roll the Resource Die. On 1-2, decrease one step.",
+          "references": []
         },
         {
           "id": "rule_consume_depleted",
-          "description": "When you roll D6 and get 1-2, the consumable is fully depleted."
+          "description": "When you roll D6 and get 1-2, the consumable is fully depleted.",
+          "references": []
         },
         {
           "id": "rule_consume_encumbrance",
-          "description": "Each consumable type counts as one item regardless of die size."
+          "description": "Each consumable type counts as one item regardless of die size.",
+          "references": [
+            {
+              "targetId": "rule_encumbrance",
+              "type": "rule",
+              "context": "Counts toward encumbrance"
+            }
+          ]
         },
         {
           "id": "rule_consume_units",
-          "description": "A unit of consumable increases your Resource Die one step."
+          "description": "A unit of consumable increases your Resource Die one step.",
+          "references": []
         }
       ]
     }
@@ -311,19 +512,36 @@
       "rules": [
         {
           "id": "rule_init_surprise",
-          "description": "If you perform a surprising attack, draw two initiative cards and choose one."
+          "description": "If you perform a surprising attack, draw two initiative cards and choose one.",
+          "references": [
+            {
+              "targetId": "rule_sneak_attack",
+              "type": "rule",
+              "context": "Surprise attacks"
+            }
+          ]
         },
         {
           "id": "rule_init_exchange",
-          "description": "You can exchange initiative cards with another PC at start of fight or round."
+          "description": "You can exchange initiative cards with another PC at start of fight or round.",
+          "references": []
         },
         {
           "id": "rule_init_npcs",
-          "description": "If more than 10 NPCs, group them by identical stats and draw one card per group."
+          "description": "If more than 10 NPCs, group them by identical stats and draw one card per group.",
+          "references": []
         },
         {
           "id": "rule_init_monsters",
-          "description": "Monsters draw initiative normally but follow their own rules."
+          "description": "Monsters draw initiative normally but follow their own rules.",
+          "references": []
+        }
+      ],
+      "references": [
+        {
+          "targetId": "talent_lightning_fast",
+          "type": "talent",
+          "context": "Enhanced by Lightning Fast talent"
         }
       ]
     },
@@ -336,59 +554,139 @@
           "id": "act_slash",
           "name": "Slash",
           "skill": "Melee",
-          "prerequisite": "Edged or Blunt weapon"
+          "prerequisite": "Edged or Blunt weapon",
+          "references": [
+            {
+              "targetId": "skill_melee",
+              "type": "skill",
+              "context": "Uses Melee"
+            }
+          ]
         },
         {
           "id": "act_stab",
           "name": "Stab",
           "skill": "Melee",
-          "prerequisite": "Pointed weapon"
+          "prerequisite": "Pointed weapon",
+          "references": [
+            {
+              "targetId": "skill_melee",
+              "type": "skill",
+              "context": "Uses Melee"
+            }
+          ]
         },
         {
           "id": "act_punch",
           "name": "Punch/Kick/Bite",
           "skill": "Melee",
-          "prerequisite": "Unarmed"
+          "prerequisite": "Unarmed",
+          "references": [
+            {
+              "targetId": "skill_melee",
+              "type": "skill",
+              "context": "Uses Melee"
+            },
+            {
+              "targetId": "talent_brawler",
+              "type": "talent",
+              "context": "Enhanced by Brawler"
+            }
+          ]
         },
         {
           "id": "act_grapple",
           "name": "Grapple",
           "skill": "Melee",
-          "prerequisite": "Unarmed"
+          "prerequisite": "Unarmed",
+          "references": [
+            {
+              "targetId": "skill_melee",
+              "type": "skill",
+              "context": "Uses Melee"
+            }
+          ]
         },
         {
           "id": "act_shoot",
           "name": "Shoot",
           "skill": "Marksmanship",
-          "prerequisite": "Ranged weapon"
+          "prerequisite": "Ranged weapon",
+          "references": [
+            {
+              "targetId": "skill_marksmanship",
+              "type": "skill",
+              "context": "Uses Marksmanship"
+            },
+            {
+              "targetId": "talent_sharpshooter",
+              "type": "talent",
+              "context": "Enhanced by Sharpshooter"
+            }
+          ]
         },
         {
           "id": "act_persuade",
           "name": "Persuade",
-          "skill": "Manipulation"
+          "skill": "Manipulation",
+          "references": [
+            {
+              "targetId": "skill_manipulation",
+              "type": "skill",
+              "context": "Uses Manipulation"
+            }
+          ]
         },
         {
           "id": "act_taunt",
           "name": "Taunt",
-          "skill": "Performance"
+          "skill": "Performance",
+          "references": [
+            {
+              "targetId": "skill_performance",
+              "type": "skill",
+              "context": "Uses Performance"
+            }
+          ]
         },
         {
           "id": "act_cast",
           "name": "Cast Spell",
           "skill": "None",
-          "prerequisite": "Druid or Sorcerer"
+          "prerequisite": "Druid or Sorcerer",
+          "references": [
+            {
+              "targetId": "rule_spell_casting",
+              "type": "rule",
+              "context": "Magic casting rules"
+            }
+          ]
         },
         {
           "id": "act_flee",
           "name": "Flee",
           "skill": "Move",
-          "prerequisite": "No enemy at Arm's Length"
+          "prerequisite": "No enemy at Arm's Length",
+          "references": [
+            {
+              "targetId": "skill_move",
+              "type": "skill",
+              "context": "Uses Move"
+            }
+          ]
         },
         {
           "id": "act_charge",
           "name": "Charge",
           "skill": "Move",
-          "prerequisite": "At Near range"
+          "prerequisite": "At Near range",
+          "references": [
+            {
+              "targetId": "talent_melee_charge",
+              "type": "talent",
+              "context": "Enhanced by Melee Charge"
+            }
+          ]
         }
       ],
       "fastActions": [
@@ -396,67 +694,148 @@
           "id": "act_dodge",
           "name": "Dodge",
           "skill": "Move",
-          "reactive": true
+          "reactive": true,
+          "references": [
+            {
+              "targetId": "skill_move",
+              "type": "skill",
+              "context": "Uses Move"
+            },
+            {
+              "targetId": "talent_fast_footwork",
+              "type": "talent",
+              "context": "Enhanced by Fast Footwork"
+            }
+          ]
         },
         {
           "id": "act_parry",
           "name": "Parry",
           "skill": "Melee",
-          "reactive": true
+          "reactive": true,
+          "references": [
+            {
+              "targetId": "skill_melee",
+              "type": "skill",
+              "context": "Uses Melee"
+            },
+            {
+              "targetId": "talent_defender",
+              "type": "talent",
+              "context": "Enhanced by Defender"
+            }
+          ]
         },
         {
           "id": "act_draw",
           "name": "Draw Weapon",
-          "skill": "None"
+          "skill": "None",
+          "references": [
+            {
+              "targetId": "talent_quickdraw",
+              "type": "talent",
+              "context": "Enhanced by Quickdraw"
+            }
+          ]
         },
         {
           "id": "act_swing",
           "name": "Swing Weapon",
           "skill": "None",
-          "prerequisite": "Heavy weapon"
+          "prerequisite": "Heavy weapon",
+          "references": []
         },
         {
           "id": "act_get_up",
           "name": "Get Up",
           "skill": "None",
-          "prerequisite": "You are prone"
+          "prerequisite": "You are prone",
+          "references": [
+            {
+              "targetId": "talent_steady_feet",
+              "type": "talent",
+              "context": "Enhanced by Steady Feet"
+            }
+          ]
         },
         {
           "id": "act_shove",
           "name": "Shove",
-          "skill": "Melee"
+          "skill": "Melee",
+          "references": [
+            {
+              "targetId": "skill_melee",
+              "type": "skill",
+              "context": "Uses Melee"
+            }
+          ]
         },
         {
           "id": "act_disarm",
           "name": "Disarm",
-          "skill": "Melee"
+          "skill": "Melee",
+          "references": [
+            {
+              "targetId": "skill_melee",
+              "type": "skill",
+              "context": "Uses Melee"
+            },
+            {
+              "targetId": "talent_firm_grip",
+              "type": "talent",
+              "context": "Resisted by Firm Grip"
+            }
+          ]
         },
         {
           "id": "act_feint",
           "name": "Feint",
-          "skill": "None"
+          "skill": "None",
+          "references": []
         },
         {
           "id": "act_run",
           "name": "Run",
-          "skill": "Move (in Rough zone)"
+          "skill": "Move (in Rough zone)",
+          "references": [
+            {
+              "targetId": "skill_move",
+              "type": "skill",
+              "context": "Uses Move"
+            }
+          ]
         },
         {
           "id": "act_retreat",
           "name": "Retreat",
           "skill": "Move",
-          "prerequisite": "Enemy at Arm's Length"
+          "prerequisite": "Enemy at Arm's Length",
+          "references": [
+            {
+              "targetId": "skill_move",
+              "type": "skill",
+              "context": "Uses Move"
+            }
+          ]
         },
         {
           "id": "act_aim",
           "name": "Aim",
-          "skill": "None"
+          "skill": "None",
+          "references": []
         },
         {
           "id": "act_power_word",
           "name": "Power Word",
           "skill": "None",
-          "prerequisite": "Druid or Sorcerer"
+          "prerequisite": "Druid or Sorcerer",
+          "references": [
+            {
+              "targetId": "rule_spell_casting",
+              "type": "rule",
+              "context": "Fast magic casting"
+            }
+          ]
         }
       ]
     },
@@ -522,11 +901,26 @@
       "rules": [
         {
           "id": "rule_cc_stance",
-          "description": "You must stand up on your feet. If prone, spend a fast action to GET UP."
+          "description": "You must stand up on your feet. If prone, spend a fast action to GET UP.",
+          "references": [
+            {
+              "targetId": "act_get_up",
+              "type": "combat_action",
+              "context": "Getting up"
+            }
+          ]
         },
         {
           "id": "rule_cc_prone",
-          "description": "While prone, standing enemies get +2 on all close combat attacks against you."
+          "description": "While prone, standing enemies get +2 on all close combat attacks against you.",
+          "references": []
+        }
+      ],
+      "references": [
+        {
+          "targetId": "skill_melee",
+          "type": "skill",
+          "context": "Uses Melee skill"
         }
       ]
     },
@@ -555,6 +949,13 @@
           "range": "Distant",
           "modifier": "-3 (requires Aim)"
         }
+      ],
+      "references": [
+        {
+          "targetId": "skill_marksmanship",
+          "type": "skill",
+          "context": "Uses Marksmanship"
+        }
       ]
     },
     "sneakAttacks": {
@@ -582,15 +983,42 @@
       "rules": [
         {
           "id": "rule_sneak_free_action",
-          "description": "If you succeed, you get a free action before initiative."
+          "description": "If you succeed, you get a free action before initiative.",
+          "references": [
+            {
+              "targetId": "rule_actions",
+              "type": "rule",
+              "context": "Free action"
+            }
+          ]
         },
         {
           "id": "rule_sneak_no_defense",
-          "description": "Target cannot DODGE or PARRY a sneak attack."
+          "description": "Target cannot DODGE or PARRY a sneak attack.",
+          "references": [
+            {
+              "targetId": "act_dodge",
+              "type": "combat_action",
+              "context": "Cannot Dodge"
+            },
+            {
+              "targetId": "act_parry",
+              "type": "combat_action",
+              "context": "Cannot Parry"
+            }
+          ]
         },
         {
           "id": "rule_ambush_bonus",
-          "description": "Ambush gives +2 to SNEAK roll."
+          "description": "Ambush gives +2 to SNEAK roll.",
+          "references": []
+        }
+      ],
+      "references": [
+        {
+          "targetId": "skill_stealth",
+          "type": "skill",
+          "context": "Uses Stealth"
         }
       ]
     },
@@ -621,19 +1049,23 @@
         "rules": [
           {
             "id": "rule_armor_roll",
-            "description": "When you suffer damage, roll Gear Dice equal to Armor Rating. Every % decreases damage by 1."
+            "description": "When you suffer damage, roll Gear Dice equal to Armor Rating. Every % decreases damage by 1.",
+            "references": []
           },
           {
             "id": "rule_armor_degrade",
-            "description": "Every @ you roll reduces Armor Rating by 1."
+            "description": "Every @ you roll reduces Armor Rating by 1.",
+            "references": []
           },
           {
             "id": "rule_armor_helmets",
-            "description": "Add helmet Armor Rating to body armor. If armor degrades, choose which is damaged."
+            "description": "Add helmet Armor Rating to body armor. If armor degrades, choose which is damaged.",
+            "references": []
           },
           {
             "id": "rule_armor_cover",
-            "description": "Cover works like armor against ranged attacks."
+            "description": "Cover works like armor against ranged attacks.",
+            "references": []
           }
         ]
       },
@@ -642,19 +1074,35 @@
         "effects": [
           {
             "attribute": "Strength",
-            "effect": "Knocked senseless. Roll for critical injury. Can only CRAWL."
+            "effect": "Knocked senseless. Roll for critical injury. Can only CRAWL.",
+            "references": [
+              {
+                "targetId": "rule_critical_injuries",
+                "type": "rule",
+                "context": "Roll critical injury"
+              }
+            ]
           },
           {
             "attribute": "Agility",
-            "effect": "Collapse from exhaustion. Can only CRAWL."
+            "effect": "Collapse from exhaustion. Can only CRAWL.",
+            "references": []
           },
           {
             "attribute": "Wits",
-            "effect": "Paralyzed by fear. Roll on horror table. Can RUN to safe place."
+            "effect": "Paralyzed by fear. Roll on horror table. Can RUN to safe place.",
+            "references": [
+              {
+                "targetId": "horror",
+                "type": "critical",
+                "context": "Roll on Horror table"
+              }
+            ]
           },
           {
             "attribute": "Empathy",
-            "effect": "Break down in despair. Explode or withdraw."
+            "effect": "Break down in despair. Explode or withdraw.",
+            "references": []
           }
         ]
       },
@@ -662,7 +1110,14 @@
         "id": "rule_coup_de_grace",
         "name": "Coup de Grace",
         "description": "To kill a defenseless opponent, you must first roll Empathy. Even if the roll fails, you must spend 1 WP and suffer 1 Empathy damage.",
-        "exception": "COLD-BLOODED talent eliminates these negative effects."
+        "exception": "COLD-BLOODED talent eliminates these negative effects.",
+        "references": [
+          {
+            "targetId": "talent_cold_blooded",
+            "type": "talent",
+            "context": "Removes penalties"
+          }
+        ]
       }
     },
     "recovery": {
@@ -672,15 +1127,35 @@
       "rules": [
         {
           "id": "rule_recovery_heal",
-          "description": "You immediately recover a number of points in the Broken attribute equal to the number of % rolled."
+          "description": "You immediately recover a number of points in the Broken attribute equal to the number of % rolled.",
+          "references": [
+            {
+              "targetId": "skill_healing",
+              "type": "skill",
+              "context": "Uses Healing"
+            }
+          ]
         },
         {
           "id": "rule_recovery_auto",
-          "description": "If no one helps within D6 hours, you recover 1 point."
+          "description": "If no one helps within D6 hours, you recover 1 point.",
+          "references": []
         },
         {
           "id": "rule_recovery_rest",
-          "description": "Once back on feet, recover all lost attribute points by RESTING or SLEEPING."
+          "description": "Once back on feet, recover all lost attribute points by RESTING or SLEEPING.",
+          "references": [
+            {
+              "targetId": "rule_rest",
+              "type": "rule",
+              "context": "Resting recovers"
+            },
+            {
+              "targetId": "rule_sleep",
+              "type": "rule",
+              "context": "Sleeping recovers"
+            }
+          ]
         }
       ]
     },
@@ -691,19 +1166,51 @@
       "rules": [
         {
           "id": "rule_crit_lethal",
-          "description": "If listed as LETHAL, someone must make a successful HEALING roll to save you."
+          "description": "If listed as LETHAL, someone must make a successful HEALING roll to save you.",
+          "references": [
+            {
+              "targetId": "skill_healing",
+              "type": "skill",
+              "context": "Requires Healing"
+            }
+          ]
         },
         {
           "id": "rule_crit_time",
-          "description": "You die when the time indicated has passed."
+          "description": "You die when the time indicated has passed.",
+          "references": []
         },
         {
           "id": "rule_crit_heal_self",
-          "description": "If you recover before dying, you can attempt to HEAL yourself with -2 penalty."
+          "description": "If you recover before dying, you can attempt to HEAL yourself with -2 penalty.",
+          "references": []
         },
         {
           "id": "rule_crit_instant",
-          "description": "Some critical injuries kill you outright."
+          "description": "Some critical injuries kill you outright.",
+          "references": []
+        }
+      ],
+      "references": [
+        {
+          "targetId": "slashWounds",
+          "type": "critical",
+          "context": "Slash wounds table"
+        },
+        {
+          "targetId": "bluntForce",
+          "type": "critical",
+          "context": "Blunt force table"
+        },
+        {
+          "targetId": "stabWounds",
+          "type": "critical",
+          "context": "Stab wounds table"
+        },
+        {
+          "targetId": "horror",
+          "type": "critical",
+          "context": "Horror table"
         }
       ]
     }
@@ -716,11 +1223,25 @@
       "rules": [
         {
           "id": "rule_quarter_activities",
-          "description": "At the start of every Quarter Day, each member must choose their activity."
+          "description": "At the start of every Quarter Day, each member must choose their activity.",
+          "references": [
+            {
+              "targetId": "rule_travel_activities",
+              "type": "rule",
+              "context": "List of activities"
+            }
+          ]
         },
         {
           "id": "rule_quarter_light",
-          "description": "Darkness affects travel and pathfinder rolls."
+          "description": "Darkness affects travel and pathfinder rolls.",
+          "references": [
+            {
+              "targetId": "lightAndDarkness",
+              "type": "exploration",
+              "context": "Light and darkness table"
+            }
+          ]
         }
       ]
     },
@@ -731,11 +1252,13 @@
       "rules": [
         {
           "id": "rule_activity_combine",
-          "description": "LEAD THE WAY and KEEP WATCH can be combined with HIKE."
+          "description": "LEAD THE WAY and KEEP WATCH can be combined with HIKE.",
+          "references": []
         },
         {
           "id": "rule_activity_no_combine",
-          "description": "FORAGE, HUNT, FISH, MAKE CAMP, REST, SLEEP, and EXPLORE cannot be combined with HIKE."
+          "description": "FORAGE, HUNT, FISH, MAKE CAMP, REST, SLEEP, and EXPLORE cannot be combined with HIKE.",
+          "references": []
         }
       ]
     },
@@ -746,19 +1269,41 @@
       "rules": [
         {
           "id": "rule_hike_forced_march",
-          "description": "You can HIKE for two Quarter Days without problem. A third requires ENDURANCE rolls."
+          "description": "You can HIKE for two Quarter Days without problem. A third requires ENDURANCE rolls.",
+          "references": [
+            {
+              "targetId": "skill_endurance",
+              "type": "skill",
+              "context": "Uses Endurance"
+            }
+          ]
         },
         {
           "id": "rule_hike_fourth",
-          "description": "A fourth Quarter Day requires ENDURANCE with -2 penalty and makes you SLEEPY."
+          "description": "A fourth Quarter Day requires ENDURANCE with -2 penalty and makes you SLEEPY.",
+          "references": [
+            {
+              "targetId": "condition_sleepy",
+              "type": "condition",
+              "context": "Inflicts Sleepy"
+            }
+          ]
         },
         {
           "id": "rule_hike_mounts",
-          "description": "Horses move faster in OPEN TERRAIN but not in DIFFICULT TERRAIN."
+          "description": "Horses move faster in OPEN TERRAIN but not in DIFFICULT TERRAIN.",
+          "references": []
         },
         {
           "id": "rule_hike_darkness",
-          "description": "Pathfinder rolls get -2 penalty in darkness. Everyone without night vision must SCOUT or fall."
+          "description": "Pathfinder rolls get -2 penalty in darkness. Everyone without night vision must SCOUT or fall.",
+          "references": [
+            {
+              "targetId": "skill_scouting",
+              "type": "skill",
+              "context": "Uses Scouting"
+            }
+          ]
         }
       ]
     },
@@ -769,15 +1314,36 @@
       "rules": [
         {
           "id": "rule_lead_success",
-          "description": "Success means you find a viable path."
+          "description": "Success means you find a viable path.",
+          "references": []
         },
         {
           "id": "rule_lead_failure",
-          "description": "Failure means you enter but suffer a mishap."
+          "description": "Failure means you enter but suffer a mishap.",
+          "references": [
+            {
+              "targetId": "leadingTheWayMishaps",
+              "type": "exploration",
+              "context": "Mishap table"
+            }
+          ]
         },
         {
           "id": "rule_lead_visited",
-          "description": "If you return to a visited hex, no roll needed."
+          "description": "If you return to a visited hex, no roll needed.",
+          "references": []
+        }
+      ],
+      "references": [
+        {
+          "targetId": "skill_survival",
+          "type": "skill",
+          "context": "Uses Survival"
+        },
+        {
+          "targetId": "talent_pathfinder",
+          "type": "talent",
+          "context": "Enhanced by Pathfinder"
         }
       ]
     },
@@ -788,15 +1354,24 @@
       "rules": [
         {
           "id": "rule_watch_encounter",
-          "description": "GM rolls for random encounters once per Quarter Day while hiking, once per day if staying."
+          "description": "GM rolls for random encounters once per Quarter Day while hiking, once per day if staying.",
+          "references": []
         },
         {
           "id": "rule_watch_scout",
-          "description": "Lookout makes SCOUTING roll to detect threats."
+          "description": "Lookout makes SCOUTING roll to detect threats.",
+          "references": [
+            {
+              "targetId": "skill_scouting",
+              "type": "skill",
+              "context": "Uses Scouting"
+            }
+          ]
         },
         {
           "id": "rule_watch_success",
-          "description": "Success means noticing threat while at safe distance."
+          "description": "Success means noticing threat while at safe distance.",
+          "references": []
         }
       ]
     },
@@ -807,19 +1382,41 @@
       "rules": [
         {
           "id": "rule_forage_food",
-          "description": "Success means finding a number of VEGETABLES equal to % rolled."
+          "description": "Success means finding a number of VEGETABLES equal to % rolled.",
+          "references": []
         },
         {
           "id": "rule_forage_water",
-          "description": "Success means finding enough water to fill waterskins to D12."
+          "description": "Success means finding enough water to fill waterskins to D12.",
+          "references": []
         },
         {
           "id": "rule_forage_season",
-          "description": "Spring: -1, Summer: 0, Autumn: +1, Winter: -2."
+          "description": "Spring: -1, Summer: 0, Autumn: +1, Winter: -2.",
+          "references": []
         },
         {
           "id": "rule_forage_failure",
-          "description": "Failure means you suffer a mishap."
+          "description": "Failure means you suffer a mishap.",
+          "references": [
+            {
+              "targetId": "foragingMishaps",
+              "type": "exploration",
+              "context": "Mishap table"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "targetId": "skill_survival",
+          "type": "skill",
+          "context": "Uses Survival"
+        },
+        {
+          "targetId": "talent_herbalist",
+          "type": "talent",
+          "context": "Enhanced by Herbalist"
         }
       ]
     },
@@ -830,15 +1427,47 @@
       "rules": [
         {
           "id": "rule_hunt_prey",
-          "description": "Roll D6 on hunting table to determine prey."
+          "description": "Roll D6 on hunting table to determine prey.",
+          "references": [
+            {
+              "targetId": "huntingTable",
+              "type": "exploration",
+              "context": "Hunting table"
+            }
+          ]
         },
         {
           "id": "rule_hunt_extra",
-          "description": "Each extra % allows one re-roll on hunting table."
+          "description": "Each extra % allows one re-roll on hunting table.",
+          "references": []
         },
         {
           "id": "rule_hunt_failure",
-          "description": "First SURVIVAL failure means mishap. Second failure means no food."
+          "description": "First SURVIVAL failure means mishap. Second failure means no food.",
+          "references": [
+            {
+              "targetId": "huntingMishaps",
+              "type": "exploration",
+              "context": "Mishap table"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "targetId": "skill_survival",
+          "type": "skill",
+          "context": "Uses Survival"
+        },
+        {
+          "targetId": "skill_marksmanship",
+          "type": "skill",
+          "context": "Uses Marksmanship"
+        },
+        {
+          "targetId": "talent_master_of_hunt",
+          "type": "talent",
+          "context": "Enhanced by Master of the Hunt"
         }
       ]
     },
@@ -849,11 +1478,31 @@
       "rules": [
         {
           "id": "rule_fish_success",
-          "description": "Success means catching FISH equal to % rolled."
+          "description": "Success means catching FISH equal to % rolled.",
+          "references": []
         },
         {
           "id": "rule_fish_failure",
-          "description": "Failure means no catch and suffer a mishap."
+          "description": "Failure means no catch and suffer a mishap.",
+          "references": [
+            {
+              "targetId": "fishingMishaps",
+              "type": "exploration",
+              "context": "Mishap table"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "targetId": "skill_survival",
+          "type": "skill",
+          "context": "Uses Survival"
+        },
+        {
+          "targetId": "talent_fisher",
+          "type": "talent",
+          "context": "Enhanced by Fisher"
         }
       ]
     },
@@ -864,11 +1513,31 @@
       "rules": [
         {
           "id": "rule_camp_success",
-          "description": "Find a sheltered, comfortable place to spend the night."
+          "description": "Find a sheltered, comfortable place to spend the night.",
+          "references": []
         },
         {
           "id": "rule_camp_failure",
-          "description": "GM makes a hidden roll on the mishap table."
+          "description": "GM makes a hidden roll on the mishap table.",
+          "references": [
+            {
+              "targetId": "makingCampMishaps",
+              "type": "exploration",
+              "context": "Mishap table"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "targetId": "skill_survival",
+          "type": "skill",
+          "context": "Uses Survival"
+        },
+        {
+          "targetId": "talent_quartermaster",
+          "type": "talent",
+          "context": "Enhanced by Quartermaster"
         }
       ]
     },
@@ -879,7 +1548,15 @@
       "rules": [
         {
           "id": "rule_rest_interrupt",
-          "description": "If interrupted by combat, it no longer counts as REST."
+          "description": "If interrupted by combat, it no longer counts as REST.",
+          "references": []
+        }
+      ],
+      "references": [
+        {
+          "targetId": "rule_recovery",
+          "type": "rule",
+          "context": "Recovers damage"
         }
       ]
     },
@@ -890,11 +1567,19 @@
       "rules": [
         {
           "id": "rule_sleep_bare_ground",
-          "description": "Can sleep without making camp but everyone must SURVIVAL or become SLEEPY."
+          "description": "Can sleep without making camp but everyone must SURVIVAL or become SLEEPY.",
+          "references": [
+            {
+              "targetId": "condition_sleepy",
+              "type": "condition",
+              "context": "Inflicts Sleepy"
+            }
+          ]
         },
         {
           "id": "rule_sleep_interrupt",
-          "description": "If interrupted, it no longer counts as SLEEP."
+          "description": "If interrupted, it no longer counts as SLEEP.",
+          "references": []
         }
       ]
     },
@@ -905,7 +1590,26 @@
       "rules": [
         {
           "id": "rule_sea_mishap",
-          "description": "Failure means you enter the hex but suffer a mishap."
+          "description": "Failure means you enter the hex but suffer a mishap.",
+          "references": [
+            {
+              "targetId": "seaTravelMishaps",
+              "type": "exploration",
+              "context": "Mishap table"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "targetId": "skill_survival",
+          "type": "skill",
+          "context": "Uses Survival"
+        },
+        {
+          "targetId": "talent_sailor",
+          "type": "talent",
+          "context": "Modified by Sailor"
         }
       ]
     }
@@ -918,11 +1622,25 @@
       "rules": [
         {
           "id": "rule_magic_learning",
-          "description": "To learn a new discipline or increase rank, find a master with higher rank. Without teacher, XP cost is tripled."
+          "description": "To learn a new discipline or increase rank, find a master with higher rank. Without teacher, XP cost is tripled.",
+          "references": [
+            {
+              "targetId": "rule_experience",
+              "type": "rule",
+              "context": "Affects XP spending"
+            }
+          ]
         },
         {
           "id": "rule_magic_talents",
-          "description": "Every discipline is linked to a specific talent that is a prerequisite to cast spells."
+          "description": "Every discipline is linked to a specific talent that is a prerequisite to cast spells.",
+          "references": [
+            {
+              "targetId": "talent_path_healing",
+              "type": "talent",
+              "context": "Example of magic talent"
+            }
+          ]
         }
       ]
     },
@@ -933,11 +1651,19 @@
       "rules": [
         {
           "id": "rule_spell_chance",
-          "description": "You can cast a spell at one rank above your talent rank, but automatically suffer a random magic mishap."
+          "description": "You can cast a spell at one rank above your talent rank, but automatically suffer a random magic mishap.",
+          "references": [
+            {
+              "targetId": "magicMishaps",
+              "type": "magic",
+              "context": "Suffer mishap"
+            }
+          ]
         },
         {
           "id": "rule_spell_max",
-          "description": "You can never cast a spell two ranks or more above your talent rank."
+          "description": "You can never cast a spell two ranks or more above your talent rank.",
+          "references": []
         }
       ]
     },
@@ -948,31 +1674,50 @@
       "rules": [
         {
           "id": "rule_spell_wp",
-          "description": "Requires spending one or more Willpower Points."
+          "description": "Requires spending one or more Willpower Points.",
+          "references": [
+            {
+              "targetId": "rule_willpower",
+              "type": "rule",
+              "context": "Uses Willpower"
+            }
+          ]
         },
         {
           "id": "rule_spell_power_level",
-          "description": "The number of WP spent is the base Power Level."
+          "description": "The number of WP spent is the base Power Level.",
+          "references": []
         },
         {
           "id": "rule_spell_ingredients",
-          "description": "Using the right ingredients increases Power Level by one."
+          "description": "Using the right ingredients increases Power Level by one.",
+          "references": []
         },
         {
           "id": "rule_spell_roll",
-          "description": "Roll Base Dice equal to WP spent. You can never fail, but can overcharge or suffer mishap."
+          "description": "Roll Base Dice equal to WP spent. You can never fail, but can overcharge or suffer mishap.",
+          "references": []
         },
         {
           "id": "rule_spell_overcharge",
-          "description": "Every % rolled increases Power Level by 1."
+          "description": "Every % rolled increases Power Level by 1.",
+          "references": []
         },
         {
           "id": "rule_spell_mishap",
-          "description": "If you roll @, suffer a magic mishap. Roll D66 on the mishap table."
+          "description": "If you roll @, suffer a magic mishap. Roll D66 on the mishap table.",
+          "references": [
+            {
+              "targetId": "magicMishaps",
+              "type": "magic",
+              "context": "Mishap table"
+            }
+          ]
         },
         {
           "id": "rule_spell_safe_casting",
-          "description": "If casting at lower rank than talent rank, may roll one less die per point of difference."
+          "description": "If casting at lower rank than talent rank, may roll one less die per point of difference.",
+          "references": []
         }
       ]
     },
@@ -983,11 +1728,25 @@
       "rules": [
         {
           "id": "rule_grimoire_ready",
-          "description": "In combat, spend a fast action readying your grimoire before casting."
+          "description": "In combat, spend a fast action readying your grimoire before casting.",
+          "references": [
+            {
+              "targetId": "rule_actions",
+              "type": "rule",
+              "context": "Fast action"
+            }
+          ]
         },
         {
           "id": "rule_grimoire_write",
-          "description": "Writing down a spell requires casting it once, then a Quarter Day and successful LORE roll."
+          "description": "Writing down a spell requires casting it once, then a Quarter Day and successful LORE roll.",
+          "references": [
+            {
+              "targetId": "skill_lore",
+              "type": "skill",
+              "context": "Uses Lore"
+            }
+          ]
         }
       ]
     }
@@ -1000,11 +1759,19 @@
       "rules": [
         {
           "id": "rule_stronghold_clean",
-          "description": "Cleaning takes at least a day's work and a successful CRAFTING roll."
+          "description": "Cleaning takes at least a day's work and a successful CRAFTING roll.",
+          "references": [
+            {
+              "targetId": "skill_crafting",
+              "type": "skill",
+              "context": "Uses Crafting"
+            }
+          ]
         },
         {
           "id": "rule_stronghold_flaw",
-          "description": "If the roll fails, the location has a flaw. Roll D6 on flaws table."
+          "description": "If the roll fails, the location has a flaw. Roll D6 on flaws table.",
+          "references": []
         }
       ]
     },
@@ -1015,11 +1782,30 @@
       "rules": [
         {
           "id": "rule_stronghold_rest",
-          "description": "You can REST and SLEEP undisturbed without mishaps."
+          "description": "You can REST and SLEEP undisturbed without mishaps.",
+          "references": [
+            {
+              "targetId": "rule_rest",
+              "type": "rule",
+              "context": "Rest without mishaps"
+            },
+            {
+              "targetId": "rule_sleep",
+              "type": "rule",
+              "context": "Sleep without mishaps"
+            }
+          ]
         },
         {
           "id": "rule_stronghold_wp",
-          "description": "Each adventurer gains 1 WP when arriving home and spending at least one day there. Once per session."
+          "description": "Each adventurer gains 1 WP when arriving home and spending at least one day there. Once per session.",
+          "references": [
+            {
+              "targetId": "rule_willpower",
+              "type": "rule",
+              "context": "Grants Willpower"
+            }
+          ]
         }
       ]
     },
@@ -1030,15 +1816,36 @@
       "rules": [
         {
           "id": "rule_function_advance",
-          "description": "Some functions are ADVANCED and require specific talents."
+          "description": "Some functions are ADVANCED and require specific talents.",
+          "references": [
+            {
+              "targetId": "talent_builder",
+              "type": "talent",
+              "context": "Builder talent required"
+            }
+          ]
         },
         {
           "id": "rule_function_staff",
-          "description": "Most functions need to be staffed by a PC or NPC."
+          "description": "Most functions need to be staffed by a PC or NPC.",
+          "references": [
+            {
+              "targetId": "hireling_baker",
+              "type": "hireling",
+              "context": "Hirelings can staff"
+            }
+          ]
         },
         {
           "id": "rule_function_reputation",
-          "description": "Several functions increase Reputation when completed."
+          "description": "Several functions increase Reputation when completed.",
+          "references": [
+            {
+              "targetId": "rule_reputation",
+              "type": "rule",
+              "context": "Increases Reputation"
+            }
+          ]
         }
       ]
     },
@@ -1049,19 +1856,23 @@
       "rules": [
         {
           "id": "rule_hireling_pay",
-          "description": "Pay the daily salary indicated. Some require specific functions or other hirelings."
+          "description": "Pay the daily salary indicated. Some require specific functions or other hirelings.",
+          "references": []
         },
         {
           "id": "rule_hireling_work_hours",
-          "description": "Works for two Quarter Days per day. Can work a third with double pay."
+          "description": "Works for two Quarter Days per day. Can work a third with double pay.",
+          "references": []
         },
         {
           "id": "rule_hireling_advance_pay",
-          "description": "If leaving, hirelings expect to be paid in advance."
+          "description": "If leaving, hirelings expect to be paid in advance.",
+          "references": []
         },
         {
           "id": "rule_hireling_nonpayment",
-          "description": "If not paid, roll on non-payment table for consequences."
+          "description": "If not paid, roll on non-payment table for consequences.",
+          "references": []
         }
       ]
     },
@@ -1072,11 +1883,19 @@
       "rules": [
         {
           "id": "rule_upkeep_failure",
-          "description": "If the roll fails or upkeep is not performed, roll on lacking upkeep table each week."
+          "description": "If the roll fails or upkeep is not performed, roll on lacking upkeep table each week.",
+          "references": []
         },
         {
           "id": "rule_upkeep_handyman",
-          "description": "You can hire a HANDYMAN to manage upkeep."
+          "description": "You can hire a HANDYMAN to manage upkeep.",
+          "references": [
+            {
+              "targetId": "hireling_handyman",
+              "type": "hireling",
+              "context": "Handyman hireling"
+            }
+          ]
         }
       ]
     },
@@ -1087,7 +1906,14 @@
       "rules": [
         {
           "id": "rule_watch_guard",
-          "description": "You can hire a GUARD to watch your stronghold."
+          "description": "You can hire a GUARD to watch your stronghold.",
+          "references": [
+            {
+              "targetId": "hireling_guard",
+              "type": "hireling",
+              "context": "Guard hireling"
+            }
+          ]
         }
       ]
     },
@@ -1098,19 +1924,29 @@
       "rules": [
         {
           "id": "rule_battle_rating",
-          "description": "Attack Rating vs Defense Rating. PCs take part gives +1 Defense."
+          "description": "Attack Rating vs Defense Rating. PCs take part gives +1 Defense.",
+          "references": []
         },
         {
           "id": "rule_battle_guards",
-          "description": "Every 10 GUARDS gives +1 Defense (max +5)."
+          "description": "Every 10 GUARDS gives +1 Defense (max +5).",
+          "references": [
+            {
+              "targetId": "hireling_guard",
+              "type": "hireling",
+              "context": "Guards provide defense"
+            }
+          ]
         },
         {
           "id": "rule_battle_resolution",
-          "description": "Rolled in turns. Each % means the opposing side loses 1 Defense/Attack Rating."
+          "description": "Rolled in turns. Each % means the opposing side loses 1 Defense/Attack Rating.",
+          "references": []
         },
         {
           "id": "rule_battle_siege",
-          "description": "If besieged, cannot leave. Five hirelings consume one FOOD per day."
+          "description": "If besieged, cannot leave. Five hirelings consume one FOOD per day.",
+          "references": []
         }
       ]
     }
@@ -1123,15 +1959,31 @@
       "rules": [
         {
           "id": "cond_hungry_recovery",
-          "description": "Cannot recover Strength except through magic."
+          "description": "Cannot recover Strength except through magic.",
+          "references": [
+            {
+              "targetId": "strength",
+              "type": "attribute",
+              "context": "Affects Strength"
+            }
+          ]
         },
         {
           "id": "cond_hungry_damage",
-          "description": "Suffer 1 point of damage to Strength per week."
+          "description": "Suffer 1 point of damage to Strength per week.",
+          "references": []
         },
         {
           "id": "cond_hungry_death",
-          "description": "If Strength is Broken while HUNGRY, die after another week without food."
+          "description": "If Strength is Broken while HUNGRY, die after another week without food.",
+          "references": []
+        }
+      ],
+      "references": [
+        {
+          "targetId": "mishap_14",
+          "type": "mishap",
+          "context": "Caused by magic mishap"
         }
       ]
     },
@@ -1142,15 +1994,36 @@
       "rules": [
         {
           "id": "cond_thirsty_recovery",
-          "description": "Cannot recover any attributes except through magic."
+          "description": "Cannot recover any attributes except through magic.",
+          "references": []
         },
         {
           "id": "cond_thirsty_damage",
-          "description": "Take 1 point of damage to both Strength and Agility every day."
+          "description": "Take 1 point of damage to both Strength and Agility every day.",
+          "references": [
+            {
+              "targetId": "strength",
+              "type": "attribute",
+              "context": "Damages Strength"
+            },
+            {
+              "targetId": "agility",
+              "type": "attribute",
+              "context": "Damages Agility"
+            }
+          ]
         },
         {
           "id": "cond_thirsty_death",
-          "description": "If Strength or Agility is Broken while THIRSTY, die after another day without water."
+          "description": "If Strength or Agility is Broken while THIRSTY, die after another day without water.",
+          "references": []
+        }
+      ],
+      "references": [
+        {
+          "targetId": "mishap_16",
+          "type": "mishap",
+          "context": "Caused by magic mishap"
         }
       ]
     },
@@ -1161,15 +2034,36 @@
       "rules": [
         {
           "id": "cond_sleepy_recovery",
-          "description": "Cannot recover Wits except through magic."
+          "description": "Cannot recover Wits except through magic.",
+          "references": [
+            {
+              "targetId": "wits",
+              "type": "attribute",
+              "context": "Affects Wits"
+            }
+          ]
         },
         {
           "id": "cond_sleepy_damage",
-          "description": "Take 1 point of damage to Wits each day."
+          "description": "Take 1 point of damage to Wits each day.",
+          "references": []
         },
         {
           "id": "cond_sleepy_collapse",
-          "description": "If Wits is Broken, collapse and sleep for at least one Quarter Day."
+          "description": "If Wits is Broken, collapse and sleep for at least one Quarter Day.",
+          "references": []
+        }
+      ],
+      "references": [
+        {
+          "targetId": "mishap_22",
+          "type": "mishap",
+          "context": "Caused by magic mishap"
+        },
+        {
+          "targetId": "rule_sleep",
+          "type": "rule",
+          "context": "Related to sleep"
         }
       ]
     },
@@ -1180,19 +2074,46 @@
       "rules": [
         {
           "id": "cond_cold_damage",
-          "description": "Immediately take 1 point of damage to both Strength and Wits."
+          "description": "Immediately take 1 point of damage to both Strength and Wits.",
+          "references": [
+            {
+              "targetId": "strength",
+              "type": "attribute",
+              "context": "Damages Strength"
+            },
+            {
+              "targetId": "wits",
+              "type": "attribute",
+              "context": "Damages Wits"
+            }
+          ]
         },
         {
           "id": "cond_cold_hallucinate",
-          "description": "Can hallucinate and act irrationally."
+          "description": "Can hallucinate and act irrationally.",
+          "references": []
         },
         {
           "id": "cond_cold_recovery",
-          "description": "Cannot recover Strength or Wits until warmed up."
+          "description": "Cannot recover Strength or Wits until warmed up.",
+          "references": []
         },
         {
           "id": "cond_cold_death",
-          "description": "If Strength is Broken while COLD, die the next time you have to roll."
+          "description": "If Strength is Broken while COLD, die the next time you have to roll.",
+          "references": []
+        }
+      ],
+      "references": [
+        {
+          "targetId": "skill_endurance",
+          "type": "skill",
+          "context": "Uses Endurance to resist"
+        },
+        {
+          "targetId": "spell_chill_grave",
+          "type": "spell",
+          "context": "Caused by Chill of the Grave"
         }
       ]
     }
@@ -1205,7 +2126,20 @@
       "rules": [
         {
           "id": "rule_fear_range",
-          "description": "All fear attacks have NEAR range unless stated otherwise."
+          "description": "All fear attacks have NEAR range unless stated otherwise.",
+          "references": []
+        }
+      ],
+      "references": [
+        {
+          "targetId": "wits",
+          "type": "attribute",
+          "context": "Damages Wits"
+        },
+        {
+          "targetId": "talent_fearless",
+          "type": "talent",
+          "context": "Resisted by Fearless"
         }
       ]
     },
@@ -1216,11 +2150,31 @@
       "rules": [
         {
           "id": "rule_darkness_shoot",
-          "description": "Cannot SHOOT at SHORT range or more. At ARM'S LENGTH or NEAR, need SCOUT roll."
+          "description": "Cannot SHOOT at SHORT range or more. At ARM'S LENGTH or NEAR, need SCOUT roll.",
+          "references": [
+            {
+              "targetId": "skill_scouting",
+              "type": "skill",
+              "context": "Uses Scouting"
+            }
+          ]
         },
         {
           "id": "rule_darkness_modifier",
-          "description": "All ranged attacks in darkness modified by -2."
+          "description": "All ranged attacks in darkness modified by -2.",
+          "references": []
+        }
+      ],
+      "references": [
+        {
+          "targetId": "lightAndDarkness",
+          "type": "exploration",
+          "context": "Light and darkness table"
+        },
+        {
+          "targetId": "mishap_51",
+          "type": "mishap",
+          "context": "Caused by magic mishap"
         }
       ]
     },
@@ -1231,11 +2185,19 @@
       "rules": [
         {
           "id": "rule_falling_damage",
-          "description": "Take 1 point of damage to Strength for every %."
+          "description": "Take 1 point of damage to Strength for every %.",
+          "references": [
+            {
+              "targetId": "strength",
+              "type": "attribute",
+              "context": "Damages Strength"
+            }
+          ]
         },
         {
           "id": "rule_falling_armor",
-          "description": "Metal armor gives no protection."
+          "description": "Metal armor gives no protection.",
+          "references": []
         }
       ]
     },
@@ -1246,15 +2208,24 @@
       "rules": [
         {
           "id": "rule_drowning_armor",
-          "description": "If wearing metal armor, roll every round."
+          "description": "If wearing metal armor, roll every round.",
+          "references": []
         },
         {
           "id": "rule_drowning_sink",
-          "description": "If sink, roll ENDURANCE every round to hold breath."
+          "description": "If sink, roll ENDURANCE every round to hold breath.",
+          "references": [
+            {
+              "targetId": "skill_endurance",
+              "type": "skill",
+              "context": "Uses Endurance"
+            }
+          ]
         },
         {
           "id": "rule_drowning_damage",
-          "description": "If fail, suffer 1 point of damage to Strength every round."
+          "description": "If fail, suffer 1 point of damage to Strength every round.",
+          "references": []
         }
       ]
     },
@@ -1266,22 +2237,62 @@
         {
           "name": "Lethal Poison",
           "fullEffect": "1 point of damage to Strength each round until Broken.",
-          "limitedEffect": "1 point of damage to Strength."
+          "limitedEffect": "1 point of damage to Strength.",
+          "references": [
+            {
+              "targetId": "strength",
+              "type": "attribute",
+              "context": "Damages Strength"
+            }
+          ]
         },
         {
           "name": "Paralyzing Poison",
           "fullEffect": "1 point of damage to Agility each round until Broken.",
-          "limitedEffect": "1 point of damage to Agility."
+          "limitedEffect": "1 point of damage to Agility.",
+          "references": [
+            {
+              "targetId": "agility",
+              "type": "attribute",
+              "context": "Damages Agility"
+            }
+          ]
         },
         {
           "name": "Sleeping Poison",
           "fullEffect": "1 point of damage to Wits each round until Broken.",
-          "limitedEffect": "1 point of damage to Wits."
+          "limitedEffect": "1 point of damage to Wits.",
+          "references": [
+            {
+              "targetId": "wits",
+              "type": "attribute",
+              "context": "Damages Wits"
+            }
+          ]
         },
         {
           "name": "Hallucinogenic Poison",
           "fullEffect": "1 point of damage to Empathy each round until Broken.",
-          "limitedEffect": "1 point of damage to Empathy."
+          "limitedEffect": "1 point of damage to Empathy.",
+          "references": [
+            {
+              "targetId": "empathy",
+              "type": "attribute",
+              "context": "Damages Empathy"
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "targetId": "skill_endurance",
+          "type": "skill",
+          "context": "Uses Endurance to resist"
+        },
+        {
+          "targetId": "talent_poisoner",
+          "type": "talent",
+          "context": "Can create poisons"
         }
       ]
     },
@@ -1292,15 +2303,46 @@
       "rules": [
         {
           "id": "rule_disease_break",
-          "description": "The day after infection, disease breaks, suffer 1 point of damage to both Strength and Agility."
+          "description": "The day after infection, disease breaks, suffer 1 point of damage to both Strength and Agility.",
+          "references": [
+            {
+              "targetId": "strength",
+              "type": "attribute",
+              "context": "Damages Strength"
+            },
+            {
+              "targetId": "agility",
+              "type": "attribute",
+              "context": "Damages Agility"
+            }
+          ]
         },
         {
           "id": "rule_disease_recovery",
-          "description": "Cannot recover Strength or Agility while SICK."
+          "description": "Cannot recover Strength or Agility while SICK.",
+          "references": []
         },
         {
           "id": "rule_disease_daily",
-          "description": "Make another sickness roll once per day. Each failed roll means 1 more damage."
+          "description": "Make another sickness roll once per day. Each failed roll means 1 more damage.",
+          "references": []
+        }
+      ],
+      "references": [
+        {
+          "targetId": "skill_endurance",
+          "type": "skill",
+          "context": "Uses Endurance to resist"
+        },
+        {
+          "targetId": "skill_healing",
+          "type": "skill",
+          "context": "Can be healed"
+        },
+        {
+          "targetId": "spell_natures_cure",
+          "type": "spell",
+          "context": "Cured by Nature's Cure"
         }
       ]
     }
@@ -1324,29 +2366,71 @@
     "spending": {
       "skills": {
         "description": "To increase a skill level by one step costs XP equal to the new skill level multiplied by 5.",
-        "newSkill": "Learning a new skill costs 5 XP."
+        "newSkill": "Learning a new skill costs 5 XP.",
+        "references": [
+          {
+            "targetId": "rule_skills_creation",
+            "type": "rule",
+            "context": "Improving skills"
+          }
+        ]
       },
       "talents": {
         "description": "To increase talent rank by one step costs XP equal to the new rank multiplied by 3.",
-        "newTalent": "Learning a new talent costs 3 XP and requires a Quarter Day of practice and a successful Wits roll."
+        "newTalent": "Learning a new talent costs 3 XP and requires a Quarter Day of practice and a successful Wits roll.",
+        "references": [
+          {
+            "targetId": "rule_talents_creation",
+            "type": "rule",
+            "context": "Improving talents"
+          }
+        ]
       },
       "magic": {
-        "description": "Without a teacher, the cost for increasing magical talent rank is tripled."
+        "description": "Without a teacher, the cost for increasing magical talent rank is tripled.",
+        "references": [
+          {
+            "targetId": "rule_magic_general",
+            "type": "rule",
+            "context": "Magic learning"
+          }
+        ]
       }
-    }
+    },
+    "references": [
+      {
+        "targetId": "rule_pride",
+        "type": "rule",
+        "context": "Pride can earn XP"
+      }
+    ]
   },
   "gameplay": {
     "onlyOneChance": {
       "id": "rule_only_one_chance",
       "name": "Only One Chance",
       "description": "Once you have rolled and pushed, you may not roll again to achieve the same goal. You need to try something different.",
-      "exception": "This does not apply to combat."
+      "exception": "This does not apply to combat.",
+      "references": [
+        {
+          "targetId": "rule_pushing_rolls",
+          "type": "rule",
+          "context": "One push only"
+        }
+      ]
     },
     "groupRolls": {
       "id": "rule_group_rolls",
       "name": "Group Rolls",
       "description": "When facing a challenge together, choose who is best suited. Others may help. If the roll fails, it counts for all.",
-      "exception": "This does not apply to combat."
+      "exception": "This does not apply to combat.",
+      "references": [
+        {
+          "targetId": "rule_helping",
+          "type": "rule",
+          "context": "Helping in group rolls"
+        }
+      ]
     },
     "roleplaying": {
       "id": "rule_roleplaying",

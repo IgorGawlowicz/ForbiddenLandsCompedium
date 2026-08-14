@@ -66,7 +66,21 @@ function formatRange(range) {
 
 function makeEntry({ id, name, section, category, subtitle, data, group }) {
   const searchText = collectSearchText({ name, subtitle, category, group, ...data }).toLowerCase();
-  return { id, name, section, category, subtitle, data, group, searchText };
+  return {
+    id,
+    name,
+    section,
+    category,
+    subtitle,
+    data,
+    group,
+    searchText,
+    references: Array.isArray(data?.references) ? data.references : [],
+  };
+}
+
+export function buildEntryMap(entries) {
+  return new Map(entries.map((entry) => [entry.id, entry]));
 }
 
 function addMishaps(entries, items, section, category) {

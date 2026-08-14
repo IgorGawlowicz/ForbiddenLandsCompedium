@@ -3,58 +3,154 @@
     {
       "id": "talent_adaptive",
       "name": "Adaptive",
-      "kin": "Human",
+      "kin": "kin_human",
       "description": "Humans are new to the Forbidden Lands and are seen as intruders by the other kin. But no other kin can adapt to new situations and living conditions the way the humans can.",
-      "effect": "If you spend a Willpower Point when you are about to roll for a skill, you can roll for any skill of your choice to achieve the same result. You must be able to motivate how you use the chosen skill."
+      "effect": "If you spend a Willpower Point when you are about to roll for a skill, you can roll for any skill of your choice to achieve the same result. You must be able to motivate how you use the chosen skill.",
+      "references": [
+        {
+          "targetId": "kin_human",
+          "type": "kin",
+          "context": "Kin talent for"
+        },
+        {
+          "targetId": "rule_willpower",
+          "type": "rule",
+          "context": "Requires Willpower Points"
+        }
+      ]
     },
     {
       "id": "talent_inner_peace",
       "name": "Inner Peace",
-      "kin": "Elf",
+      "kin": "kin_elf",
       "description": "Elves have a connection to the inner nature of their own, far beyond that of any of the other kin. Their immortality makes them less susceptible to the trials of the world.",
-      "effect": "By spending a Willpower Point, you can enter a state of deep meditation. This lasts for a Quarter Day during which you must remain undisturbed. When you emerge, you have healed all damage to all attributes as well as any critical injuries."
+      "effect": "By spending a Willpower Point, you can enter a state of deep meditation. This lasts for a Quarter Day during which you must remain undisturbed. When you emerge, you have healed all damage to all attributes as well as any critical injuries.",
+      "references": [
+        {
+          "targetId": "kin_elf",
+          "type": "kin",
+          "context": "Kin talent for"
+        },
+        {
+          "targetId": "rule_willpower",
+          "type": "rule",
+          "context": "Requires Willpower Points"
+        }
+      ]
     },
     {
       "id": "talent_psychic_power",
       "name": "Psychic Power",
-      "kin": "Half-Elf",
+      "kin": "kin_halfelf",
       "description": "The dual heritage of the half-elves makes them particularly suited to channel their force of will to achieve feats beyond the natural.",
-      "effect": "Every time you spend one or more Willpower Points to activate a talent or cast a spell, the first WP count as two. If you spend two WP it counts as three, and so on. This also increases the risk of magic mishaps."
+      "effect": "Every time you spend one or more Willpower Points to activate a talent or cast a spell, the first WP count as two. If you spend two WP it counts as three, and so on. This also increases the risk of magic mishaps.",
+      "references": [
+        {
+          "targetId": "kin_halfelf",
+          "type": "kin",
+          "context": "Kin talent for"
+        },
+        {
+          "targetId": "rule_willpower",
+          "type": "rule",
+          "context": "Affects Willpower Points"
+        }
+      ]
     },
     {
       "id": "talent_true_grit",
       "name": "True Grit",
-      "kin": "Dwarf",
+      "kin": "kin_dwarf",
       "description": "Dwarves are far more stubborn than others, and can fight on when other kin have no strength left.",
-      "effect": "You can push a dice roll multiple times by spending Willpower Points. Every point spent allows you to push the roll one more time."
+      "effect": "You can push a dice roll multiple times by spending Willpower Points. Every point spent allows you to push the roll one more time.",
+      "references": [
+        {
+          "targetId": "kin_dwarf",
+          "type": "kin",
+          "context": "Kin talent for"
+        },
+        {
+          "targetId": "rule_pushing_rolls",
+          "type": "rule",
+          "context": "Allows multiple pushes"
+        }
+      ]
     },
     {
       "id": "talent_hard_to_catch",
       "name": "Hard to Catch",
-      "kin": "Halfling",
+      "kin": "kin_halfling",
       "description": "Halflings are notoriously hard to get a grip on, and they can easily evade even the most tenacious of pursuers.",
-      "effect": "You can spend Willpower Points in combat to avoid being hit by physical attacks. Every WP spent eliminates one 3 the attacker rolls."
+      "effect": "You can spend Willpower Points in combat to avoid being hit by physical attacks. Every WP spent eliminates one 3 the attacker rolls.",
+      "references": [
+        {
+          "targetId": "kin_halfling",
+          "type": "kin",
+          "context": "Kin talent for"
+        },
+        {
+          "targetId": "rule_willpower",
+          "type": "rule",
+          "context": "Requires Willpower Points"
+        }
+      ]
     },
     {
       "id": "talent_hunting_instincts",
       "name": "Hunting Instincts",
-      "kin": "Wolfkin",
+      "kin": "kin_wolfkin",
       "description": "The wolfkin have a powerful sense of smell and can track their prey for days once they have caught their scent.",
-      "effect": "You can spend Willpower Points to designate a person or creature as your prey. The number of WP spent equals the number of days you can follow the scent. In combat, all your attacks against your prey get a +1 bonus per WP spent."
+      "effect": "You can spend Willpower Points to designate a person or creature as your prey. The number of WP spent equals the number of days you can follow the scent. In combat, all your attacks against your prey get a +1 bonus per WP spent.",
+      "references": [
+        {
+          "targetId": "kin_wolfkin",
+          "type": "kin",
+          "context": "Kin talent for"
+        },
+        {
+          "targetId": "rule_willpower",
+          "type": "rule",
+          "context": "Requires Willpower Points"
+        }
+      ]
     },
     {
       "id": "talent_unbreakable",
       "name": "Unbreakable",
-      "kin": "Orc",
+      "kin": "kin_orc",
       "description": "The orcs were created to serve. Their bodies are strong, and they are very resilient when it comes to pain and punishment.",
-      "effect": "When you are Broken by any kind of damage, you can spend Willpower Points to immediately get back on your feet. For every point you spend, you recover 1 point of the Broken attribute."
+      "effect": "When you are Broken by any kind of damage, you can spend Willpower Points to immediately get back on your feet. For every point you spend, you recover 1 point of the Broken attribute.",
+      "references": [
+        {
+          "targetId": "kin_orc",
+          "type": "kin",
+          "context": "Kin talent for"
+        },
+        {
+          "targetId": "rule_broken",
+          "type": "rule",
+          "context": "Activates when Broken"
+        }
+      ]
     },
     {
       "id": "talent_sneaky",
       "name": "Sneaky",
-      "kin": "Goblin",
+      "kin": "kin_goblin",
       "description": "Goblins are often considered sneaky and untrustworthy by other kin, and many do their best to live up to their infamy.",
-      "effect": "When rolling for STEALTH, you can spend Willpower Points which are automatically turned into extra 3. You may even roll first and spend WP after you see how the roll goes."
+      "effect": "When rolling for STEALTH, you can spend Willpower Points which are automatically turned into extra 3. You may even roll first and spend WP after you see how the roll goes.",
+      "references": [
+        {
+          "targetId": "kin_goblin",
+          "type": "kin",
+          "context": "Kin talent for"
+        },
+        {
+          "targetId": "skill_stealth",
+          "type": "skill",
+          "context": "Affects Stealth rolls"
+        }
+      ]
     }
   ],
   "professionTalents": {
@@ -76,6 +172,18 @@
             "rank": 3,
             "effect": "You can cast rank 1, 2 and 3 spells from the Healing discipline."
           }
+        ],
+        "references": [
+          {
+            "targetId": "prof_druid",
+            "type": "profession",
+            "context": "Druid talent"
+          },
+          {
+            "targetId": "discipline_healing",
+            "type": "magic_discipline",
+            "context": "Grants access to Healing spells"
+          }
         ]
       },
       {
@@ -95,6 +203,18 @@
             "rank": 3,
             "effect": "You can cast rank 1, 2 and 3 spells from the Shapeshifting discipline."
           }
+        ],
+        "references": [
+          {
+            "targetId": "prof_druid",
+            "type": "profession",
+            "context": "Druid talent"
+          },
+          {
+            "targetId": "discipline_shapeshifting",
+            "type": "magic_discipline",
+            "context": "Grants access to Shapeshifting spells"
+          }
         ]
       },
       {
@@ -113,6 +233,18 @@
           {
             "rank": 3,
             "effect": "You can cast rank 1, 2 and 3 spells from the Awareness discipline."
+          }
+        ],
+        "references": [
+          {
+            "targetId": "prof_druid",
+            "type": "profession",
+            "context": "Druid talent"
+          },
+          {
+            "targetId": "discipline_awareness",
+            "type": "magic_discipline",
+            "context": "Grants access to Awareness spells"
           }
         ]
       }
@@ -135,6 +267,18 @@
             "rank": 3,
             "effect": "When you hit with a close combat attack, you can increase the damage by spending WP. Every point spent increases damage by 1."
           }
+        ],
+        "references": [
+          {
+            "targetId": "prof_fighter",
+            "type": "profession",
+            "context": "Fighter talent"
+          },
+          {
+            "targetId": "rule_armor",
+            "type": "rule",
+            "context": "Can bypass armor at rank 1"
+          }
         ]
       },
       {
@@ -154,6 +298,18 @@
             "rank": 3,
             "effect": "As per rank 1, but your opponent must show both his actions before you choose your own."
           }
+        ],
+        "references": [
+          {
+            "targetId": "prof_fighter",
+            "type": "profession",
+            "context": "Fighter talent"
+          },
+          {
+            "targetId": "rule_hidden_combinations",
+            "type": "rule",
+            "context": "Affects hidden combinations"
+          }
         ]
       },
       {
@@ -172,6 +328,18 @@
           {
             "rank": 3,
             "effect": "When you PARRY successfully, you can decrease damage further by spending WP. Every point you spend decreases damage by 1."
+          }
+        ],
+        "references": [
+          {
+            "targetId": "prof_fighter",
+            "type": "profession",
+            "context": "Fighter talent"
+          },
+          {
+            "targetId": "act_parry",
+            "type": "combat_action",
+            "context": "Enhances Parry"
           }
         ]
       }
@@ -194,6 +362,18 @@
             "rank": 3,
             "effect": "When you hit with a ranged weapon attack, you can increase the damage by spending WP. Every point spent increases damage by 1."
           }
+        ],
+        "references": [
+          {
+            "targetId": "prof_hunter",
+            "type": "profession",
+            "context": "Hunter talent"
+          },
+          {
+            "targetId": "act_shoot",
+            "type": "combat_action",
+            "context": "Enhances ranged attacks"
+          }
         ]
       },
       {
@@ -213,6 +393,18 @@
             "rank": 3,
             "effect": "You can send your animal to fight for you. If you spend a WP when it is your turn to fight, the animal will also fight and follow your orders."
           }
+        ],
+        "references": [
+          {
+            "targetId": "prof_hunter",
+            "type": "profession",
+            "context": "Hunter talent"
+          },
+          {
+            "targetId": "skill_animal_handling",
+            "type": "skill",
+            "context": "Related to animal handling"
+          }
         ]
       },
       {
@@ -231,6 +423,28 @@
           {
             "rank": 3,
             "effect": "By spending a WP, you don't need to eat or drink during one full day."
+          }
+        ],
+        "references": [
+          {
+            "targetId": "prof_hunter",
+            "type": "profession",
+            "context": "Hunter talent"
+          },
+          {
+            "targetId": "rule_forage",
+            "type": "rule",
+            "context": "Affects foraging"
+          },
+          {
+            "targetId": "rule_hunt",
+            "type": "rule",
+            "context": "Affects hunting"
+          },
+          {
+            "targetId": "rule_lead_the_way",
+            "type": "rule",
+            "context": "Affects leading the way"
           }
         ]
       }
@@ -253,6 +467,18 @@
             "rank": 3,
             "effect": "Your song grants a portion of your power to one of your comrades within LONG distance. You give a number of WP of your choice to your friend."
           }
+        ],
+        "references": [
+          {
+            "targetId": "prof_minstrel",
+            "type": "profession",
+            "context": "Minstrel talent"
+          },
+          {
+            "targetId": "rule_broken",
+            "type": "rule",
+            "context": "Can help Broken allies"
+          }
         ]
       },
       {
@@ -272,6 +498,18 @@
             "rank": 3,
             "effect": "You can sing so powerfully that your song cuts into the ears of any listeners within SHORT range. Your song causes 1 point of damage to Strength per WP you spend."
           }
+        ],
+        "references": [
+          {
+            "targetId": "prof_minstrel",
+            "type": "profession",
+            "context": "Minstrel talent"
+          },
+          {
+            "targetId": "skill_performance",
+            "type": "skill",
+            "context": "Related to performance"
+          }
         ]
       },
       {
@@ -290,6 +528,18 @@
           {
             "rank": 3,
             "effect": "Your cry can strike fear into the heart of the most savage of opponents. Your cry inflicts 1 point of damage to Wits in a single opponent within SHORT range for every WP you spend."
+          }
+        ],
+        "references": [
+          {
+            "targetId": "prof_minstrel",
+            "type": "profession",
+            "context": "Minstrel talent"
+          },
+          {
+            "targetId": "skill_performance",
+            "type": "skill",
+            "context": "Related to performance"
           }
         ]
       }
@@ -312,6 +562,18 @@
             "rank": 3,
             "effect": "You always have gold hidden somewhere. For every WP you spend, you find 1 piece of gold in one of your pockets."
           }
+        ],
+        "references": [
+          {
+            "targetId": "prof_peddler",
+            "type": "profession",
+            "context": "Peddler talent"
+          },
+          {
+            "targetId": "skill_manipulation",
+            "type": "skill",
+            "context": "Related to bargaining"
+          }
         ]
       },
       {
@@ -331,6 +593,18 @@
             "rank": 3,
             "effect": "When you MANIPULATE someone and succeed, you can spend a WP to avoid doing something in return."
           }
+        ],
+        "references": [
+          {
+            "targetId": "prof_peddler",
+            "type": "profession",
+            "context": "Peddler talent"
+          },
+          {
+            "targetId": "skill_manipulation",
+            "type": "skill",
+            "context": "Enhances manipulation"
+          }
         ]
       },
       {
@@ -349,6 +623,13 @@
           {
             "rank": 3,
             "effect": "As per rank 2, but the item can cost up to 1 piece of gold per WP spent."
+          }
+        ],
+        "references": [
+          {
+            "targetId": "prof_peddler",
+            "type": "profession",
+            "context": "Peddler talent"
           }
         ]
       }
@@ -371,6 +652,18 @@
             "rank": 3,
             "effect": "Your horse can kick opponents when you are in the saddle. If you spend a WP when it is your turn, the horse can also attack in close combat."
           }
+        ],
+        "references": [
+          {
+            "targetId": "prof_rider",
+            "type": "profession",
+            "context": "Rider talent"
+          },
+          {
+            "targetId": "skill_animal_handling",
+            "type": "skill",
+            "context": "Related to animal handling"
+          }
         ]
       },
       {
@@ -390,6 +683,23 @@
             "rank": 3,
             "effect": "When you attack from a mount in close combat and succeed, you can spend WP to increase damage. Every point spent increases damage by 1."
           }
+        ],
+        "references": [
+          {
+            "targetId": "prof_rider",
+            "type": "profession",
+            "context": "Rider talent"
+          },
+          {
+            "targetId": "rule_initiative",
+            "type": "rule",
+            "context": "Affects initiative"
+          },
+          {
+            "targetId": "rule_mounted_combat",
+            "type": "rule",
+            "context": "Enhances mounted combat"
+          }
         ]
       },
       {
@@ -408,6 +718,18 @@
           {
             "rank": 3,
             "effect": "You can coax your mount into running at breakneck speed. Every WP you spend increases the mount's Movement Rate one step for one round."
+          }
+        ],
+        "references": [
+          {
+            "targetId": "prof_rider",
+            "type": "profession",
+            "context": "Rider talent"
+          },
+          {
+            "targetId": "rule_hiking",
+            "type": "rule",
+            "context": "Affects travel speed"
           }
         ]
       }
@@ -430,6 +752,13 @@
             "rank": 3,
             "effect": "You can assume another person's appearance completely, even if they are of the opposite sex or another kin."
           }
+        ],
+        "references": [
+          {
+            "targetId": "prof_rogue",
+            "type": "profession",
+            "context": "Rogue talent"
+          }
         ]
       },
       {
@@ -449,6 +778,18 @@
             "rank": 3,
             "effect": "You can make others do your job for you through the power of hypnosis. By spending a WP, you can force your opponent to perform a specific action."
           }
+        ],
+        "references": [
+          {
+            "targetId": "prof_rogue",
+            "type": "profession",
+            "context": "Rogue talent"
+          },
+          {
+            "targetId": "rule_sneak_attack",
+            "type": "rule",
+            "context": "Enhances sneak attacks"
+          }
         ]
       },
       {
@@ -467,6 +808,18 @@
           {
             "rank": 3,
             "effect": "As per rank 2, but you can also choose to have the poison already applied to one of your weapons."
+          }
+        ],
+        "references": [
+          {
+            "targetId": "prof_rogue",
+            "type": "profession",
+            "context": "Rogue talent"
+          },
+          {
+            "targetId": "rule_poison",
+            "type": "rule",
+            "context": "Grants access to poisons"
           }
         ]
       }
@@ -488,6 +841,18 @@
             "rank": 3,
             "effect": "You can cast rank 1, 2 and 3 spells from the Blood Magic discipline."
           }
+        ],
+        "references": [
+          {
+            "targetId": "prof_sorcerer",
+            "type": "profession",
+            "context": "Sorcerer talent"
+          },
+          {
+            "targetId": "discipline_blood_magic",
+            "type": "magic_discipline",
+            "context": "Grants access to Blood Magic spells"
+          }
         ]
       },
       {
@@ -505,6 +870,18 @@
           {
             "rank": 3,
             "effect": "You can cast rank 1, 2 and 3 spells from the Death Magic discipline."
+          }
+        ],
+        "references": [
+          {
+            "targetId": "prof_sorcerer",
+            "type": "profession",
+            "context": "Sorcerer talent"
+          },
+          {
+            "targetId": "discipline_death_magic",
+            "type": "magic_discipline",
+            "context": "Grants access to Death Magic spells"
           }
         ]
       },
@@ -524,6 +901,18 @@
             "rank": 3,
             "effect": "You can cast rank 1, 2 and 3 spells from the Symbolism discipline."
           }
+        ],
+        "references": [
+          {
+            "targetId": "prof_sorcerer",
+            "type": "profession",
+            "context": "Sorcerer talent"
+          },
+          {
+            "targetId": "discipline_symbolism",
+            "type": "magic_discipline",
+            "context": "Grants access to Symbolism spells"
+          }
         ]
       },
       {
@@ -541,6 +930,18 @@
           {
             "rank": 3,
             "effect": "You can cast rank 1, 2 and 3 spells from the Stone Song discipline."
+          }
+        ],
+        "references": [
+          {
+            "targetId": "prof_sorcerer",
+            "type": "profession",
+            "context": "Sorcerer talent"
+          },
+          {
+            "targetId": "discipline_stone_song",
+            "type": "magic_discipline",
+            "context": "Grants access to Stone Song spells"
           }
         ]
       }
@@ -563,6 +964,13 @@
           "rank": 3,
           "effect": "Same as per rank 2, and your attack with your secondary weapon is not modified."
         }
+      ],
+      "references": [
+        {
+          "targetId": "rule_actions",
+          "type": "rule",
+          "context": "Affects actions in combat"
+        }
       ]
     },
     {
@@ -581,12 +989,41 @@
           "rank": 3,
           "effect": "You can add a D8 Artifact Die to all attack rolls with an axe."
         }
+      ],
+      "references": [
+        {
+          "targetId": "weapon_handaxe",
+          "type": "weapon",
+          "context": "Works with axes"
+        },
+        {
+          "targetId": "weapon_battleaxe",
+          "type": "weapon",
+          "context": "Works with axes"
+        },
+        {
+          "targetId": "weapon_two_handed_axe",
+          "type": "weapon",
+          "context": "Works with axes"
+        }
       ]
     },
     {
       "id": "talent_berserker",
       "name": "Berserker",
-      "effect": "When you are Broken, you can choose to unleash a primal rage. You immediately recover as many points in the Broken attribute as your rank in BERSERKER. You must immediately attack the nearest opponent and keep fighting until Broken again or all opponents are Broken. During your rage, you are immune to MANIPULATION and all close combat attacks do one extra point of damage."
+      "effect": "When you are Broken, you can choose to unleash a primal rage. You immediately recover as many points in the Broken attribute as your rank in BERSERKER. You must immediately attack the nearest opponent and keep fighting until Broken again or all opponents are Broken. During your rage, you are immune to MANIPULATION and all close combat attacks do one extra point of damage.",
+      "references": [
+        {
+          "targetId": "rule_broken",
+          "type": "rule",
+          "context": "Activates when Broken"
+        },
+        {
+          "targetId": "skill_manipulation",
+          "type": "skill",
+          "context": "Immune to manipulation"
+        }
+      ]
     },
     {
       "id": "talent_bowyer",
@@ -603,6 +1040,13 @@
         {
           "rank": 3,
           "effect": "You can make ranged weapons with a Weapon Bonus that is two points higher than normal. Takes four times as long, roll modified by -4."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "skill_crafting",
+          "type": "skill",
+          "context": "Uses crafting skill"
         }
       ]
     },
@@ -622,6 +1066,13 @@
           "rank": 3,
           "effect": "You can add a D8 Artifact Die to all your unarmed attacks."
         }
+      ],
+      "references": [
+        {
+          "targetId": "weapon_unarmed",
+          "type": "weapon",
+          "context": "Enhances unarmed attacks"
+        }
       ]
     },
     {
@@ -639,6 +1090,13 @@
         {
           "rank": 3,
           "effect": "You can add a D8 Artifact Die to your roll when you build a function in your stronghold."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "rule_stronghold_functions",
+          "type": "rule",
+          "context": "Allows building advanced functions"
         }
       ]
     },
@@ -658,6 +1116,18 @@
           "rank": 3,
           "effect": "The food you cook is so delicious that whoever eats it immediately recovers a point of lost Empathy."
         }
+      ],
+      "references": [
+        {
+          "targetId": "rule_forage",
+          "type": "rule",
+          "context": "Can cook foraged food"
+        },
+        {
+          "targetId": "rule_hunt",
+          "type": "rule",
+          "context": "Can cook hunted meat"
+        }
       ]
     },
     {
@@ -675,6 +1145,13 @@
         {
           "rank": 3,
           "effect": "As per rank 2, but you also recover a point of lost Empathy when you perform a COUP DE GRACE."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "rule_coup_de_grace",
+          "type": "rule",
+          "context": "Enhances coup de grace"
         }
       ]
     },
@@ -694,6 +1171,13 @@
           "rank": 3,
           "effect": "You can PARRY an unlimited number of times in the same round, but only once against the same attack."
         }
+      ],
+      "references": [
+        {
+          "targetId": "act_parry",
+          "type": "combat_action",
+          "context": "Enhances parry"
+        }
       ]
     },
     {
@@ -711,6 +1195,13 @@
         {
           "rank": 3,
           "effect": "You can add a D8 Artifact Die to your roll in attacks against monsters."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "rule_monsters",
+          "type": "rule",
+          "context": "Effective against monsters"
         }
       ]
     },
@@ -730,6 +1221,13 @@
           "rank": 3,
           "effect": "When you inflict a critical injury on your enemy, you may choose freely from the relevant list."
         }
+      ],
+      "references": [
+        {
+          "targetId": "rule_critical_injuries",
+          "type": "rule",
+          "context": "Affects critical injuries"
+        }
       ]
     },
     {
@@ -747,6 +1245,13 @@
         {
           "rank": 3,
           "effect": "You can DODGE an unlimited number of times in the same round, but only once against the same attack."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "act_dodge",
+          "type": "combat_action",
+          "context": "Enhances dodge"
         }
       ]
     },
@@ -766,6 +1271,13 @@
           "rank": 3,
           "effect": "You only need to spend a fast action to SHOOT with a ranged weapon, meaning you can SHOOT twice in a round."
         }
+      ],
+      "references": [
+        {
+          "targetId": "act_shoot",
+          "type": "combat_action",
+          "context": "Enhances shooting"
+        }
       ]
     },
     {
@@ -783,6 +1295,13 @@
         {
           "rank": 3,
           "effect": "You are immune to fear attacks."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "rule_fear",
+          "type": "rule",
+          "context": "Protects against fear"
         }
       ]
     },
@@ -802,6 +1321,13 @@
           "rank": 3,
           "effect": "You cannot be DISARMED."
         }
+      ],
+      "references": [
+        {
+          "targetId": "act_disarm",
+          "type": "combat_action",
+          "context": "Resists disarm attempts"
+        }
       ]
     },
     {
@@ -819,6 +1345,13 @@
         {
           "rank": 3,
           "effect": "The amount of FISH you catch is doubled."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "rule_fish",
+          "type": "rule",
+          "context": "Enhances fishing"
         }
       ]
     },
@@ -838,6 +1371,18 @@
           "rank": 3,
           "effect": "You can add a D8 Artifact Die to all attack rolls with a BLUNT weapon."
         }
+      ],
+      "references": [
+        {
+          "targetId": "weapon_mace",
+          "type": "weapon",
+          "context": "Works with blunt weapons"
+        },
+        {
+          "targetId": "weapon_warhammer",
+          "type": "weapon",
+          "context": "Works with blunt weapons"
+        }
       ]
     },
     {
@@ -855,6 +1400,13 @@
         {
           "rank": 3,
           "effect": "The amount of VEGETABLES you find when FORAGING is doubled."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "rule_forage",
+          "type": "rule",
+          "context": "Enhances foraging"
         }
       ]
     },
@@ -874,6 +1426,13 @@
           "rank": 3,
           "effect": "You can make a MOUNTED CHARGE attack from a mount. This combines a full movement action by the mount with a melee attack. You can add a D8 Artifact Die to the melee attack."
         }
+      ],
+      "references": [
+        {
+          "targetId": "rule_mounted_combat",
+          "type": "rule",
+          "context": "Enhances mounted combat"
+        }
       ]
     },
     {
@@ -891,6 +1450,18 @@
         {
           "rank": 3,
           "effect": "You cannot be MANIPULATED."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "skill_insight",
+          "type": "skill",
+          "context": "Enhances insight vs manipulation"
+        },
+        {
+          "targetId": "skill_manipulation",
+          "type": "skill",
+          "context": "Resists manipulation"
         }
       ]
     },
@@ -910,6 +1481,18 @@
           "rank": 3,
           "effect": "You can add a D8 Artifact Die to all attacks with a knife or a dagger."
         }
+      ],
+      "references": [
+        {
+          "targetId": "weapon_knife",
+          "type": "weapon",
+          "context": "Works with knives"
+        },
+        {
+          "targetId": "weapon_dagger",
+          "type": "weapon",
+          "context": "Works with daggers"
+        }
       ]
     },
     {
@@ -927,6 +1510,13 @@
         {
           "rank": 3,
           "effect": "You can draw four initiative cards instead of one."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "rule_initiative",
+          "type": "rule",
+          "context": "Affects initiative"
         }
       ]
     },
@@ -946,6 +1536,13 @@
           "rank": 3,
           "effect": "You can add a D8 Artifact Die to your roll when you pick a lock."
         }
+      ],
+      "references": [
+        {
+          "targetId": "skill_sleight_of_hand",
+          "type": "skill",
+          "context": "Enhances sleight of hand for locks"
+        }
       ]
     },
     {
@@ -963,6 +1560,13 @@
         {
           "rank": 3,
           "effect": "When you suffer a critical injury, you may choose your injury freely from the relevant list."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "rule_critical_injuries",
+          "type": "rule",
+          "context": "Affects critical injuries"
         }
       ]
     },
@@ -982,6 +1586,13 @@
           "rank": 3,
           "effect": "When HUNTING, you may roll two D6s on the animals table and choose which result you want to use."
         }
+      ],
+      "references": [
+        {
+          "targetId": "rule_hunt",
+          "type": "rule",
+          "context": "Enhances hunting"
+        }
       ]
     },
     {
@@ -999,6 +1610,13 @@
         {
           "rank": 3,
           "effect": "When you CHARGE, you can add a D8 Artifact Die to the roll."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "act_charge",
+          "type": "combat_action",
+          "context": "Enhances charge"
         }
       ]
     },
@@ -1018,6 +1636,13 @@
           "rank": 3,
           "effect": "You can carry ten more items than normal without being encumbered."
         }
+      ],
+      "references": [
+        {
+          "targetId": "rule_encumbrance",
+          "type": "rule",
+          "context": "Affects encumbrance"
+        }
       ]
     },
     {
@@ -1035,6 +1660,13 @@
         {
           "rank": 3,
           "effect": "You recover one lost point of Agility, Wits or Empathy for every point of damage to Strength that you suffer."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "rule_hidden_combinations",
+          "type": "rule",
+          "context": "Affects hidden combinations"
         }
       ]
     },
@@ -1054,6 +1686,13 @@
           "rank": 3,
           "effect": "You can add a D8 Artifact Die to your SURVIVAL rolls when you LEAD THE WAY."
         }
+      ],
+      "references": [
+        {
+          "targetId": "rule_lead_the_way",
+          "type": "rule",
+          "context": "Enhances leading the way"
+        }
       ]
     },
     {
@@ -1071,6 +1710,13 @@
         {
           "rank": 3,
           "effect": "As per rank 2, and you can add a D8 Artifact Die to your rolls to concoct poisons."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "rule_poison",
+          "type": "rule",
+          "context": "Allows creating poisons"
         }
       ]
     },
@@ -1090,6 +1736,13 @@
           "rank": 3,
           "effect": "You can add a D8 Artifact Die to your roll when you MAKE CAMP."
         }
+      ],
+      "references": [
+        {
+          "targetId": "rule_make_camp",
+          "type": "rule",
+          "context": "Enhances making camp"
+        }
       ]
     },
     {
@@ -1107,6 +1760,13 @@
         {
           "rank": 3,
           "effect": "As per rank 2, but also applicable to HEAVY weapons."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "act_draw",
+          "type": "combat_action",
+          "context": "Enhances drawing weapons"
         }
       ]
     },
@@ -1126,6 +1786,13 @@
           "rank": 3,
           "effect": "You can add a D8 Artifact Die to your SURVIVAL rolls when you LEAD THE WAY at sea."
         }
+      ],
+      "references": [
+        {
+          "targetId": "rule_sea_travel",
+          "type": "rule",
+          "context": "Enhances sea travel"
+        }
       ]
     },
     {
@@ -1143,6 +1810,13 @@
         {
           "rank": 3,
           "effect": "You can add a D8 Artifact Die to any attack with a bow or a crossbow."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "act_shoot",
+          "type": "combat_action",
+          "context": "Enhances shooting"
         }
       ]
     },
@@ -1162,6 +1836,13 @@
           "rank": 3,
           "effect": "You can add a D8 Artifact Die to your MANIPULATE roll if you insult your opponent."
         }
+      ],
+      "references": [
+        {
+          "targetId": "skill_manipulation",
+          "type": "skill",
+          "context": "Enhances manipulation"
+        }
       ]
     },
     {
@@ -1179,6 +1860,23 @@
         {
           "rank": 3,
           "effect": "You can add a D8 Artifact Die to all PARRY rolls when you use a shield."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "act_parry",
+          "type": "combat_action",
+          "context": "Enhances parry with shields"
+        },
+        {
+          "targetId": "shield_small",
+          "type": "shield",
+          "context": "Works with shields"
+        },
+        {
+          "targetId": "shield_large",
+          "type": "shield",
+          "context": "Works with shields"
         }
       ]
     },
@@ -1198,6 +1896,18 @@
           "rank": 3,
           "effect": "You can add a D8 Artifact Die to your SCOUT roll when you try to spot an ambush or a sneak attack."
         }
+      ],
+      "references": [
+        {
+          "targetId": "skill_scouting",
+          "type": "skill",
+          "context": "Enhances scouting"
+        },
+        {
+          "targetId": "rule_sneak_attack",
+          "type": "rule",
+          "context": "Detects sneak attacks"
+        }
       ]
     },
     {
@@ -1215,6 +1925,18 @@
         {
           "rank": 3,
           "effect": "You can make weapons, shields and metal armor with a Weapon Bonus or Armor Rating that is two points higher than normal. Takes four times as long, roll modified by -4."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "skill_crafting",
+          "type": "skill",
+          "context": "Uses crafting skill"
+        },
+        {
+          "targetId": "function_forge",
+          "type": "function",
+          "context": "Can work at a forge"
         }
       ]
     },
@@ -1234,6 +1956,28 @@
           "rank": 3,
           "effect": "You can add a D8 Artifact Die to attacks with a spear, halberd, or trident."
         }
+      ],
+      "references": [
+        {
+          "targetId": "weapon_short_spear",
+          "type": "weapon",
+          "context": "Works with spears"
+        },
+        {
+          "targetId": "weapon_long_spear",
+          "type": "weapon",
+          "context": "Works with spears"
+        },
+        {
+          "targetId": "weapon_pike",
+          "type": "weapon",
+          "context": "Works with pikes"
+        },
+        {
+          "targetId": "weapon_halberd",
+          "type": "weapon",
+          "context": "Works with halberds"
+        }
       ]
     },
     {
@@ -1251,6 +1995,13 @@
         {
           "rank": 3,
           "effect": "You get up from a prone position without spending an action on it."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "act_shove",
+          "type": "combat_action",
+          "context": "Resists shoves"
         }
       ]
     },
@@ -1270,6 +2021,23 @@
           "rank": 3,
           "effect": "You can add a D8 Artifact Die to all attack and PARRY rolls with a sword."
         }
+      ],
+      "references": [
+        {
+          "targetId": "weapon_shortsword",
+          "type": "weapon",
+          "context": "Works with swords"
+        },
+        {
+          "targetId": "weapon_broadsword",
+          "type": "weapon",
+          "context": "Works with swords"
+        },
+        {
+          "targetId": "weapon_longsword",
+          "type": "weapon",
+          "context": "Works with swords"
+        }
       ]
     },
     {
@@ -1287,6 +2055,13 @@
         {
           "rank": 3,
           "effect": "You can make clothes of exceptional quality, which can be sold at four times the normal price. Your roll is modified by -4."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "skill_crafting",
+          "type": "skill",
+          "context": "Uses crafting skill"
         }
       ]
     },
@@ -1306,6 +2081,13 @@
           "rank": 3,
           "effect": "You can make leather armor with an Armor Rating that is two points higher than normal. Takes four times as long, roll modified by -4."
         }
+      ],
+      "references": [
+        {
+          "targetId": "skill_crafting",
+          "type": "skill",
+          "context": "Uses crafting skill"
+        }
       ]
     },
     {
@@ -1323,6 +2105,18 @@
         {
           "rank": 3,
           "effect": "As per rank 2, and you can add a D8 Artifact Die to your roll when you threaten someone."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "skill_might",
+          "type": "skill",
+          "context": "Uses might instead of manipulate"
+        },
+        {
+          "targetId": "skill_manipulation",
+          "type": "skill",
+          "context": "Alternative to manipulation"
         }
       ]
     },
@@ -1342,6 +2136,23 @@
           "rank": 3,
           "effect": "You can add a D8 Artifact Die to attacks with a thrown weapon or a sling."
         }
+      ],
+      "references": [
+        {
+          "targetId": "weapon_throwing_knife",
+          "type": "weapon",
+          "context": "Works with thrown weapons"
+        },
+        {
+          "targetId": "weapon_throwing_axe",
+          "type": "weapon",
+          "context": "Works with thrown weapons"
+        },
+        {
+          "targetId": "weapon_sling",
+          "type": "weapon",
+          "context": "Works with slings"
+        }
       ]
     },
     {
@@ -1359,6 +2170,18 @@
         {
           "rank": 3,
           "effect": "HIKING for a Quarter Day counts as REST for you."
+        }
+      ],
+      "references": [
+        {
+          "targetId": "skill_endurance",
+          "type": "skill",
+          "context": "Enhances endurance for forced marches"
+        },
+        {
+          "targetId": "rule_hiking",
+          "type": "rule",
+          "context": "Affects hiking"
         }
       ]
     }

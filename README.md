@@ -41,7 +41,14 @@ This writes topic files into `public/data/`:
 | `stronghold.json` | Functions and hirelings |
 | `critical-injuries.json` | Injury tables |
 | `rules.json` | Core, combat, travel, magic, and gameplay rules |
+| `references.json` | Built id index, aliases, unresolved targets |
 | `manifest.json` | File list for the app loader |
+
+### Navigation features
+
+- **References** — clickable links on entries that point to related rules, skills, talents, tables, etc.
+- **History trail** — back button and breadcrumb trail of recently viewed entries (resets on refresh)
+- **Mobile menu** — burger button opens a slide-out sidebar with collapsible sections
 
 Then rebuild:
 

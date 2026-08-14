@@ -1,0 +1,4199 @@
+{
+  "index": {
+    "byId": {
+      "kin_human": {
+        "id": "kin_human",
+        "type": "kin",
+        "name": "Human"
+      },
+      "kin_elf": {
+        "id": "kin_elf",
+        "type": "kin",
+        "name": "Elf"
+      },
+      "kin_halfelf": {
+        "id": "kin_halfelf",
+        "type": "kin",
+        "name": "Half-Elf"
+      },
+      "kin_dwarf": {
+        "id": "kin_dwarf",
+        "type": "kin",
+        "name": "Dwarf"
+      },
+      "kin_halfling": {
+        "id": "kin_halfling",
+        "type": "kin",
+        "name": "Halfling"
+      },
+      "kin_wolfkin": {
+        "id": "kin_wolfkin",
+        "type": "kin",
+        "name": "Wolfkin"
+      },
+      "kin_orc": {
+        "id": "kin_orc",
+        "type": "kin",
+        "name": "Orc"
+      },
+      "kin_goblin": {
+        "id": "kin_goblin",
+        "type": "kin",
+        "name": "Goblin"
+      },
+      "prof_druid": {
+        "id": "prof_druid",
+        "type": "profession",
+        "name": "Druid"
+      },
+      "prof_fighter": {
+        "id": "prof_fighter",
+        "type": "profession",
+        "name": "Fighter"
+      },
+      "prof_hunter": {
+        "id": "prof_hunter",
+        "type": "profession",
+        "name": "Hunter"
+      },
+      "prof_minstrel": {
+        "id": "prof_minstrel",
+        "type": "profession",
+        "name": "Minstrel"
+      },
+      "prof_peddler": {
+        "id": "prof_peddler",
+        "type": "profession",
+        "name": "Peddler"
+      },
+      "prof_rider": {
+        "id": "prof_rider",
+        "type": "profession",
+        "name": "Rider"
+      },
+      "prof_rogue": {
+        "id": "prof_rogue",
+        "type": "profession",
+        "name": "Rogue"
+      },
+      "prof_sorcerer": {
+        "id": "prof_sorcerer",
+        "type": "profession",
+        "name": "Sorcerer"
+      },
+      "skill_might": {
+        "id": "skill_might",
+        "type": "skill",
+        "name": "Might"
+      },
+      "skill_endurance": {
+        "id": "skill_endurance",
+        "type": "skill",
+        "name": "Endurance"
+      },
+      "skill_melee": {
+        "id": "skill_melee",
+        "type": "skill",
+        "name": "Melee"
+      },
+      "skill_crafting": {
+        "id": "skill_crafting",
+        "type": "skill",
+        "name": "Crafting"
+      },
+      "skill_stealth": {
+        "id": "skill_stealth",
+        "type": "skill",
+        "name": "Stealth"
+      },
+      "skill_sleight_of_hand": {
+        "id": "skill_sleight_of_hand",
+        "type": "skill",
+        "name": "Sleight of Hand"
+      },
+      "skill_move": {
+        "id": "skill_move",
+        "type": "skill",
+        "name": "Move"
+      },
+      "skill_marksmanship": {
+        "id": "skill_marksmanship",
+        "type": "skill",
+        "name": "Marksmanship"
+      },
+      "skill_scouting": {
+        "id": "skill_scouting",
+        "type": "skill",
+        "name": "Scouting"
+      },
+      "skill_lore": {
+        "id": "skill_lore",
+        "type": "skill",
+        "name": "Lore"
+      },
+      "skill_survival": {
+        "id": "skill_survival",
+        "type": "skill",
+        "name": "Survival"
+      },
+      "skill_insight": {
+        "id": "skill_insight",
+        "type": "skill",
+        "name": "Insight"
+      },
+      "skill_manipulation": {
+        "id": "skill_manipulation",
+        "type": "skill",
+        "name": "Manipulation"
+      },
+      "skill_performance": {
+        "id": "skill_performance",
+        "type": "skill",
+        "name": "Performance"
+      },
+      "skill_healing": {
+        "id": "skill_healing",
+        "type": "skill",
+        "name": "Healing"
+      },
+      "skill_animal_handling": {
+        "id": "skill_animal_handling",
+        "type": "skill",
+        "name": "Animal Handling"
+      },
+      "talent_adaptive": {
+        "id": "talent_adaptive",
+        "type": "talent",
+        "name": "Adaptive"
+      },
+      "talent_inner_peace": {
+        "id": "talent_inner_peace",
+        "type": "talent",
+        "name": "Inner Peace"
+      },
+      "talent_psychic_power": {
+        "id": "talent_psychic_power",
+        "type": "talent",
+        "name": "Psychic Power"
+      },
+      "talent_true_grit": {
+        "id": "talent_true_grit",
+        "type": "talent",
+        "name": "True Grit"
+      },
+      "talent_hard_to_catch": {
+        "id": "talent_hard_to_catch",
+        "type": "talent",
+        "name": "Hard to Catch"
+      },
+      "talent_hunting_instincts": {
+        "id": "talent_hunting_instincts",
+        "type": "talent",
+        "name": "Hunting Instincts"
+      },
+      "talent_unbreakable": {
+        "id": "talent_unbreakable",
+        "type": "talent",
+        "name": "Unbreakable"
+      },
+      "talent_sneaky": {
+        "id": "talent_sneaky",
+        "type": "talent",
+        "name": "Sneaky"
+      },
+      "talent_path_healing": {
+        "id": "talent_path_healing",
+        "type": "talent",
+        "name": "Path of Healing"
+      },
+      "talent_path_shifting_shapes": {
+        "id": "talent_path_shifting_shapes",
+        "type": "talent",
+        "name": "Path of Shifting Shapes"
+      },
+      "talent_path_sight": {
+        "id": "talent_path_sight",
+        "type": "talent",
+        "name": "Path of Sight"
+      },
+      "talent_path_blade": {
+        "id": "talent_path_blade",
+        "type": "talent",
+        "name": "Path of the Blade"
+      },
+      "talent_path_enemy": {
+        "id": "talent_path_enemy",
+        "type": "talent",
+        "name": "Path of the Enemy"
+      },
+      "talent_path_shield": {
+        "id": "talent_path_shield",
+        "type": "talent",
+        "name": "Path of the Shield"
+      },
+      "talent_path_arrow": {
+        "id": "talent_path_arrow",
+        "type": "talent",
+        "name": "Path of the Arrow"
+      },
+      "talent_path_beast": {
+        "id": "talent_path_beast",
+        "type": "talent",
+        "name": "Path of the Beast"
+      },
+      "talent_path_forest": {
+        "id": "talent_path_forest",
+        "type": "talent",
+        "name": "Path of the Forest"
+      },
+      "talent_path_hymn": {
+        "id": "talent_path_hymn",
+        "type": "talent",
+        "name": "Path of the Hymn"
+      },
+      "talent_path_song": {
+        "id": "talent_path_song",
+        "type": "talent",
+        "name": "Path of the Song"
+      },
+      "talent_path_warcry": {
+        "id": "talent_path_warcry",
+        "type": "talent",
+        "name": "Path of the Warcry"
+      },
+      "talent_path_gold": {
+        "id": "talent_path_gold",
+        "type": "talent",
+        "name": "Path of Gold"
+      },
+      "talent_path_lies": {
+        "id": "talent_path_lies",
+        "type": "talent",
+        "name": "Path of Lies"
+      },
+      "talent_path_many_things": {
+        "id": "talent_path_many_things",
+        "type": "talent",
+        "name": "Path of Many Things"
+      },
+      "talent_path_companion": {
+        "id": "talent_path_companion",
+        "type": "talent",
+        "name": "Path of the Companion"
+      },
+      "talent_path_knight": {
+        "id": "talent_path_knight",
+        "type": "talent",
+        "name": "Path of the Knight"
+      },
+      "talent_path_plains": {
+        "id": "talent_path_plains",
+        "type": "talent",
+        "name": "Path of the Plains"
+      },
+      "talent_path_face": {
+        "id": "talent_path_face",
+        "type": "talent",
+        "name": "Path of the Face"
+      },
+      "talent_path_killer": {
+        "id": "talent_path_killer",
+        "type": "talent",
+        "name": "Path of the Killer"
+      },
+      "talent_path_poison": {
+        "id": "talent_path_poison",
+        "type": "talent",
+        "name": "Path of Poison"
+      },
+      "talent_path_blood": {
+        "id": "talent_path_blood",
+        "type": "talent",
+        "name": "Path of Blood"
+      },
+      "talent_path_death": {
+        "id": "talent_path_death",
+        "type": "talent",
+        "name": "Path of Death"
+      },
+      "talent_path_signs": {
+        "id": "talent_path_signs",
+        "type": "talent",
+        "name": "Path of Signs"
+      },
+      "talent_path_stone": {
+        "id": "talent_path_stone",
+        "type": "talent",
+        "name": "Path of Stone"
+      },
+      "talent_ambidextrous": {
+        "id": "talent_ambidextrous",
+        "type": "talent",
+        "name": "Ambidextrous"
+      },
+      "talent_axe_fighter": {
+        "id": "talent_axe_fighter",
+        "type": "talent",
+        "name": "Axe Fighter"
+      },
+      "talent_berserker": {
+        "id": "talent_berserker",
+        "type": "talent",
+        "name": "Berserker"
+      },
+      "talent_bowyer": {
+        "id": "talent_bowyer",
+        "type": "talent",
+        "name": "Bowyer"
+      },
+      "talent_brawler": {
+        "id": "talent_brawler",
+        "type": "talent",
+        "name": "Brawler"
+      },
+      "talent_builder": {
+        "id": "talent_builder",
+        "type": "talent",
+        "name": "Builder"
+      },
+      "talent_chef": {
+        "id": "talent_chef",
+        "type": "talent",
+        "name": "Chef"
+      },
+      "talent_cold_blooded": {
+        "id": "talent_cold_blooded",
+        "type": "talent",
+        "name": "Cold Blooded"
+      },
+      "talent_defender": {
+        "id": "talent_defender",
+        "type": "talent",
+        "name": "Defender"
+      },
+      "talent_dragonslayer": {
+        "id": "talent_dragonslayer",
+        "type": "talent",
+        "name": "Dragonslayer"
+      },
+      "talent_executioner": {
+        "id": "talent_executioner",
+        "type": "talent",
+        "name": "Executioner"
+      },
+      "talent_fast_footwork": {
+        "id": "talent_fast_footwork",
+        "type": "talent",
+        "name": "Fast Footwork"
+      },
+      "talent_fast_shooter": {
+        "id": "talent_fast_shooter",
+        "type": "talent",
+        "name": "Fast Shooter"
+      },
+      "talent_fearless": {
+        "id": "talent_fearless",
+        "type": "talent",
+        "name": "Fearless"
+      },
+      "talent_firm_grip": {
+        "id": "talent_firm_grip",
+        "type": "talent",
+        "name": "Firm Grip"
+      },
+      "talent_fisher": {
+        "id": "talent_fisher",
+        "type": "talent",
+        "name": "Fisher"
+      },
+      "talent_hammer_fighter": {
+        "id": "talent_hammer_fighter",
+        "type": "talent",
+        "name": "Hammer Fighter"
+      },
+      "talent_herbalist": {
+        "id": "talent_herbalist",
+        "type": "talent",
+        "name": "Herbalist"
+      },
+      "talent_horseback_fighter": {
+        "id": "talent_horseback_fighter",
+        "type": "talent",
+        "name": "Horseback Fighter"
+      },
+      "talent_incorruptible": {
+        "id": "talent_incorruptible",
+        "type": "talent",
+        "name": "Incorruptible"
+      },
+      "talent_knife_fighter": {
+        "id": "talent_knife_fighter",
+        "type": "talent",
+        "name": "Knife Fighter"
+      },
+      "talent_lightning_fast": {
+        "id": "talent_lightning_fast",
+        "type": "talent",
+        "name": "Lightning Fast"
+      },
+      "talent_lockpicker": {
+        "id": "talent_lockpicker",
+        "type": "talent",
+        "name": "Lockpicker"
+      },
+      "talent_lucky": {
+        "id": "talent_lucky",
+        "type": "talent",
+        "name": "Lucky"
+      },
+      "talent_master_of_hunt": {
+        "id": "talent_master_of_hunt",
+        "type": "talent",
+        "name": "Master of the Hunt"
+      },
+      "talent_melee_charge": {
+        "id": "talent_melee_charge",
+        "type": "talent",
+        "name": "Melee Charge"
+      },
+      "talent_pack_rat": {
+        "id": "talent_pack_rat",
+        "type": "talent",
+        "name": "Pack Rat"
+      },
+      "talent_pain_resistant": {
+        "id": "talent_pain_resistant",
+        "type": "talent",
+        "name": "Pain Resistant"
+      },
+      "talent_pathfinder": {
+        "id": "talent_pathfinder",
+        "type": "talent",
+        "name": "Pathfinder"
+      },
+      "talent_poisoner": {
+        "id": "talent_poisoner",
+        "type": "talent",
+        "name": "Poisoner"
+      },
+      "talent_quartermaster": {
+        "id": "talent_quartermaster",
+        "type": "talent",
+        "name": "Quartermaster"
+      },
+      "talent_quickdraw": {
+        "id": "talent_quickdraw",
+        "type": "talent",
+        "name": "Quickdraw"
+      },
+      "talent_sailor": {
+        "id": "talent_sailor",
+        "type": "talent",
+        "name": "Sailor"
+      },
+      "talent_sharpshooter": {
+        "id": "talent_sharpshooter",
+        "type": "talent",
+        "name": "Sharpshooter"
+      },
+      "talent_sharp_tongue": {
+        "id": "talent_sharp_tongue",
+        "type": "talent",
+        "name": "Sharp Tongue"
+      },
+      "talent_shield_fighter": {
+        "id": "talent_shield_fighter",
+        "type": "talent",
+        "name": "Shield Fighter"
+      },
+      "talent_sixth_sense": {
+        "id": "talent_sixth_sense",
+        "type": "talent",
+        "name": "Sixth Sense"
+      },
+      "talent_smith": {
+        "id": "talent_smith",
+        "type": "talent",
+        "name": "Smith"
+      },
+      "talent_spear_fighter": {
+        "id": "talent_spear_fighter",
+        "type": "talent",
+        "name": "Spear Fighter"
+      },
+      "talent_steady_feet": {
+        "id": "talent_steady_feet",
+        "type": "talent",
+        "name": "Steady Feet"
+      },
+      "talent_sword_fighter": {
+        "id": "talent_sword_fighter",
+        "type": "talent",
+        "name": "Sword Fighter"
+      },
+      "talent_tailor": {
+        "id": "talent_tailor",
+        "type": "talent",
+        "name": "Tailor"
+      },
+      "talent_tanner": {
+        "id": "talent_tanner",
+        "type": "talent",
+        "name": "Tanner"
+      },
+      "talent_threatening": {
+        "id": "talent_threatening",
+        "type": "talent",
+        "name": "Threatening"
+      },
+      "talent_throwing_arm": {
+        "id": "talent_throwing_arm",
+        "type": "talent",
+        "name": "Throwing Arm"
+      },
+      "talent_wanderer": {
+        "id": "talent_wanderer",
+        "type": "talent",
+        "name": "Wanderer"
+      },
+      "weapon_unarmed": {
+        "id": "weapon_unarmed",
+        "type": "weapon",
+        "name": "Unarmed"
+      },
+      "weapon_knife": {
+        "id": "weapon_knife",
+        "type": "weapon",
+        "name": "Knife"
+      },
+      "weapon_dagger": {
+        "id": "weapon_dagger",
+        "type": "weapon",
+        "name": "Dagger"
+      },
+      "weapon_falchion": {
+        "id": "weapon_falchion",
+        "type": "weapon",
+        "name": "Falchion"
+      },
+      "weapon_shortsword": {
+        "id": "weapon_shortsword",
+        "type": "weapon",
+        "name": "Shortsword"
+      },
+      "weapon_broadsword": {
+        "id": "weapon_broadsword",
+        "type": "weapon",
+        "name": "Broadsword"
+      },
+      "weapon_longsword": {
+        "id": "weapon_longsword",
+        "type": "weapon",
+        "name": "Longsword"
+      },
+      "weapon_two_handed_sword": {
+        "id": "weapon_two_handed_sword",
+        "type": "weapon",
+        "name": "Two-Handed Sword"
+      },
+      "weapon_scimitar": {
+        "id": "weapon_scimitar",
+        "type": "weapon",
+        "name": "Scimitar"
+      },
+      "weapon_handaxe": {
+        "id": "weapon_handaxe",
+        "type": "weapon",
+        "name": "Handaxe"
+      },
+      "weapon_battleaxe": {
+        "id": "weapon_battleaxe",
+        "type": "weapon",
+        "name": "Battleaxe"
+      },
+      "weapon_two_handed_axe": {
+        "id": "weapon_two_handed_axe",
+        "type": "weapon",
+        "name": "Two-Handed Axe"
+      },
+      "weapon_mace": {
+        "id": "weapon_mace",
+        "type": "weapon",
+        "name": "Mace"
+      },
+      "weapon_morningstar": {
+        "id": "weapon_morningstar",
+        "type": "weapon",
+        "name": "Morningstar"
+      },
+      "weapon_warhammer": {
+        "id": "weapon_warhammer",
+        "type": "weapon",
+        "name": "Warhammer"
+      },
+      "weapon_flail": {
+        "id": "weapon_flail",
+        "type": "weapon",
+        "name": "Flail"
+      },
+      "weapon_wooden_club": {
+        "id": "weapon_wooden_club",
+        "type": "weapon",
+        "name": "Wooden Club"
+      },
+      "weapon_large_wooden_club": {
+        "id": "weapon_large_wooden_club",
+        "type": "weapon",
+        "name": "Large Wooden Club"
+      },
+      "weapon_heavy_warhammer": {
+        "id": "weapon_heavy_warhammer",
+        "type": "weapon",
+        "name": "Heavy Warhammer"
+      },
+      "weapon_staff": {
+        "id": "weapon_staff",
+        "type": "weapon",
+        "name": "Staff"
+      },
+      "weapon_short_spear": {
+        "id": "weapon_short_spear",
+        "type": "weapon",
+        "name": "Short Spear"
+      },
+      "weapon_long_spear": {
+        "id": "weapon_long_spear",
+        "type": "weapon",
+        "name": "Long Spear"
+      },
+      "weapon_pike": {
+        "id": "weapon_pike",
+        "type": "weapon",
+        "name": "Pike"
+      },
+      "weapon_halberd": {
+        "id": "weapon_halberd",
+        "type": "weapon",
+        "name": "Halberd"
+      },
+      "weapon_trident": {
+        "id": "weapon_trident",
+        "type": "weapon",
+        "name": "Trident"
+      },
+      "weapon_rock": {
+        "id": "weapon_rock",
+        "type": "weapon",
+        "name": "Rock"
+      },
+      "weapon_throwing_knife": {
+        "id": "weapon_throwing_knife",
+        "type": "weapon",
+        "name": "Throwing Knife"
+      },
+      "weapon_throwing_axe": {
+        "id": "weapon_throwing_axe",
+        "type": "weapon",
+        "name": "Throwing Axe"
+      },
+      "weapon_throwing_spear": {
+        "id": "weapon_throwing_spear",
+        "type": "weapon",
+        "name": "Throwing Spear"
+      },
+      "weapon_sling": {
+        "id": "weapon_sling",
+        "type": "weapon",
+        "name": "Sling"
+      },
+      "weapon_short_bow": {
+        "id": "weapon_short_bow",
+        "type": "weapon",
+        "name": "Short Bow"
+      },
+      "weapon_longbow": {
+        "id": "weapon_longbow",
+        "type": "weapon",
+        "name": "Longbow"
+      },
+      "weapon_light_crossbow": {
+        "id": "weapon_light_crossbow",
+        "type": "weapon",
+        "name": "Light Crossbow"
+      },
+      "weapon_heavy_crossbow": {
+        "id": "weapon_heavy_crossbow",
+        "type": "weapon",
+        "name": "Heavy Crossbow"
+      },
+      "armor_leather": {
+        "id": "armor_leather",
+        "type": "armor",
+        "name": "Leather"
+      },
+      "armor_studded_leather": {
+        "id": "armor_studded_leather",
+        "type": "armor",
+        "name": "Studded Leather"
+      },
+      "armor_chainmail": {
+        "id": "armor_chainmail",
+        "type": "armor",
+        "name": "Chainmail"
+      },
+      "armor_plate_armor": {
+        "id": "armor_plate_armor",
+        "type": "armor",
+        "name": "Plate Armor"
+      },
+      "armor_studded_leather_cap": {
+        "id": "armor_studded_leather_cap",
+        "type": "armor",
+        "name": "Studded Leather Cap"
+      },
+      "armor_open_helmet": {
+        "id": "armor_open_helmet",
+        "type": "armor",
+        "name": "Open Helmet"
+      },
+      "armor_closed_helmet": {
+        "id": "armor_closed_helmet",
+        "type": "armor",
+        "name": "Closed Helmet"
+      },
+      "armor_great_helm": {
+        "id": "armor_great_helm",
+        "type": "armor",
+        "name": "Great Helm"
+      },
+      "shield_small": {
+        "id": "shield_small",
+        "type": "armor",
+        "name": "Small Shield"
+      },
+      "shield_large": {
+        "id": "shield_large",
+        "type": "armor",
+        "name": "Large Shield"
+      },
+      "condition_hungry": {
+        "id": "condition_hungry",
+        "type": "condition",
+        "name": "Hungry"
+      },
+      "condition_thirsty": {
+        "id": "condition_thirsty",
+        "type": "condition",
+        "name": "Thirsty"
+      },
+      "condition_sleepy": {
+        "id": "condition_sleepy",
+        "type": "condition",
+        "name": "Sleepy"
+      },
+      "condition_cold": {
+        "id": "condition_cold",
+        "type": "condition",
+        "name": "Cold"
+      },
+      "mishap_11": {
+        "id": "mishap_11",
+        "type": "mishap",
+        "name": "mishap_11"
+      },
+      "mishap_14": {
+        "id": "mishap_14",
+        "type": "mishap",
+        "name": "mishap_14"
+      },
+      "mishap_16": {
+        "id": "mishap_16",
+        "type": "mishap",
+        "name": "mishap_16"
+      },
+      "mishap_22": {
+        "id": "mishap_22",
+        "type": "mishap",
+        "name": "mishap_22"
+      },
+      "mishap_24": {
+        "id": "mishap_24",
+        "type": "mishap",
+        "name": "mishap_24"
+      },
+      "mishap_26": {
+        "id": "mishap_26",
+        "type": "mishap",
+        "name": "mishap_26"
+      },
+      "mishap_32": {
+        "id": "mishap_32",
+        "type": "mishap",
+        "name": "mishap_32"
+      },
+      "mishap_34": {
+        "id": "mishap_34",
+        "type": "mishap",
+        "name": "mishap_34"
+      },
+      "mishap_36": {
+        "id": "mishap_36",
+        "type": "mishap",
+        "name": "mishap_36"
+      },
+      "mishap_42": {
+        "id": "mishap_42",
+        "type": "mishap",
+        "name": "mishap_42"
+      },
+      "mishap_46": {
+        "id": "mishap_46",
+        "type": "mishap",
+        "name": "mishap_46"
+      },
+      "mishap_51": {
+        "id": "mishap_51",
+        "type": "mishap",
+        "name": "mishap_51"
+      },
+      "mishap_52": {
+        "id": "mishap_52",
+        "type": "mishap",
+        "name": "mishap_52"
+      },
+      "mishap_56": {
+        "id": "mishap_56",
+        "type": "mishap",
+        "name": "mishap_56"
+      },
+      "mishap_61": {
+        "id": "mishap_61",
+        "type": "mishap",
+        "name": "mishap_61"
+      },
+      "mishap_62": {
+        "id": "mishap_62",
+        "type": "mishap",
+        "name": "mishap_62"
+      },
+      "mishap_66": {
+        "id": "mishap_66",
+        "type": "mishap",
+        "name": "mishap_66"
+      },
+      "spell_magical_seal": {
+        "id": "spell_magical_seal",
+        "type": "spell",
+        "name": "Magical Seal"
+      },
+      "spell_sense_magic": {
+        "id": "spell_sense_magic",
+        "type": "spell",
+        "name": "Sense Magic"
+      },
+      "spell_dispel_magic": {
+        "id": "spell_dispel_magic",
+        "type": "spell",
+        "name": "Dispel Magic"
+      },
+      "spell_obscure_magic": {
+        "id": "spell_obscure_magic",
+        "type": "spell",
+        "name": "Obscure Magic"
+      },
+      "spell_bind_magic": {
+        "id": "spell_bind_magic",
+        "type": "spell",
+        "name": "Bind Magic"
+      },
+      "spell_transfer": {
+        "id": "spell_transfer",
+        "type": "spell",
+        "name": "Transfer"
+      },
+      "spell_cleanse_spirit": {
+        "id": "spell_cleanse_spirit",
+        "type": "spell",
+        "name": "Cleanse Spirit"
+      },
+      "spell_healing_hands": {
+        "id": "spell_healing_hands",
+        "type": "spell",
+        "name": "Healing Hands"
+      },
+      "spell_natures_cure": {
+        "id": "spell_natures_cure",
+        "type": "spell",
+        "name": "Nature's Cure"
+      },
+      "spell_banish_demon": {
+        "id": "spell_banish_demon",
+        "type": "spell",
+        "name": "Banish Demon"
+      },
+      "spell_mend_wounds": {
+        "id": "spell_mend_wounds",
+        "type": "spell",
+        "name": "Mend Wounds"
+      },
+      "spell_purge_undead": {
+        "id": "spell_purge_undead",
+        "type": "spell",
+        "name": "Purge Undead"
+      },
+      "spell_resurrection": {
+        "id": "spell_resurrection",
+        "type": "spell",
+        "name": "Resurrection"
+      },
+      "spell_serenity": {
+        "id": "spell_serenity",
+        "type": "spell",
+        "name": "Serenity"
+      },
+      "spell_weathermaster": {
+        "id": "spell_weathermaster",
+        "type": "spell",
+        "name": "Weathermaster"
+      },
+      "spell_animal_speech": {
+        "id": "spell_animal_speech",
+        "type": "spell",
+        "name": "Animal Speech"
+      },
+      "spell_cats_paw": {
+        "id": "spell_cats_paw",
+        "type": "spell",
+        "name": "Cat's Paw"
+      },
+      "spell_hawks_eye": {
+        "id": "spell_hawks_eye",
+        "type": "spell",
+        "name": "Hawk's Eye"
+      },
+      "spell_beastmaster": {
+        "id": "spell_beastmaster",
+        "type": "spell",
+        "name": "Beastmaster"
+      },
+      "spell_bears_claw": {
+        "id": "spell_bears_claw",
+        "type": "spell",
+        "name": "Bear's Claw"
+      },
+      "spell_deers_dash": {
+        "id": "spell_deers_dash",
+        "type": "spell",
+        "name": "Deer's Dash"
+      },
+      "spell_primal_soul": {
+        "id": "spell_primal_soul",
+        "type": "spell",
+        "name": "Primal Soul"
+      },
+      "spell_animal_form": {
+        "id": "spell_animal_form",
+        "type": "spell",
+        "name": "Animal Form"
+      },
+      "spell_lightbringer": {
+        "id": "spell_lightbringer",
+        "type": "spell",
+        "name": "Lightbringer"
+      },
+      "spell_true_sight": {
+        "id": "spell_true_sight",
+        "type": "spell",
+        "name": "True Sight"
+      },
+      "spell_words_on_wind": {
+        "id": "spell_words_on_wind",
+        "type": "spell",
+        "name": "Words on the Wind"
+      },
+      "spell_farsight": {
+        "id": "spell_farsight",
+        "type": "spell",
+        "name": "Farsight"
+      },
+      "spell_true_path": {
+        "id": "spell_true_path",
+        "type": "spell",
+        "name": "True Path"
+      },
+      "spell_visions_past": {
+        "id": "spell_visions_past",
+        "type": "spell",
+        "name": "Visions of the Past"
+      },
+      "spell_divination": {
+        "id": "spell_divination",
+        "type": "spell",
+        "name": "Divination"
+      },
+      "spell_intuition": {
+        "id": "spell_intuition",
+        "type": "spell",
+        "name": "Intuition"
+      },
+      "spell_telepathy": {
+        "id": "spell_telepathy",
+        "type": "spell",
+        "name": "Telepathy"
+      },
+      "spell_entice": {
+        "id": "spell_entice",
+        "type": "spell",
+        "name": "Entice"
+      },
+      "spell_horrify": {
+        "id": "spell_horrify",
+        "type": "spell",
+        "name": "Horrify"
+      },
+      "spell_paralyze": {
+        "id": "spell_paralyze",
+        "type": "spell",
+        "name": "Paralyze"
+      },
+      "spell_blind": {
+        "id": "spell_blind",
+        "type": "spell",
+        "name": "Blind"
+      },
+      "spell_illusion": {
+        "id": "spell_illusion",
+        "type": "spell",
+        "name": "Illusion"
+      },
+      "spell_mind_trick": {
+        "id": "spell_mind_trick",
+        "type": "spell",
+        "name": "Mind Trick"
+      },
+      "spell_puppeteer": {
+        "id": "spell_puppeteer",
+        "type": "spell",
+        "name": "Puppeteer"
+      },
+      "spell_power_rune": {
+        "id": "spell_power_rune",
+        "type": "spell",
+        "name": "Power Rune"
+      },
+      "spell_portal": {
+        "id": "spell_portal",
+        "type": "spell",
+        "name": "Portal"
+      },
+      "spell_dust_from_deep": {
+        "id": "spell_dust_from_deep",
+        "type": "spell",
+        "name": "Dust from the Deep"
+      },
+      "spell_stun": {
+        "id": "spell_stun",
+        "type": "spell",
+        "name": "Stun"
+      },
+      "spell_voice_mountain": {
+        "id": "spell_voice_mountain",
+        "type": "spell",
+        "name": "Voice of the Mountain"
+      },
+      "spell_stonesmith": {
+        "id": "spell_stonesmith",
+        "type": "spell",
+        "name": "Stonesmith"
+      },
+      "spell_stone_storm": {
+        "id": "spell_stone_storm",
+        "type": "spell",
+        "name": "Stone Storm"
+      },
+      "spell_wither": {
+        "id": "spell_wither",
+        "type": "spell",
+        "name": "Wither"
+      },
+      "spell_earthquake": {
+        "id": "spell_earthquake",
+        "type": "spell",
+        "name": "Earthquake"
+      },
+      "spell_iron_song": {
+        "id": "spell_iron_song",
+        "type": "spell",
+        "name": "Iron Song"
+      },
+      "spell_summon_golem": {
+        "id": "spell_summon_golem",
+        "type": "spell",
+        "name": "Summon Golem"
+      },
+      "spell_firewalker": {
+        "id": "spell_firewalker",
+        "type": "spell",
+        "name": "Firewalker"
+      },
+      "spell_stir_blood": {
+        "id": "spell_stir_blood",
+        "type": "spell",
+        "name": "Stir the Blood"
+      },
+      "spell_bind_demon": {
+        "id": "spell_bind_demon",
+        "type": "spell",
+        "name": "Bind Demon"
+      },
+      "spell_blood_bond": {
+        "id": "spell_blood_bond",
+        "type": "spell",
+        "name": "Blood Bond"
+      },
+      "spell_immolate": {
+        "id": "spell_immolate",
+        "type": "spell",
+        "name": "Immolate"
+      },
+      "spell_blood_channeling": {
+        "id": "spell_blood_channeling",
+        "type": "spell",
+        "name": "Blood Channeling"
+      },
+      "spell_blood_curse": {
+        "id": "spell_blood_curse",
+        "type": "spell",
+        "name": "Blood Curse"
+      },
+      "spell_bind_soul": {
+        "id": "spell_bind_soul",
+        "type": "spell",
+        "name": "Bind Soul"
+      },
+      "spell_befoul": {
+        "id": "spell_befoul",
+        "type": "spell",
+        "name": "Befoul"
+      },
+      "spell_chill_grave": {
+        "id": "spell_chill_grave",
+        "type": "spell",
+        "name": "Chill of the Grave"
+      },
+      "spell_contaminate": {
+        "id": "spell_contaminate",
+        "type": "spell",
+        "name": "Contaminate"
+      },
+      "spell_ghoulish_aura": {
+        "id": "spell_ghoulish_aura",
+        "type": "spell",
+        "name": "Ghoulish Aura"
+      },
+      "spell_hand_doom": {
+        "id": "spell_hand_doom",
+        "type": "spell",
+        "name": "Hand of Doom"
+      },
+      "spell_raise_dead": {
+        "id": "spell_raise_dead",
+        "type": "spell",
+        "name": "Raise the Dead"
+      },
+      "spell_speak_dead": {
+        "id": "spell_speak_dead",
+        "type": "spell",
+        "name": "Speak to the Dead"
+      },
+      "spell_steal_life": {
+        "id": "spell_steal_life",
+        "type": "spell",
+        "name": "Steal Life"
+      },
+      "spell_terror": {
+        "id": "spell_terror",
+        "type": "spell",
+        "name": "Terror"
+      },
+      "spell_weight_ages": {
+        "id": "spell_weight_ages",
+        "type": "spell",
+        "name": "Weight of Ages"
+      },
+      "terrain_plains": {
+        "id": "terrain_plains",
+        "type": "exploration",
+        "name": "Plains"
+      },
+      "terrain_forest": {
+        "id": "terrain_forest",
+        "type": "exploration",
+        "name": "Forest"
+      },
+      "terrain_dark_forest": {
+        "id": "terrain_dark_forest",
+        "type": "exploration",
+        "name": "Dark Forest"
+      },
+      "terrain_hills": {
+        "id": "terrain_hills",
+        "type": "exploration",
+        "name": "Hills"
+      },
+      "terrain_mountains": {
+        "id": "terrain_mountains",
+        "type": "exploration",
+        "name": "Mountains"
+      },
+      "terrain_high_mountains": {
+        "id": "terrain_high_mountains",
+        "type": "exploration",
+        "name": "High Mountains"
+      },
+      "terrain_lake_river": {
+        "id": "terrain_lake_river",
+        "type": "exploration",
+        "name": "Lake/River"
+      },
+      "terrain_marshlands": {
+        "id": "terrain_marshlands",
+        "type": "exploration",
+        "name": "Marshlands"
+      },
+      "terrain_quagmire": {
+        "id": "terrain_quagmire",
+        "type": "exploration",
+        "name": "Quagmire"
+      },
+      "terrain_ruins": {
+        "id": "terrain_ruins",
+        "type": "exploration",
+        "name": "Ruins"
+      },
+      "lead_mishap_11": {
+        "id": "lead_mishap_11",
+        "type": "mishap",
+        "name": "lead_mishap_11"
+      },
+      "lead_mishap_13": {
+        "id": "lead_mishap_13",
+        "type": "mishap",
+        "name": "lead_mishap_13"
+      },
+      "lead_mishap_22": {
+        "id": "lead_mishap_22",
+        "type": "mishap",
+        "name": "lead_mishap_22"
+      },
+      "lead_mishap_31": {
+        "id": "lead_mishap_31",
+        "type": "mishap",
+        "name": "lead_mishap_31"
+      },
+      "lead_mishap_33": {
+        "id": "lead_mishap_33",
+        "type": "mishap",
+        "name": "lead_mishap_33"
+      },
+      "lead_mishap_35": {
+        "id": "lead_mishap_35",
+        "type": "mishap",
+        "name": "lead_mishap_35"
+      },
+      "lead_mishap_41": {
+        "id": "lead_mishap_41",
+        "type": "mishap",
+        "name": "lead_mishap_41"
+      },
+      "lead_mishap_46": {
+        "id": "lead_mishap_46",
+        "type": "mishap",
+        "name": "lead_mishap_46"
+      },
+      "lead_mishap_53": {
+        "id": "lead_mishap_53",
+        "type": "mishap",
+        "name": "lead_mishap_53"
+      },
+      "lead_mishap_55": {
+        "id": "lead_mishap_55",
+        "type": "mishap",
+        "name": "lead_mishap_55"
+      },
+      "lead_mishap_62": {
+        "id": "lead_mishap_62",
+        "type": "mishap",
+        "name": "lead_mishap_62"
+      },
+      "lead_mishap_65": {
+        "id": "lead_mishap_65",
+        "type": "mishap",
+        "name": "lead_mishap_65"
+      },
+      "hunt_1": {
+        "id": "hunt_1",
+        "type": "exploration",
+        "name": "hunt_1"
+      },
+      "hunt_2": {
+        "id": "hunt_2",
+        "type": "exploration",
+        "name": "hunt_2"
+      },
+      "hunt_3": {
+        "id": "hunt_3",
+        "type": "exploration",
+        "name": "hunt_3"
+      },
+      "hunt_4": {
+        "id": "hunt_4",
+        "type": "exploration",
+        "name": "hunt_4"
+      },
+      "hunt_5": {
+        "id": "hunt_5",
+        "type": "exploration",
+        "name": "hunt_5"
+      },
+      "hunt_6": {
+        "id": "hunt_6",
+        "type": "exploration",
+        "name": "hunt_6"
+      },
+      "hunt_mishap_1": {
+        "id": "hunt_mishap_1",
+        "type": "mishap",
+        "name": "hunt_mishap_1"
+      },
+      "hunt_mishap_2": {
+        "id": "hunt_mishap_2",
+        "type": "mishap",
+        "name": "hunt_mishap_2"
+      },
+      "hunt_mishap_3": {
+        "id": "hunt_mishap_3",
+        "type": "mishap",
+        "name": "hunt_mishap_3"
+      },
+      "hunt_mishap_4": {
+        "id": "hunt_mishap_4",
+        "type": "mishap",
+        "name": "hunt_mishap_4"
+      },
+      "hunt_mishap_5": {
+        "id": "hunt_mishap_5",
+        "type": "mishap",
+        "name": "hunt_mishap_5"
+      },
+      "hunt_mishap_6": {
+        "id": "hunt_mishap_6",
+        "type": "mishap",
+        "name": "hunt_mishap_6"
+      },
+      "forage_mishap_1": {
+        "id": "forage_mishap_1",
+        "type": "mishap",
+        "name": "forage_mishap_1"
+      },
+      "forage_mishap_2": {
+        "id": "forage_mishap_2",
+        "type": "mishap",
+        "name": "forage_mishap_2"
+      },
+      "forage_mishap_3": {
+        "id": "forage_mishap_3",
+        "type": "mishap",
+        "name": "forage_mishap_3"
+      },
+      "forage_mishap_4": {
+        "id": "forage_mishap_4",
+        "type": "mishap",
+        "name": "forage_mishap_4"
+      },
+      "forage_mishap_5": {
+        "id": "forage_mishap_5",
+        "type": "mishap",
+        "name": "forage_mishap_5"
+      },
+      "forage_mishap_6": {
+        "id": "forage_mishap_6",
+        "type": "mishap",
+        "name": "forage_mishap_6"
+      },
+      "fish_mishap_1": {
+        "id": "fish_mishap_1",
+        "type": "mishap",
+        "name": "fish_mishap_1"
+      },
+      "fish_mishap_2": {
+        "id": "fish_mishap_2",
+        "type": "mishap",
+        "name": "fish_mishap_2"
+      },
+      "fish_mishap_3": {
+        "id": "fish_mishap_3",
+        "type": "mishap",
+        "name": "fish_mishap_3"
+      },
+      "fish_mishap_4": {
+        "id": "fish_mishap_4",
+        "type": "mishap",
+        "name": "fish_mishap_4"
+      },
+      "fish_mishap_5": {
+        "id": "fish_mishap_5",
+        "type": "mishap",
+        "name": "fish_mishap_5"
+      },
+      "fish_mishap_6": {
+        "id": "fish_mishap_6",
+        "type": "mishap",
+        "name": "fish_mishap_6"
+      },
+      "camp_mishap_11": {
+        "id": "camp_mishap_11",
+        "type": "mishap",
+        "name": "camp_mishap_11"
+      },
+      "camp_mishap_14": {
+        "id": "camp_mishap_14",
+        "type": "mishap",
+        "name": "camp_mishap_14"
+      },
+      "camp_mishap_21": {
+        "id": "camp_mishap_21",
+        "type": "mishap",
+        "name": "camp_mishap_21"
+      },
+      "camp_mishap_26": {
+        "id": "camp_mishap_26",
+        "type": "mishap",
+        "name": "camp_mishap_26"
+      },
+      "camp_mishap_33": {
+        "id": "camp_mishap_33",
+        "type": "mishap",
+        "name": "camp_mishap_33"
+      },
+      "camp_mishap_41": {
+        "id": "camp_mishap_41",
+        "type": "mishap",
+        "name": "camp_mishap_41"
+      },
+      "camp_mishap_43": {
+        "id": "camp_mishap_43",
+        "type": "mishap",
+        "name": "camp_mishap_43"
+      },
+      "camp_mishap_46": {
+        "id": "camp_mishap_46",
+        "type": "mishap",
+        "name": "camp_mishap_46"
+      },
+      "camp_mishap_52": {
+        "id": "camp_mishap_52",
+        "type": "mishap",
+        "name": "camp_mishap_52"
+      },
+      "camp_mishap_55": {
+        "id": "camp_mishap_55",
+        "type": "mishap",
+        "name": "camp_mishap_55"
+      },
+      "camp_mishap_61": {
+        "id": "camp_mishap_61",
+        "type": "mishap",
+        "name": "camp_mishap_61"
+      },
+      "camp_mishap_64": {
+        "id": "camp_mishap_64",
+        "type": "mishap",
+        "name": "camp_mishap_64"
+      },
+      "sea_mishap_1": {
+        "id": "sea_mishap_1",
+        "type": "mishap",
+        "name": "sea_mishap_1"
+      },
+      "sea_mishap_2": {
+        "id": "sea_mishap_2",
+        "type": "mishap",
+        "name": "sea_mishap_2"
+      },
+      "sea_mishap_3": {
+        "id": "sea_mishap_3",
+        "type": "mishap",
+        "name": "sea_mishap_3"
+      },
+      "sea_mishap_4": {
+        "id": "sea_mishap_4",
+        "type": "mishap",
+        "name": "sea_mishap_4"
+      },
+      "sea_mishap_5": {
+        "id": "sea_mishap_5",
+        "type": "mishap",
+        "name": "sea_mishap_5"
+      },
+      "sea_mishap_6": {
+        "id": "sea_mishap_6",
+        "type": "mishap",
+        "name": "sea_mishap_6"
+      },
+      "item_arrows_iron": {
+        "id": "item_arrows_iron",
+        "type": "item",
+        "name": "Arrows, Iron Head"
+      },
+      "item_arrows_wooden": {
+        "id": "item_arrows_wooden",
+        "type": "item",
+        "name": "Arrows, Wooden Head"
+      },
+      "item_quiver": {
+        "id": "item_quiver",
+        "type": "item",
+        "name": "Quiver"
+      },
+      "item_grappling_hook": {
+        "id": "item_grappling_hook",
+        "type": "item",
+        "name": "Grappling Hook"
+      },
+      "item_rope": {
+        "id": "item_rope",
+        "type": "item",
+        "name": "Rope, 10 Meters"
+      },
+      "item_candle": {
+        "id": "item_candle",
+        "type": "item",
+        "name": "Tallow Candle"
+      },
+      "item_oil_lamp": {
+        "id": "item_oil_lamp",
+        "type": "item",
+        "name": "Oil Lamp"
+      },
+      "item_lantern": {
+        "id": "item_lantern",
+        "type": "item",
+        "name": "Lantern"
+      },
+      "item_torches": {
+        "id": "item_torches",
+        "type": "item",
+        "name": "Torches"
+      },
+      "item_sack": {
+        "id": "item_sack",
+        "type": "item",
+        "name": "Sack"
+      },
+      "item_backpack": {
+        "id": "item_backpack",
+        "type": "item",
+        "name": "Backpack"
+      },
+      "item_waterskin": {
+        "id": "item_waterskin",
+        "type": "item",
+        "name": "Waterskin"
+      },
+      "item_bandages": {
+        "id": "item_bandages",
+        "type": "item",
+        "name": "Bandages"
+      },
+      "item_lamp_oil": {
+        "id": "item_lamp_oil",
+        "type": "item",
+        "name": "Lamp Oil"
+      },
+      "item_ink_quill": {
+        "id": "item_ink_quill",
+        "type": "item",
+        "name": "Ink and Quill"
+      },
+      "item_parchment": {
+        "id": "item_parchment",
+        "type": "item",
+        "name": "Parchment"
+      },
+      "item_blanket": {
+        "id": "item_blanket",
+        "type": "item",
+        "name": "Blanket"
+      },
+      "item_sleeping_fur": {
+        "id": "item_sleeping_fur",
+        "type": "item",
+        "name": "Sleeping Fur"
+      },
+      "gear_knife": {
+        "id": "gear_knife",
+        "type": "item",
+        "name": "Knife"
+      },
+      "gear_dagger": {
+        "id": "gear_dagger",
+        "type": "item",
+        "name": "Dagger"
+      },
+      "gear_falchion": {
+        "id": "gear_falchion",
+        "type": "item",
+        "name": "Falchion"
+      },
+      "gear_shortsword": {
+        "id": "gear_shortsword",
+        "type": "item",
+        "name": "Shortsword"
+      },
+      "gear_broadsword": {
+        "id": "gear_broadsword",
+        "type": "item",
+        "name": "Broadsword"
+      },
+      "gear_longsword": {
+        "id": "gear_longsword",
+        "type": "item",
+        "name": "Longsword"
+      },
+      "gear_two_handed_sword": {
+        "id": "gear_two_handed_sword",
+        "type": "item",
+        "name": "Two-Handed Sword"
+      },
+      "gear_throwing_knife": {
+        "id": "gear_throwing_knife",
+        "type": "item",
+        "name": "Throwing Knife"
+      },
+      "gear_throwing_axe": {
+        "id": "gear_throwing_axe",
+        "type": "item",
+        "name": "Throwing Axe"
+      },
+      "gear_throwing_spear": {
+        "id": "gear_throwing_spear",
+        "type": "item",
+        "name": "Throwing Spear"
+      },
+      "gear_sling": {
+        "id": "gear_sling",
+        "type": "item",
+        "name": "Sling"
+      },
+      "gear_short_bow": {
+        "id": "gear_short_bow",
+        "type": "item",
+        "name": "Short Bow"
+      },
+      "gear_longbow": {
+        "id": "gear_longbow",
+        "type": "item",
+        "name": "Longbow"
+      },
+      "gear_light_crossbow": {
+        "id": "gear_light_crossbow",
+        "type": "item",
+        "name": "Light Crossbow"
+      },
+      "gear_heavy_crossbow": {
+        "id": "gear_heavy_crossbow",
+        "type": "item",
+        "name": "Heavy Crossbow"
+      },
+      "gear_small_shield": {
+        "id": "gear_small_shield",
+        "type": "item",
+        "name": "Small Shield"
+      },
+      "gear_large_shield": {
+        "id": "gear_large_shield",
+        "type": "item",
+        "name": "Large Shield"
+      },
+      "gear_leather_armor": {
+        "id": "gear_leather_armor",
+        "type": "item",
+        "name": "Leather"
+      },
+      "gear_studded_leather": {
+        "id": "gear_studded_leather",
+        "type": "item",
+        "name": "Studded Leather"
+      },
+      "function_bakery": {
+        "id": "function_bakery",
+        "type": "function",
+        "name": "Bakery"
+      },
+      "function_dovecote": {
+        "id": "function_dovecote",
+        "type": "function",
+        "name": "Dovecote"
+      },
+      "function_dungeon": {
+        "id": "function_dungeon",
+        "type": "function",
+        "name": "Dungeon"
+      },
+      "function_field": {
+        "id": "function_field",
+        "type": "function",
+        "name": "Field"
+      },
+      "function_fireplace": {
+        "id": "function_fireplace",
+        "type": "function",
+        "name": "Fireplace"
+      },
+      "function_forge": {
+        "id": "function_forge",
+        "type": "function",
+        "name": "Forge"
+      },
+      "function_ramparts": {
+        "id": "function_ramparts",
+        "type": "function",
+        "name": "Ramparts"
+      },
+      "hireling_baker": {
+        "id": "hireling_baker",
+        "type": "hireling",
+        "name": "Baker"
+      },
+      "hireling_guard": {
+        "id": "hireling_guard",
+        "type": "hireling",
+        "name": "Guard"
+      },
+      "hireling_handyman": {
+        "id": "hireling_handyman",
+        "type": "hireling",
+        "name": "Handyman"
+      },
+      "hireling_hunter": {
+        "id": "hireling_hunter",
+        "type": "hireling",
+        "name": "Hunter"
+      },
+      "hireling_master_builder": {
+        "id": "hireling_master_builder",
+        "type": "hireling",
+        "name": "Master Builder"
+      },
+      "hireling_smith": {
+        "id": "hireling_smith",
+        "type": "hireling",
+        "name": "Smith"
+      },
+      "crit_slash_11": {
+        "id": "crit_slash_11",
+        "type": "critical",
+        "name": "Bleeding forehead"
+      },
+      "crit_slash_13": {
+        "id": "crit_slash_13",
+        "type": "critical",
+        "name": "Severed nose"
+      },
+      "crit_slash_15": {
+        "id": "crit_slash_15",
+        "type": "critical",
+        "name": "Severed finger"
+      },
+      "crit_slash_21": {
+        "id": "crit_slash_21",
+        "type": "critical",
+        "name": "Severed toe"
+      },
+      "crit_slash_23": {
+        "id": "crit_slash_23",
+        "type": "critical",
+        "name": "Bleeding thigh"
+      },
+      "crit_slash_25": {
+        "id": "crit_slash_25",
+        "type": "critical",
+        "name": "Slashed mouth"
+      },
+      "crit_slash_31": {
+        "id": "crit_slash_31",
+        "type": "critical",
+        "name": "Severed tendon"
+      },
+      "crit_slash_33": {
+        "id": "crit_slash_33",
+        "type": "critical",
+        "name": "Wounded shoulder"
+      },
+      "crit_slash_35": {
+        "id": "crit_slash_35",
+        "type": "critical",
+        "name": "Severed ear"
+      },
+      "crit_slash_41": {
+        "id": "crit_slash_41",
+        "type": "critical",
+        "name": "Slashed eye"
+      },
+      "crit_slash_43": {
+        "id": "crit_slash_43",
+        "type": "critical",
+        "name": "Punctured lung"
+      },
+      "crit_slash_45": {
+        "id": "crit_slash_45",
+        "type": "critical",
+        "name": "Severed foot"
+      },
+      "crit_slash_51": {
+        "id": "crit_slash_51",
+        "type": "critical",
+        "name": "Bleeding gut"
+      },
+      "crit_slash_53": {
+        "id": "crit_slash_53",
+        "type": "critical",
+        "name": "Ruptured intestines"
+      },
+      "crit_slash_55": {
+        "id": "crit_slash_55",
+        "type": "critical",
+        "name": "Severed arm"
+      },
+      "crit_slash_61": {
+        "id": "crit_slash_61",
+        "type": "critical",
+        "name": "Severed leg"
+      },
+      "crit_slash_63": {
+        "id": "crit_slash_63",
+        "type": "critical",
+        "name": "Slit throat"
+      },
+      "crit_slash_65": {
+        "id": "crit_slash_65",
+        "type": "critical",
+        "name": "Cleft skull"
+      },
+      "crit_slash_66": {
+        "id": "crit_slash_66",
+        "type": "critical",
+        "name": "Decapitation"
+      },
+      "crit_blunt_11": {
+        "id": "crit_blunt_11",
+        "type": "critical",
+        "name": "Stunned"
+      },
+      "crit_blunt_13": {
+        "id": "crit_blunt_13",
+        "type": "critical",
+        "name": "Breathless"
+      },
+      "crit_blunt_15": {
+        "id": "crit_blunt_15",
+        "type": "critical",
+        "name": "Concussion"
+      },
+      "crit_blunt_21": {
+        "id": "crit_blunt_21",
+        "type": "critical",
+        "name": "Broken nose"
+      },
+      "crit_blunt_23": {
+        "id": "crit_blunt_23",
+        "type": "critical",
+        "name": "Broken fingers"
+      },
+      "crit_blunt_25": {
+        "id": "crit_blunt_25",
+        "type": "critical",
+        "name": "Broken toes"
+      },
+      "crit_blunt_31": {
+        "id": "crit_blunt_31",
+        "type": "critical",
+        "name": "Knocked out teeth"
+      },
+      "crit_blunt_34": {
+        "id": "crit_blunt_34",
+        "type": "critical",
+        "name": "Groin hit"
+      },
+      "crit_blunt_41": {
+        "id": "crit_blunt_41",
+        "type": "critical",
+        "name": "Broken ribs"
+      },
+      "crit_blunt_44": {
+        "id": "crit_blunt_44",
+        "type": "critical",
+        "name": "Broken arm"
+      },
+      "crit_blunt_46": {
+        "id": "crit_blunt_46",
+        "type": "critical",
+        "name": "Broken leg"
+      },
+      "crit_blunt_52": {
+        "id": "crit_blunt_52",
+        "type": "critical",
+        "name": "Gouged eye"
+      },
+      "crit_blunt_54": {
+        "id": "crit_blunt_54",
+        "type": "critical",
+        "name": "Crushed foot"
+      },
+      "crit_blunt_56": {
+        "id": "crit_blunt_56",
+        "type": "critical",
+        "name": "Crushed elbow"
+      },
+      "crit_blunt_62": {
+        "id": "crit_blunt_62",
+        "type": "critical",
+        "name": "Crushed knee"
+      },
+      "crit_blunt_64": {
+        "id": "crit_blunt_64",
+        "type": "critical",
+        "name": "Broken neck"
+      },
+      "crit_blunt_65": {
+        "id": "crit_blunt_65",
+        "type": "critical",
+        "name": "Crushed skull"
+      },
+      "crit_stab_11": {
+        "id": "crit_stab_11",
+        "type": "critical",
+        "name": "Pierced ear"
+      },
+      "crit_stab_14": {
+        "id": "crit_stab_14",
+        "type": "critical",
+        "name": "Skewered foot"
+      },
+      "crit_stab_21": {
+        "id": "crit_stab_21",
+        "type": "critical",
+        "name": "Hand run through"
+      },
+      "crit_stab_24": {
+        "id": "crit_stab_24",
+        "type": "critical",
+        "name": "Pierced cheek"
+      },
+      "crit_stab_31": {
+        "id": "crit_stab_31",
+        "type": "critical",
+        "name": "Impaled thigh"
+      },
+      "crit_stab_34": {
+        "id": "crit_stab_34",
+        "type": "critical",
+        "name": "Severed tendon"
+      },
+      "crit_stab_35": {
+        "id": "crit_stab_35",
+        "type": "critical",
+        "name": "Impaled shoulder"
+      },
+      "crit_stab_42": {
+        "id": "crit_stab_42",
+        "type": "critical",
+        "name": "Pierced eye"
+      },
+      "crit_stab_44": {
+        "id": "crit_stab_44",
+        "type": "critical",
+        "name": "Skewered groin"
+      },
+      "crit_stab_46": {
+        "id": "crit_stab_46",
+        "type": "critical",
+        "name": "Punctured lung"
+      },
+      "crit_stab_52": {
+        "id": "crit_stab_52",
+        "type": "critical",
+        "name": "Bleeding gut"
+      },
+      "crit_stab_55": {
+        "id": "crit_stab_55",
+        "type": "critical",
+        "name": "Ruptured intestines"
+      },
+      "crit_stab_61": {
+        "id": "crit_stab_61",
+        "type": "critical",
+        "name": "Severed artery (arm)"
+      },
+      "crit_stab_62": {
+        "id": "crit_stab_62",
+        "type": "critical",
+        "name": "Severed artery (leg)"
+      },
+      "crit_stab_63": {
+        "id": "crit_stab_63",
+        "type": "critical",
+        "name": "Impaled neck"
+      },
+      "crit_stab_65": {
+        "id": "crit_stab_65",
+        "type": "critical",
+        "name": "Pierced heart"
+      },
+      "crit_other_11": {
+        "id": "crit_other_11",
+        "type": "critical",
+        "name": "Non-typical Damage"
+      },
+      "crit_other_14": {
+        "id": "crit_other_14",
+        "type": "critical",
+        "name": "Pushed Damage"
+      },
+      "crit_horror_11": {
+        "id": "crit_horror_11",
+        "type": "critical",
+        "name": "Trembling"
+      },
+      "crit_horror_21": {
+        "id": "crit_horror_21",
+        "type": "critical",
+        "name": "White hair"
+      },
+      "crit_horror_22": {
+        "id": "crit_horror_22",
+        "type": "critical",
+        "name": "Anxious"
+      },
+      "crit_horror_25": {
+        "id": "crit_horror_25",
+        "type": "critical",
+        "name": "Sullen"
+      },
+      "crit_horror_32": {
+        "id": "crit_horror_32",
+        "type": "critical",
+        "name": "Nightmares"
+      },
+      "crit_horror_36": {
+        "id": "crit_horror_36",
+        "type": "critical",
+        "name": "Nocturnal"
+      },
+      "crit_horror_42": {
+        "id": "crit_horror_42",
+        "type": "critical",
+        "name": "Phobic"
+      },
+      "crit_horror_44": {
+        "id": "crit_horror_44",
+        "type": "critical",
+        "name": "Drunkard"
+      },
+      "crit_horror_46": {
+        "id": "crit_horror_46",
+        "type": "critical",
+        "name": "Claustrophobic"
+      },
+      "crit_horror_52": {
+        "id": "crit_horror_52",
+        "type": "critical",
+        "name": "Mythomania"
+      },
+      "crit_horror_53": {
+        "id": "crit_horror_53",
+        "type": "critical",
+        "name": "Paranoia"
+      },
+      "crit_horror_55": {
+        "id": "crit_horror_55",
+        "type": "critical",
+        "name": "Delusion"
+      },
+      "crit_horror_56": {
+        "id": "crit_horror_56",
+        "type": "critical",
+        "name": "Hallucinations"
+      },
+      "crit_horror_61": {
+        "id": "crit_horror_61",
+        "type": "critical",
+        "name": "Altered personality"
+      },
+      "crit_horror_63": {
+        "id": "crit_horror_63",
+        "type": "critical",
+        "name": "Amnesia"
+      },
+      "crit_horror_64": {
+        "id": "crit_horror_64",
+        "type": "critical",
+        "name": "Catatonic"
+      },
+      "crit_horror_66": {
+        "id": "crit_horror_66",
+        "type": "critical",
+        "name": "Heart attack"
+      },
+      "rule_dice_rolling": {
+        "id": "rule_dice_rolling",
+        "type": "rule",
+        "name": "Dice Rolling Basics"
+      },
+      "rule_success": {
+        "id": "rule_success",
+        "type": "rule",
+        "name": "Success"
+      },
+      "rule_failure": {
+        "id": "rule_failure",
+        "type": "rule",
+        "name": "Failure"
+      },
+      "rule_ones": {
+        "id": "rule_ones",
+        "type": "rule",
+        "name": "Ones (Banes)"
+      },
+      "rule_dice_colors": {
+        "id": "rule_dice_colors",
+        "type": "rule",
+        "name": "Dice Colors"
+      },
+      "rule_roll_without_skill": {
+        "id": "rule_roll_without_skill",
+        "type": "rule",
+        "name": "Rolls Without Skill"
+      },
+      "rule_pushing_rolls": {
+        "id": "rule_pushing_rolls",
+        "type": "rule",
+        "name": "Pushing Your Roll"
+      },
+      "rule_push_ones": {
+        "id": "rule_push_ones",
+        "type": "rule",
+        "name": "Banes Activate"
+      },
+      "rule_push_damage": {
+        "id": "rule_push_damage",
+        "type": "rule",
+        "name": "Damage from Pushing"
+      },
+      "rule_push_weapon_damage": {
+        "id": "rule_push_weapon_damage",
+        "type": "rule",
+        "name": "Weapon Damage from Pushing"
+      },
+      "rule_push_once": {
+        "id": "rule_push_once",
+        "type": "rule",
+        "name": "Only Once"
+      },
+      "rule_skill_dice_ones": {
+        "id": "rule_skill_dice_ones",
+        "type": "rule",
+        "name": "Skill Dice Ones"
+      },
+      "rule_willpower": {
+        "id": "rule_willpower",
+        "type": "rule",
+        "name": "Willpower Points"
+      },
+      "rule_wp_max": {
+        "id": "rule_wp_max",
+        "type": "rule",
+        "name": "rule_wp_max"
+      },
+      "rule_wp_gm": {
+        "id": "rule_wp_gm",
+        "type": "rule",
+        "name": "rule_wp_gm"
+      },
+      "rule_wp_stronghold": {
+        "id": "rule_wp_stronghold",
+        "type": "rule",
+        "name": "rule_wp_stronghold"
+      },
+      "rule_modifications": {
+        "id": "rule_modifications",
+        "type": "rule",
+        "name": "Modifications"
+      },
+      "rule_mod_skill_only": {
+        "id": "rule_mod_skill_only",
+        "type": "rule",
+        "name": "rule_mod_skill_only"
+      },
+      "rule_mod_stacking": {
+        "id": "rule_mod_stacking",
+        "type": "rule",
+        "name": "rule_mod_stacking"
+      },
+      "rule_mod_negative": {
+        "id": "rule_mod_negative",
+        "type": "rule",
+        "name": "rule_mod_negative"
+      },
+      "rule_helping": {
+        "id": "rule_helping",
+        "type": "rule",
+        "name": "Help from Others"
+      },
+      "rule_help_bonus": {
+        "id": "rule_help_bonus",
+        "type": "rule",
+        "name": "rule_help_bonus"
+      },
+      "rule_help_max": {
+        "id": "rule_help_max",
+        "type": "rule",
+        "name": "rule_help_max"
+      },
+      "rule_help_combat": {
+        "id": "rule_help_combat",
+        "type": "rule",
+        "name": "rule_help_combat"
+      },
+      "rule_opposed_rolls": {
+        "id": "rule_opposed_rolls",
+        "type": "rule",
+        "name": "Opposed Rolls"
+      },
+      "rule_opposed_elimination": {
+        "id": "rule_opposed_elimination",
+        "type": "rule",
+        "name": "rule_opposed_elimination"
+      },
+      "rule_opposed_attacker_only": {
+        "id": "rule_opposed_attacker_only",
+        "type": "rule",
+        "name": "rule_opposed_attacker_only"
+      },
+      "rule_pride": {
+        "id": "rule_pride",
+        "type": "rule",
+        "name": "Pride"
+      },
+      "rule_pride_fail": {
+        "id": "rule_pride_fail",
+        "type": "rule",
+        "name": "rule_pride_fail"
+      },
+      "rule_pride_recovery": {
+        "id": "rule_pride_recovery",
+        "type": "rule",
+        "name": "rule_pride_recovery"
+      },
+      "rule_reputation": {
+        "id": "rule_reputation",
+        "type": "rule",
+        "name": "Reputation"
+      },
+      "rule_reputation_recognition": {
+        "id": "rule_reputation_recognition",
+        "type": "rule",
+        "name": "rule_reputation_recognition"
+      },
+      "rule_reputation_kin": {
+        "id": "rule_reputation_kin",
+        "type": "rule",
+        "name": "rule_reputation_kin"
+      },
+      "rule_reputation_group": {
+        "id": "rule_reputation_group",
+        "type": "rule",
+        "name": "rule_reputation_group"
+      },
+      "rule_reputation_growth": {
+        "id": "rule_reputation_growth",
+        "type": "rule",
+        "name": "rule_reputation_growth"
+      },
+      "rule_age": {
+        "id": "rule_age",
+        "type": "rule",
+        "name": "Age Categories"
+      },
+      "rule_age_attributes": {
+        "id": "rule_age_attributes",
+        "type": "rule",
+        "name": "rule_age_attributes"
+      },
+      "rule_age_skills": {
+        "id": "rule_age_skills",
+        "type": "rule",
+        "name": "rule_age_skills"
+      },
+      "rule_age_talents": {
+        "id": "rule_age_talents",
+        "type": "rule",
+        "name": "rule_age_talents"
+      },
+      "rule_age_reputation": {
+        "id": "rule_age_reputation",
+        "type": "rule",
+        "name": "rule_age_reputation"
+      },
+      "rule_attributes": {
+        "id": "rule_attributes",
+        "type": "rule",
+        "name": "Attributes"
+      },
+      "rule_attr_min": {
+        "id": "rule_attr_min",
+        "type": "rule",
+        "name": "rule_attr_min"
+      },
+      "rule_attr_max": {
+        "id": "rule_attr_max",
+        "type": "rule",
+        "name": "rule_attr_max"
+      },
+      "rule_attr_key": {
+        "id": "rule_attr_key",
+        "type": "rule",
+        "name": "rule_attr_key"
+      },
+      "rule_attr_key_both": {
+        "id": "rule_attr_key_both",
+        "type": "rule",
+        "name": "rule_attr_key_both"
+      },
+      "rule_skills_creation": {
+        "id": "rule_skills_creation",
+        "type": "rule",
+        "name": "Starting Skills"
+      },
+      "rule_skill_profession": {
+        "id": "rule_skill_profession",
+        "type": "rule",
+        "name": "rule_skill_profession"
+      },
+      "rule_skill_other": {
+        "id": "rule_skill_other",
+        "type": "rule",
+        "name": "rule_skill_other"
+      },
+      "rule_talents_creation": {
+        "id": "rule_talents_creation",
+        "type": "rule",
+        "name": "Starting Talents"
+      },
+      "rule_talent_rank": {
+        "id": "rule_talent_rank",
+        "type": "rule",
+        "name": "rule_talent_rank"
+      },
+      "rule_talent_advance": {
+        "id": "rule_talent_advance",
+        "type": "rule",
+        "name": "rule_talent_advance"
+      },
+      "rule_encumbrance": {
+        "id": "rule_encumbrance",
+        "type": "rule",
+        "name": "Encumbrance"
+      },
+      "rule_enc_heavy": {
+        "id": "rule_enc_heavy",
+        "type": "rule",
+        "name": "rule_enc_heavy"
+      },
+      "rule_enc_light": {
+        "id": "rule_enc_light",
+        "type": "rule",
+        "name": "rule_enc_light"
+      },
+      "rule_enc_tiny": {
+        "id": "rule_enc_tiny",
+        "type": "rule",
+        "name": "rule_enc_tiny"
+      },
+      "rule_enc_coins": {
+        "id": "rule_enc_coins",
+        "type": "rule",
+        "name": "rule_enc_coins"
+      },
+      "rule_enc_over": {
+        "id": "rule_enc_over",
+        "type": "rule",
+        "name": "rule_enc_over"
+      },
+      "rule_consumables": {
+        "id": "rule_consumables",
+        "type": "rule",
+        "name": "Consumables"
+      },
+      "rule_consume_roll": {
+        "id": "rule_consume_roll",
+        "type": "rule",
+        "name": "rule_consume_roll"
+      },
+      "rule_consume_depleted": {
+        "id": "rule_consume_depleted",
+        "type": "rule",
+        "name": "rule_consume_depleted"
+      },
+      "rule_consume_encumbrance": {
+        "id": "rule_consume_encumbrance",
+        "type": "rule",
+        "name": "rule_consume_encumbrance"
+      },
+      "rule_consume_units": {
+        "id": "rule_consume_units",
+        "type": "rule",
+        "name": "rule_consume_units"
+      },
+      "rule_initiative": {
+        "id": "rule_initiative",
+        "type": "rule",
+        "name": "Initiative"
+      },
+      "rule_init_surprise": {
+        "id": "rule_init_surprise",
+        "type": "rule",
+        "name": "rule_init_surprise"
+      },
+      "rule_init_exchange": {
+        "id": "rule_init_exchange",
+        "type": "rule",
+        "name": "rule_init_exchange"
+      },
+      "rule_init_npcs": {
+        "id": "rule_init_npcs",
+        "type": "rule",
+        "name": "rule_init_npcs"
+      },
+      "rule_init_monsters": {
+        "id": "rule_init_monsters",
+        "type": "rule",
+        "name": "rule_init_monsters"
+      },
+      "rule_actions": {
+        "id": "rule_actions",
+        "type": "rule",
+        "name": "Slow and Fast Actions"
+      },
+      "act_slash": {
+        "id": "act_slash",
+        "type": "combat_action",
+        "name": "Slash"
+      },
+      "act_stab": {
+        "id": "act_stab",
+        "type": "combat_action",
+        "name": "Stab"
+      },
+      "act_punch": {
+        "id": "act_punch",
+        "type": "combat_action",
+        "name": "Punch/Kick/Bite"
+      },
+      "act_grapple": {
+        "id": "act_grapple",
+        "type": "combat_action",
+        "name": "Grapple"
+      },
+      "act_shoot": {
+        "id": "act_shoot",
+        "type": "combat_action",
+        "name": "Shoot"
+      },
+      "act_persuade": {
+        "id": "act_persuade",
+        "type": "combat_action",
+        "name": "Persuade"
+      },
+      "act_taunt": {
+        "id": "act_taunt",
+        "type": "combat_action",
+        "name": "Taunt"
+      },
+      "act_cast": {
+        "id": "act_cast",
+        "type": "combat_action",
+        "name": "Cast Spell"
+      },
+      "act_flee": {
+        "id": "act_flee",
+        "type": "combat_action",
+        "name": "Flee"
+      },
+      "act_charge": {
+        "id": "act_charge",
+        "type": "combat_action",
+        "name": "Charge"
+      },
+      "act_dodge": {
+        "id": "act_dodge",
+        "type": "combat_action",
+        "name": "Dodge"
+      },
+      "act_parry": {
+        "id": "act_parry",
+        "type": "combat_action",
+        "name": "Parry"
+      },
+      "act_draw": {
+        "id": "act_draw",
+        "type": "combat_action",
+        "name": "Draw Weapon"
+      },
+      "act_swing": {
+        "id": "act_swing",
+        "type": "combat_action",
+        "name": "Swing Weapon"
+      },
+      "act_get_up": {
+        "id": "act_get_up",
+        "type": "combat_action",
+        "name": "Get Up"
+      },
+      "act_shove": {
+        "id": "act_shove",
+        "type": "combat_action",
+        "name": "Shove"
+      },
+      "act_disarm": {
+        "id": "act_disarm",
+        "type": "combat_action",
+        "name": "Disarm"
+      },
+      "act_feint": {
+        "id": "act_feint",
+        "type": "combat_action",
+        "name": "Feint"
+      },
+      "act_run": {
+        "id": "act_run",
+        "type": "combat_action",
+        "name": "Run"
+      },
+      "act_retreat": {
+        "id": "act_retreat",
+        "type": "combat_action",
+        "name": "Retreat"
+      },
+      "act_aim": {
+        "id": "act_aim",
+        "type": "combat_action",
+        "name": "Aim"
+      },
+      "act_power_word": {
+        "id": "act_power_word",
+        "type": "combat_action",
+        "name": "Power Word"
+      },
+      "rule_zones": {
+        "id": "rule_zones",
+        "type": "rule",
+        "name": "Zones and Range"
+      },
+      "rule_close_combat": {
+        "id": "rule_close_combat",
+        "type": "rule",
+        "name": "Close Combat"
+      },
+      "rule_cc_stance": {
+        "id": "rule_cc_stance",
+        "type": "rule",
+        "name": "rule_cc_stance"
+      },
+      "rule_cc_prone": {
+        "id": "rule_cc_prone",
+        "type": "rule",
+        "name": "rule_cc_prone"
+      },
+      "rule_ranged_combat": {
+        "id": "rule_ranged_combat",
+        "type": "rule",
+        "name": "Ranged Combat"
+      },
+      "rule_sneak_attack": {
+        "id": "rule_sneak_attack",
+        "type": "rule",
+        "name": "Sneak Attacks and Ambushes"
+      },
+      "rule_sneak_free_action": {
+        "id": "rule_sneak_free_action",
+        "type": "rule",
+        "name": "rule_sneak_free_action"
+      },
+      "rule_sneak_no_defense": {
+        "id": "rule_sneak_no_defense",
+        "type": "rule",
+        "name": "rule_sneak_no_defense"
+      },
+      "rule_ambush_bonus": {
+        "id": "rule_ambush_bonus",
+        "type": "rule",
+        "name": "rule_ambush_bonus"
+      },
+      "rule_damage": {
+        "id": "rule_damage",
+        "type": "rule",
+        "name": "Damage and Armor"
+      },
+      "rule_armor_roll": {
+        "id": "rule_armor_roll",
+        "type": "rule",
+        "name": "rule_armor_roll"
+      },
+      "rule_armor_degrade": {
+        "id": "rule_armor_degrade",
+        "type": "rule",
+        "name": "rule_armor_degrade"
+      },
+      "rule_armor_helmets": {
+        "id": "rule_armor_helmets",
+        "type": "rule",
+        "name": "rule_armor_helmets"
+      },
+      "rule_armor_cover": {
+        "id": "rule_armor_cover",
+        "type": "rule",
+        "name": "rule_armor_cover"
+      },
+      "rule_coup_de_grace": {
+        "id": "rule_coup_de_grace",
+        "type": "rule",
+        "name": "Coup de Grace"
+      },
+      "rule_recovery": {
+        "id": "rule_recovery",
+        "type": "rule",
+        "name": "Recovery"
+      },
+      "rule_recovery_heal": {
+        "id": "rule_recovery_heal",
+        "type": "rule",
+        "name": "rule_recovery_heal"
+      },
+      "rule_recovery_auto": {
+        "id": "rule_recovery_auto",
+        "type": "rule",
+        "name": "rule_recovery_auto"
+      },
+      "rule_recovery_rest": {
+        "id": "rule_recovery_rest",
+        "type": "rule",
+        "name": "rule_recovery_rest"
+      },
+      "rule_critical_injuries": {
+        "id": "rule_critical_injuries",
+        "type": "rule",
+        "name": "Critical Injuries"
+      },
+      "rule_crit_lethal": {
+        "id": "rule_crit_lethal",
+        "type": "rule",
+        "name": "rule_crit_lethal"
+      },
+      "rule_crit_time": {
+        "id": "rule_crit_time",
+        "type": "rule",
+        "name": "rule_crit_time"
+      },
+      "rule_crit_heal_self": {
+        "id": "rule_crit_heal_self",
+        "type": "rule",
+        "name": "rule_crit_heal_self"
+      },
+      "rule_crit_instant": {
+        "id": "rule_crit_instant",
+        "type": "rule",
+        "name": "rule_crit_instant"
+      },
+      "rule_quarters": {
+        "id": "rule_quarters",
+        "type": "rule",
+        "name": "Quarters of the Day"
+      },
+      "rule_quarter_activities": {
+        "id": "rule_quarter_activities",
+        "type": "rule",
+        "name": "rule_quarter_activities"
+      },
+      "rule_quarter_light": {
+        "id": "rule_quarter_light",
+        "type": "rule",
+        "name": "rule_quarter_light"
+      },
+      "rule_travel_activities": {
+        "id": "rule_travel_activities",
+        "type": "rule",
+        "name": "Travel Activities"
+      },
+      "rule_activity_combine": {
+        "id": "rule_activity_combine",
+        "type": "rule",
+        "name": "rule_activity_combine"
+      },
+      "rule_activity_no_combine": {
+        "id": "rule_activity_no_combine",
+        "type": "rule",
+        "name": "rule_activity_no_combine"
+      },
+      "rule_hiking": {
+        "id": "rule_hiking",
+        "type": "rule",
+        "name": "Hiking"
+      },
+      "rule_hike_forced_march": {
+        "id": "rule_hike_forced_march",
+        "type": "rule",
+        "name": "rule_hike_forced_march"
+      },
+      "rule_hike_fourth": {
+        "id": "rule_hike_fourth",
+        "type": "rule",
+        "name": "rule_hike_fourth"
+      },
+      "rule_hike_mounts": {
+        "id": "rule_hike_mounts",
+        "type": "rule",
+        "name": "rule_hike_mounts"
+      },
+      "rule_hike_darkness": {
+        "id": "rule_hike_darkness",
+        "type": "rule",
+        "name": "rule_hike_darkness"
+      },
+      "rule_lead_the_way": {
+        "id": "rule_lead_the_way",
+        "type": "rule",
+        "name": "Lead the Way"
+      },
+      "rule_lead_success": {
+        "id": "rule_lead_success",
+        "type": "rule",
+        "name": "rule_lead_success"
+      },
+      "rule_lead_failure": {
+        "id": "rule_lead_failure",
+        "type": "rule",
+        "name": "rule_lead_failure"
+      },
+      "rule_lead_visited": {
+        "id": "rule_lead_visited",
+        "type": "rule",
+        "name": "rule_lead_visited"
+      },
+      "rule_keep_watch": {
+        "id": "rule_keep_watch",
+        "type": "rule",
+        "name": "Keep Watch"
+      },
+      "rule_watch_encounter": {
+        "id": "rule_watch_encounter",
+        "type": "rule",
+        "name": "rule_watch_encounter"
+      },
+      "rule_watch_scout": {
+        "id": "rule_watch_scout",
+        "type": "rule",
+        "name": "rule_watch_scout"
+      },
+      "rule_watch_success": {
+        "id": "rule_watch_success",
+        "type": "rule",
+        "name": "rule_watch_success"
+      },
+      "rule_forage": {
+        "id": "rule_forage",
+        "type": "rule",
+        "name": "Forage"
+      },
+      "rule_forage_food": {
+        "id": "rule_forage_food",
+        "type": "rule",
+        "name": "rule_forage_food"
+      },
+      "rule_forage_water": {
+        "id": "rule_forage_water",
+        "type": "rule",
+        "name": "rule_forage_water"
+      },
+      "rule_forage_season": {
+        "id": "rule_forage_season",
+        "type": "rule",
+        "name": "rule_forage_season"
+      },
+      "rule_forage_failure": {
+        "id": "rule_forage_failure",
+        "type": "rule",
+        "name": "rule_forage_failure"
+      },
+      "rule_hunt": {
+        "id": "rule_hunt",
+        "type": "rule",
+        "name": "Hunt"
+      },
+      "rule_hunt_prey": {
+        "id": "rule_hunt_prey",
+        "type": "rule",
+        "name": "rule_hunt_prey"
+      },
+      "rule_hunt_extra": {
+        "id": "rule_hunt_extra",
+        "type": "rule",
+        "name": "rule_hunt_extra"
+      },
+      "rule_hunt_failure": {
+        "id": "rule_hunt_failure",
+        "type": "rule",
+        "name": "rule_hunt_failure"
+      },
+      "rule_fish": {
+        "id": "rule_fish",
+        "type": "rule",
+        "name": "Fish"
+      },
+      "rule_fish_success": {
+        "id": "rule_fish_success",
+        "type": "rule",
+        "name": "rule_fish_success"
+      },
+      "rule_fish_failure": {
+        "id": "rule_fish_failure",
+        "type": "rule",
+        "name": "rule_fish_failure"
+      },
+      "rule_make_camp": {
+        "id": "rule_make_camp",
+        "type": "rule",
+        "name": "Make Camp"
+      },
+      "rule_camp_success": {
+        "id": "rule_camp_success",
+        "type": "rule",
+        "name": "rule_camp_success"
+      },
+      "rule_camp_failure": {
+        "id": "rule_camp_failure",
+        "type": "rule",
+        "name": "rule_camp_failure"
+      },
+      "rule_rest": {
+        "id": "rule_rest",
+        "type": "rule",
+        "name": "Rest"
+      },
+      "rule_rest_interrupt": {
+        "id": "rule_rest_interrupt",
+        "type": "rule",
+        "name": "rule_rest_interrupt"
+      },
+      "rule_sleep": {
+        "id": "rule_sleep",
+        "type": "rule",
+        "name": "Sleep"
+      },
+      "rule_sleep_bare_ground": {
+        "id": "rule_sleep_bare_ground",
+        "type": "rule",
+        "name": "rule_sleep_bare_ground"
+      },
+      "rule_sleep_interrupt": {
+        "id": "rule_sleep_interrupt",
+        "type": "rule",
+        "name": "rule_sleep_interrupt"
+      },
+      "rule_sea_travel": {
+        "id": "rule_sea_travel",
+        "type": "rule",
+        "name": "Sea Travel"
+      },
+      "rule_sea_mishap": {
+        "id": "rule_sea_mishap",
+        "type": "rule",
+        "name": "rule_sea_mishap"
+      },
+      "rule_magic_general": {
+        "id": "rule_magic_general",
+        "type": "rule",
+        "name": "Magic Rules"
+      },
+      "rule_magic_learning": {
+        "id": "rule_magic_learning",
+        "type": "rule",
+        "name": "rule_magic_learning"
+      },
+      "rule_magic_talents": {
+        "id": "rule_magic_talents",
+        "type": "rule",
+        "name": "rule_magic_talents"
+      },
+      "rule_spell_ranks": {
+        "id": "rule_spell_ranks",
+        "type": "rule",
+        "name": "Spell Ranks"
+      },
+      "rule_spell_chance": {
+        "id": "rule_spell_chance",
+        "type": "rule",
+        "name": "rule_spell_chance"
+      },
+      "rule_spell_max": {
+        "id": "rule_spell_max",
+        "type": "rule",
+        "name": "rule_spell_max"
+      },
+      "rule_spell_casting": {
+        "id": "rule_spell_casting",
+        "type": "rule",
+        "name": "Casting a Spell"
+      },
+      "rule_spell_wp": {
+        "id": "rule_spell_wp",
+        "type": "rule",
+        "name": "rule_spell_wp"
+      },
+      "rule_spell_power_level": {
+        "id": "rule_spell_power_level",
+        "type": "rule",
+        "name": "rule_spell_power_level"
+      },
+      "rule_spell_ingredients": {
+        "id": "rule_spell_ingredients",
+        "type": "rule",
+        "name": "rule_spell_ingredients"
+      },
+      "rule_spell_roll": {
+        "id": "rule_spell_roll",
+        "type": "rule",
+        "name": "rule_spell_roll"
+      },
+      "rule_spell_overcharge": {
+        "id": "rule_spell_overcharge",
+        "type": "rule",
+        "name": "rule_spell_overcharge"
+      },
+      "rule_spell_mishap": {
+        "id": "rule_spell_mishap",
+        "type": "rule",
+        "name": "rule_spell_mishap"
+      },
+      "rule_spell_safe_casting": {
+        "id": "rule_spell_safe_casting",
+        "type": "rule",
+        "name": "rule_spell_safe_casting"
+      },
+      "rule_grimoires": {
+        "id": "rule_grimoires",
+        "type": "rule",
+        "name": "Grimoires"
+      },
+      "rule_grimoire_ready": {
+        "id": "rule_grimoire_ready",
+        "type": "rule",
+        "name": "rule_grimoire_ready"
+      },
+      "rule_grimoire_write": {
+        "id": "rule_grimoire_write",
+        "type": "rule",
+        "name": "rule_grimoire_write"
+      },
+      "rule_stronghold_establish": {
+        "id": "rule_stronghold_establish",
+        "type": "rule",
+        "name": "Establishing a Stronghold"
+      },
+      "rule_stronghold_clean": {
+        "id": "rule_stronghold_clean",
+        "type": "rule",
+        "name": "rule_stronghold_clean"
+      },
+      "rule_stronghold_flaw": {
+        "id": "rule_stronghold_flaw",
+        "type": "rule",
+        "name": "rule_stronghold_flaw"
+      },
+      "rule_stronghold_effects": {
+        "id": "rule_stronghold_effects",
+        "type": "rule",
+        "name": "Stronghold Effects"
+      },
+      "rule_stronghold_rest": {
+        "id": "rule_stronghold_rest",
+        "type": "rule",
+        "name": "rule_stronghold_rest"
+      },
+      "rule_stronghold_wp": {
+        "id": "rule_stronghold_wp",
+        "type": "rule",
+        "name": "rule_stronghold_wp"
+      },
+      "rule_stronghold_functions": {
+        "id": "rule_stronghold_functions",
+        "type": "rule",
+        "name": "Functions"
+      },
+      "rule_function_advance": {
+        "id": "rule_function_advance",
+        "type": "rule",
+        "name": "rule_function_advance"
+      },
+      "rule_function_staff": {
+        "id": "rule_function_staff",
+        "type": "rule",
+        "name": "rule_function_staff"
+      },
+      "rule_function_reputation": {
+        "id": "rule_function_reputation",
+        "type": "rule",
+        "name": "rule_function_reputation"
+      },
+      "rule_hirelings": {
+        "id": "rule_hirelings",
+        "type": "rule",
+        "name": "Hirelings"
+      },
+      "rule_hireling_pay": {
+        "id": "rule_hireling_pay",
+        "type": "rule",
+        "name": "rule_hireling_pay"
+      },
+      "rule_hireling_work_hours": {
+        "id": "rule_hireling_work_hours",
+        "type": "rule",
+        "name": "rule_hireling_work_hours"
+      },
+      "rule_hireling_advance_pay": {
+        "id": "rule_hireling_advance_pay",
+        "type": "rule",
+        "name": "rule_hireling_advance_pay"
+      },
+      "rule_hireling_nonpayment": {
+        "id": "rule_hireling_nonpayment",
+        "type": "rule",
+        "name": "rule_hireling_nonpayment"
+      },
+      "rule_stronghold_upkeep": {
+        "id": "rule_stronghold_upkeep",
+        "type": "rule",
+        "name": "Upkeep"
+      },
+      "rule_upkeep_failure": {
+        "id": "rule_upkeep_failure",
+        "type": "rule",
+        "name": "rule_upkeep_failure"
+      },
+      "rule_upkeep_handyman": {
+        "id": "rule_upkeep_handyman",
+        "type": "rule",
+        "name": "rule_upkeep_handyman"
+      },
+      "rule_stronghold_watch": {
+        "id": "rule_stronghold_watch",
+        "type": "rule",
+        "name": "Keeping Watch"
+      },
+      "rule_watch_guard": {
+        "id": "rule_watch_guard",
+        "type": "rule",
+        "name": "rule_watch_guard"
+      },
+      "rule_stronghold_battles": {
+        "id": "rule_stronghold_battles",
+        "type": "rule",
+        "name": "Battles at the Stronghold"
+      },
+      "rule_battle_rating": {
+        "id": "rule_battle_rating",
+        "type": "rule",
+        "name": "rule_battle_rating"
+      },
+      "rule_battle_guards": {
+        "id": "rule_battle_guards",
+        "type": "rule",
+        "name": "rule_battle_guards"
+      },
+      "rule_battle_resolution": {
+        "id": "rule_battle_resolution",
+        "type": "rule",
+        "name": "rule_battle_resolution"
+      },
+      "rule_battle_siege": {
+        "id": "rule_battle_siege",
+        "type": "rule",
+        "name": "rule_battle_siege"
+      },
+      "cond_hungry_recovery": {
+        "id": "cond_hungry_recovery",
+        "type": "unknown",
+        "name": "cond_hungry_recovery"
+      },
+      "cond_hungry_damage": {
+        "id": "cond_hungry_damage",
+        "type": "unknown",
+        "name": "cond_hungry_damage"
+      },
+      "cond_hungry_death": {
+        "id": "cond_hungry_death",
+        "type": "unknown",
+        "name": "cond_hungry_death"
+      },
+      "cond_thirsty_recovery": {
+        "id": "cond_thirsty_recovery",
+        "type": "unknown",
+        "name": "cond_thirsty_recovery"
+      },
+      "cond_thirsty_damage": {
+        "id": "cond_thirsty_damage",
+        "type": "unknown",
+        "name": "cond_thirsty_damage"
+      },
+      "cond_thirsty_death": {
+        "id": "cond_thirsty_death",
+        "type": "unknown",
+        "name": "cond_thirsty_death"
+      },
+      "cond_sleepy_recovery": {
+        "id": "cond_sleepy_recovery",
+        "type": "unknown",
+        "name": "cond_sleepy_recovery"
+      },
+      "cond_sleepy_damage": {
+        "id": "cond_sleepy_damage",
+        "type": "unknown",
+        "name": "cond_sleepy_damage"
+      },
+      "cond_sleepy_collapse": {
+        "id": "cond_sleepy_collapse",
+        "type": "unknown",
+        "name": "cond_sleepy_collapse"
+      },
+      "cond_cold_damage": {
+        "id": "cond_cold_damage",
+        "type": "unknown",
+        "name": "cond_cold_damage"
+      },
+      "cond_cold_hallucinate": {
+        "id": "cond_cold_hallucinate",
+        "type": "unknown",
+        "name": "cond_cold_hallucinate"
+      },
+      "cond_cold_recovery": {
+        "id": "cond_cold_recovery",
+        "type": "unknown",
+        "name": "cond_cold_recovery"
+      },
+      "cond_cold_death": {
+        "id": "cond_cold_death",
+        "type": "unknown",
+        "name": "cond_cold_death"
+      },
+      "rule_fear": {
+        "id": "rule_fear",
+        "type": "rule",
+        "name": "Fear"
+      },
+      "rule_fear_range": {
+        "id": "rule_fear_range",
+        "type": "rule",
+        "name": "rule_fear_range"
+      },
+      "rule_darkness": {
+        "id": "rule_darkness",
+        "type": "rule",
+        "name": "Darkness"
+      },
+      "rule_darkness_shoot": {
+        "id": "rule_darkness_shoot",
+        "type": "rule",
+        "name": "rule_darkness_shoot"
+      },
+      "rule_darkness_modifier": {
+        "id": "rule_darkness_modifier",
+        "type": "rule",
+        "name": "rule_darkness_modifier"
+      },
+      "rule_falling": {
+        "id": "rule_falling",
+        "type": "rule",
+        "name": "Falling"
+      },
+      "rule_falling_damage": {
+        "id": "rule_falling_damage",
+        "type": "rule",
+        "name": "rule_falling_damage"
+      },
+      "rule_falling_armor": {
+        "id": "rule_falling_armor",
+        "type": "rule",
+        "name": "rule_falling_armor"
+      },
+      "rule_drowning": {
+        "id": "rule_drowning",
+        "type": "rule",
+        "name": "Drowning"
+      },
+      "rule_drowning_armor": {
+        "id": "rule_drowning_armor",
+        "type": "rule",
+        "name": "rule_drowning_armor"
+      },
+      "rule_drowning_sink": {
+        "id": "rule_drowning_sink",
+        "type": "rule",
+        "name": "rule_drowning_sink"
+      },
+      "rule_drowning_damage": {
+        "id": "rule_drowning_damage",
+        "type": "rule",
+        "name": "rule_drowning_damage"
+      },
+      "rule_poison": {
+        "id": "rule_poison",
+        "type": "rule",
+        "name": "Poison"
+      },
+      "rule_disease": {
+        "id": "rule_disease",
+        "type": "rule",
+        "name": "Disease"
+      },
+      "rule_disease_break": {
+        "id": "rule_disease_break",
+        "type": "rule",
+        "name": "rule_disease_break"
+      },
+      "rule_disease_recovery": {
+        "id": "rule_disease_recovery",
+        "type": "rule",
+        "name": "rule_disease_recovery"
+      },
+      "rule_disease_daily": {
+        "id": "rule_disease_daily",
+        "type": "rule",
+        "name": "rule_disease_daily"
+      },
+      "rule_experience": {
+        "id": "rule_experience",
+        "type": "rule",
+        "name": "Experience Points"
+      },
+      "rule_only_one_chance": {
+        "id": "rule_only_one_chance",
+        "type": "rule",
+        "name": "Only One Chance"
+      },
+      "rule_group_rolls": {
+        "id": "rule_group_rolls",
+        "type": "rule",
+        "name": "Group Rolls"
+      },
+      "rule_roleplaying": {
+        "id": "rule_roleplaying",
+        "type": "rule",
+        "name": "Roleplaying"
+      },
+      "rule_gm_guidance": {
+        "id": "rule_gm_guidance",
+        "type": "rule",
+        "name": "GM Guidance"
+      },
+      "lightAndDarkness": {
+        "id": "lightAndDarkness",
+        "type": "alias",
+        "name": "lightAndDarkness",
+        "resolvesTo": "exploration_light_darkness"
+      },
+      "huntingTable": {
+        "id": "huntingTable",
+        "type": "alias",
+        "name": "huntingTable",
+        "resolvesTo": "__group__:exploration/hunting-table"
+      },
+      "leadingTheWayMishaps": {
+        "id": "leadingTheWayMishaps",
+        "type": "alias",
+        "name": "leadingTheWayMishaps",
+        "resolvesTo": "__group__:exploration/lead-mishap"
+      },
+      "huntingMishaps": {
+        "id": "huntingMishaps",
+        "type": "alias",
+        "name": "huntingMishaps",
+        "resolvesTo": "__group__:exploration/hunt-mishap"
+      },
+      "foragingMishaps": {
+        "id": "foragingMishaps",
+        "type": "alias",
+        "name": "foragingMishaps",
+        "resolvesTo": "__group__:exploration/forage-mishap"
+      },
+      "fishingMishaps": {
+        "id": "fishingMishaps",
+        "type": "alias",
+        "name": "fishingMishaps",
+        "resolvesTo": "__group__:exploration/fish-mishap"
+      },
+      "makingCampMishaps": {
+        "id": "makingCampMishaps",
+        "type": "alias",
+        "name": "makingCampMishaps",
+        "resolvesTo": "__group__:exploration/camp-mishap"
+      },
+      "seaTravelMishaps": {
+        "id": "seaTravelMishaps",
+        "type": "alias",
+        "name": "seaTravelMishaps",
+        "resolvesTo": "__group__:exploration/sea-mishap"
+      },
+      "magicMishaps": {
+        "id": "magicMishaps",
+        "type": "alias",
+        "name": "magicMishaps",
+        "resolvesTo": "__group__:magic/magic-mishap"
+      },
+      "slashWounds": {
+        "id": "slashWounds",
+        "type": "alias",
+        "name": "slashWounds",
+        "resolvesTo": "__group__:injuries/slash"
+      },
+      "bluntForce": {
+        "id": "bluntForce",
+        "type": "alias",
+        "name": "bluntForce",
+        "resolvesTo": "__group__:injuries/blunt"
+      },
+      "stabWounds": {
+        "id": "stabWounds",
+        "type": "alias",
+        "name": "stabWounds",
+        "resolvesTo": "__group__:injuries/stab"
+      },
+      "horror": {
+        "id": "horror",
+        "type": "alias",
+        "name": "horror",
+        "resolvesTo": "__group__:injuries/horror"
+      },
+      "rule_broken": {
+        "id": "rule_broken",
+        "type": "alias",
+        "name": "rule_broken",
+        "resolvesTo": "rule_damage"
+      },
+      "rule_armor": {
+        "id": "rule_armor",
+        "type": "alias",
+        "name": "rule_armor",
+        "resolvesTo": "rule_damage"
+      },
+      "strength": {
+        "id": "strength",
+        "type": "alias",
+        "name": "strength",
+        "resolvesTo": "rule_attributes"
+      },
+      "agility": {
+        "id": "agility",
+        "type": "alias",
+        "name": "agility",
+        "resolvesTo": "rule_attributes"
+      },
+      "wits": {
+        "id": "wits",
+        "type": "alias",
+        "name": "wits",
+        "resolvesTo": "rule_attributes"
+      },
+      "empathy": {
+        "id": "empathy",
+        "type": "alias",
+        "name": "empathy",
+        "resolvesTo": "rule_attributes"
+      },
+      "discipline_healing": {
+        "id": "discipline_healing",
+        "type": "alias",
+        "name": "discipline_healing",
+        "resolvesTo": "__group__:magic/healing"
+      },
+      "discipline_shapeshifting": {
+        "id": "discipline_shapeshifting",
+        "type": "alias",
+        "name": "discipline_shapeshifting",
+        "resolvesTo": "__group__:magic/shapeshifting"
+      },
+      "discipline_awareness": {
+        "id": "discipline_awareness",
+        "type": "alias",
+        "name": "discipline_awareness",
+        "resolvesTo": "__group__:magic/awareness"
+      },
+      "discipline_symbolism": {
+        "id": "discipline_symbolism",
+        "type": "alias",
+        "name": "discipline_symbolism",
+        "resolvesTo": "__group__:magic/symbolism"
+      },
+      "discipline_stone_song": {
+        "id": "discipline_stone_song",
+        "type": "alias",
+        "name": "discipline_stone_song",
+        "resolvesTo": "__group__:magic/stone-song"
+      },
+      "discipline_blood_magic": {
+        "id": "discipline_blood_magic",
+        "type": "alias",
+        "name": "discipline_blood_magic",
+        "resolvesTo": "__group__:magic/blood-magic"
+      },
+      "discipline_death_magic": {
+        "id": "discipline_death_magic",
+        "type": "alias",
+        "name": "discipline_death_magic",
+        "resolvesTo": "__group__:magic/death-magic"
+      }
+    },
+    "byType": {
+      "kin": [
+        "kin_human",
+        "kin_elf",
+        "kin_halfelf",
+        "kin_dwarf",
+        "kin_halfling",
+        "kin_wolfkin",
+        "kin_orc",
+        "kin_goblin"
+      ],
+      "profession": [
+        "prof_druid",
+        "prof_fighter",
+        "prof_hunter",
+        "prof_minstrel",
+        "prof_peddler",
+        "prof_rider",
+        "prof_rogue",
+        "prof_sorcerer"
+      ],
+      "skill": [
+        "skill_might",
+        "skill_endurance",
+        "skill_melee",
+        "skill_crafting",
+        "skill_stealth",
+        "skill_sleight_of_hand",
+        "skill_move",
+        "skill_marksmanship",
+        "skill_scouting",
+        "skill_lore",
+        "skill_survival",
+        "skill_insight",
+        "skill_manipulation",
+        "skill_performance",
+        "skill_healing",
+        "skill_animal_handling"
+      ],
+      "talent": [
+        "talent_adaptive",
+        "talent_inner_peace",
+        "talent_psychic_power",
+        "talent_true_grit",
+        "talent_hard_to_catch",
+        "talent_hunting_instincts",
+        "talent_unbreakable",
+        "talent_sneaky",
+        "talent_path_healing",
+        "talent_path_shifting_shapes",
+        "talent_path_sight",
+        "talent_path_blade",
+        "talent_path_enemy",
+        "talent_path_shield",
+        "talent_path_arrow",
+        "talent_path_beast",
+        "talent_path_forest",
+        "talent_path_hymn",
+        "talent_path_song",
+        "talent_path_warcry",
+        "talent_path_gold",
+        "talent_path_lies",
+        "talent_path_many_things",
+        "talent_path_companion",
+        "talent_path_knight",
+        "talent_path_plains",
+        "talent_path_face",
+        "talent_path_killer",
+        "talent_path_poison",
+        "talent_path_blood",
+        "talent_path_death",
+        "talent_path_signs",
+        "talent_path_stone",
+        "talent_ambidextrous",
+        "talent_axe_fighter",
+        "talent_berserker",
+        "talent_bowyer",
+        "talent_brawler",
+        "talent_builder",
+        "talent_chef",
+        "talent_cold_blooded",
+        "talent_defender",
+        "talent_dragonslayer",
+        "talent_executioner",
+        "talent_fast_footwork",
+        "talent_fast_shooter",
+        "talent_fearless",
+        "talent_firm_grip",
+        "talent_fisher",
+        "talent_hammer_fighter",
+        "talent_herbalist",
+        "talent_horseback_fighter",
+        "talent_incorruptible",
+        "talent_knife_fighter",
+        "talent_lightning_fast",
+        "talent_lockpicker",
+        "talent_lucky",
+        "talent_master_of_hunt",
+        "talent_melee_charge",
+        "talent_pack_rat",
+        "talent_pain_resistant",
+        "talent_pathfinder",
+        "talent_poisoner",
+        "talent_quartermaster",
+        "talent_quickdraw",
+        "talent_sailor",
+        "talent_sharpshooter",
+        "talent_sharp_tongue",
+        "talent_shield_fighter",
+        "talent_sixth_sense",
+        "talent_smith",
+        "talent_spear_fighter",
+        "talent_steady_feet",
+        "talent_sword_fighter",
+        "talent_tailor",
+        "talent_tanner",
+        "talent_threatening",
+        "talent_throwing_arm",
+        "talent_wanderer"
+      ],
+      "weapon": [
+        "weapon_unarmed",
+        "weapon_knife",
+        "weapon_dagger",
+        "weapon_falchion",
+        "weapon_shortsword",
+        "weapon_broadsword",
+        "weapon_longsword",
+        "weapon_two_handed_sword",
+        "weapon_scimitar",
+        "weapon_handaxe",
+        "weapon_battleaxe",
+        "weapon_two_handed_axe",
+        "weapon_mace",
+        "weapon_morningstar",
+        "weapon_warhammer",
+        "weapon_flail",
+        "weapon_wooden_club",
+        "weapon_large_wooden_club",
+        "weapon_heavy_warhammer",
+        "weapon_staff",
+        "weapon_short_spear",
+        "weapon_long_spear",
+        "weapon_pike",
+        "weapon_halberd",
+        "weapon_trident",
+        "weapon_rock",
+        "weapon_throwing_knife",
+        "weapon_throwing_axe",
+        "weapon_throwing_spear",
+        "weapon_sling",
+        "weapon_short_bow",
+        "weapon_longbow",
+        "weapon_light_crossbow",
+        "weapon_heavy_crossbow"
+      ],
+      "armor": [
+        "armor_leather",
+        "armor_studded_leather",
+        "armor_chainmail",
+        "armor_plate_armor",
+        "armor_studded_leather_cap",
+        "armor_open_helmet",
+        "armor_closed_helmet",
+        "armor_great_helm",
+        "shield_small",
+        "shield_large"
+      ],
+      "condition": [
+        "condition_hungry",
+        "condition_thirsty",
+        "condition_sleepy",
+        "condition_cold"
+      ],
+      "mishap": [
+        "mishap_11",
+        "mishap_14",
+        "mishap_16",
+        "mishap_22",
+        "mishap_24",
+        "mishap_26",
+        "mishap_32",
+        "mishap_34",
+        "mishap_36",
+        "mishap_42",
+        "mishap_46",
+        "mishap_51",
+        "mishap_52",
+        "mishap_56",
+        "mishap_61",
+        "mishap_62",
+        "mishap_66",
+        "lead_mishap_11",
+        "lead_mishap_13",
+        "lead_mishap_22",
+        "lead_mishap_31",
+        "lead_mishap_33",
+        "lead_mishap_35",
+        "lead_mishap_41",
+        "lead_mishap_46",
+        "lead_mishap_53",
+        "lead_mishap_55",
+        "lead_mishap_62",
+        "lead_mishap_65",
+        "hunt_mishap_1",
+        "hunt_mishap_2",
+        "hunt_mishap_3",
+        "hunt_mishap_4",
+        "hunt_mishap_5",
+        "hunt_mishap_6",
+        "forage_mishap_1",
+        "forage_mishap_2",
+        "forage_mishap_3",
+        "forage_mishap_4",
+        "forage_mishap_5",
+        "forage_mishap_6",
+        "fish_mishap_1",
+        "fish_mishap_2",
+        "fish_mishap_3",
+        "fish_mishap_4",
+        "fish_mishap_5",
+        "fish_mishap_6",
+        "camp_mishap_11",
+        "camp_mishap_14",
+        "camp_mishap_21",
+        "camp_mishap_26",
+        "camp_mishap_33",
+        "camp_mishap_41",
+        "camp_mishap_43",
+        "camp_mishap_46",
+        "camp_mishap_52",
+        "camp_mishap_55",
+        "camp_mishap_61",
+        "camp_mishap_64",
+        "sea_mishap_1",
+        "sea_mishap_2",
+        "sea_mishap_3",
+        "sea_mishap_4",
+        "sea_mishap_5",
+        "sea_mishap_6"
+      ],
+      "spell": [
+        "spell_magical_seal",
+        "spell_sense_magic",
+        "spell_dispel_magic",
+        "spell_obscure_magic",
+        "spell_bind_magic",
+        "spell_transfer",
+        "spell_cleanse_spirit",
+        "spell_healing_hands",
+        "spell_natures_cure",
+        "spell_banish_demon",
+        "spell_mend_wounds",
+        "spell_purge_undead",
+        "spell_resurrection",
+        "spell_serenity",
+        "spell_weathermaster",
+        "spell_animal_speech",
+        "spell_cats_paw",
+        "spell_hawks_eye",
+        "spell_beastmaster",
+        "spell_bears_claw",
+        "spell_deers_dash",
+        "spell_primal_soul",
+        "spell_animal_form",
+        "spell_lightbringer",
+        "spell_true_sight",
+        "spell_words_on_wind",
+        "spell_farsight",
+        "spell_true_path",
+        "spell_visions_past",
+        "spell_divination",
+        "spell_intuition",
+        "spell_telepathy",
+        "spell_entice",
+        "spell_horrify",
+        "spell_paralyze",
+        "spell_blind",
+        "spell_illusion",
+        "spell_mind_trick",
+        "spell_puppeteer",
+        "spell_power_rune",
+        "spell_portal",
+        "spell_dust_from_deep",
+        "spell_stun",
+        "spell_voice_mountain",
+        "spell_stonesmith",
+        "spell_stone_storm",
+        "spell_wither",
+        "spell_earthquake",
+        "spell_iron_song",
+        "spell_summon_golem",
+        "spell_firewalker",
+        "spell_stir_blood",
+        "spell_bind_demon",
+        "spell_blood_bond",
+        "spell_immolate",
+        "spell_blood_channeling",
+        "spell_blood_curse",
+        "spell_bind_soul",
+        "spell_befoul",
+        "spell_chill_grave",
+        "spell_contaminate",
+        "spell_ghoulish_aura",
+        "spell_hand_doom",
+        "spell_raise_dead",
+        "spell_speak_dead",
+        "spell_steal_life",
+        "spell_terror",
+        "spell_weight_ages"
+      ],
+      "exploration": [
+        "terrain_plains",
+        "terrain_forest",
+        "terrain_dark_forest",
+        "terrain_hills",
+        "terrain_mountains",
+        "terrain_high_mountains",
+        "terrain_lake_river",
+        "terrain_marshlands",
+        "terrain_quagmire",
+        "terrain_ruins",
+        "hunt_1",
+        "hunt_2",
+        "hunt_3",
+        "hunt_4",
+        "hunt_5",
+        "hunt_6"
+      ],
+      "item": [
+        "item_arrows_iron",
+        "item_arrows_wooden",
+        "item_quiver",
+        "item_grappling_hook",
+        "item_rope",
+        "item_candle",
+        "item_oil_lamp",
+        "item_lantern",
+        "item_torches",
+        "item_sack",
+        "item_backpack",
+        "item_waterskin",
+        "item_bandages",
+        "item_lamp_oil",
+        "item_ink_quill",
+        "item_parchment",
+        "item_blanket",
+        "item_sleeping_fur",
+        "gear_knife",
+        "gear_dagger",
+        "gear_falchion",
+        "gear_shortsword",
+        "gear_broadsword",
+        "gear_longsword",
+        "gear_two_handed_sword",
+        "gear_throwing_knife",
+        "gear_throwing_axe",
+        "gear_throwing_spear",
+        "gear_sling",
+        "gear_short_bow",
+        "gear_longbow",
+        "gear_light_crossbow",
+        "gear_heavy_crossbow",
+        "gear_small_shield",
+        "gear_large_shield",
+        "gear_leather_armor",
+        "gear_studded_leather"
+      ],
+      "function": [
+        "function_bakery",
+        "function_dovecote",
+        "function_dungeon",
+        "function_field",
+        "function_fireplace",
+        "function_forge",
+        "function_ramparts"
+      ],
+      "hireling": [
+        "hireling_baker",
+        "hireling_guard",
+        "hireling_handyman",
+        "hireling_hunter",
+        "hireling_master_builder",
+        "hireling_smith"
+      ],
+      "critical": [
+        "crit_slash_11",
+        "crit_slash_13",
+        "crit_slash_15",
+        "crit_slash_21",
+        "crit_slash_23",
+        "crit_slash_25",
+        "crit_slash_31",
+        "crit_slash_33",
+        "crit_slash_35",
+        "crit_slash_41",
+        "crit_slash_43",
+        "crit_slash_45",
+        "crit_slash_51",
+        "crit_slash_53",
+        "crit_slash_55",
+        "crit_slash_61",
+        "crit_slash_63",
+        "crit_slash_65",
+        "crit_slash_66",
+        "crit_blunt_11",
+        "crit_blunt_13",
+        "crit_blunt_15",
+        "crit_blunt_21",
+        "crit_blunt_23",
+        "crit_blunt_25",
+        "crit_blunt_31",
+        "crit_blunt_34",
+        "crit_blunt_41",
+        "crit_blunt_44",
+        "crit_blunt_46",
+        "crit_blunt_52",
+        "crit_blunt_54",
+        "crit_blunt_56",
+        "crit_blunt_62",
+        "crit_blunt_64",
+        "crit_blunt_65",
+        "crit_stab_11",
+        "crit_stab_14",
+        "crit_stab_21",
+        "crit_stab_24",
+        "crit_stab_31",
+        "crit_stab_34",
+        "crit_stab_35",
+        "crit_stab_42",
+        "crit_stab_44",
+        "crit_stab_46",
+        "crit_stab_52",
+        "crit_stab_55",
+        "crit_stab_61",
+        "crit_stab_62",
+        "crit_stab_63",
+        "crit_stab_65",
+        "crit_other_11",
+        "crit_other_14",
+        "crit_horror_11",
+        "crit_horror_21",
+        "crit_horror_22",
+        "crit_horror_25",
+        "crit_horror_32",
+        "crit_horror_36",
+        "crit_horror_42",
+        "crit_horror_44",
+        "crit_horror_46",
+        "crit_horror_52",
+        "crit_horror_53",
+        "crit_horror_55",
+        "crit_horror_56",
+        "crit_horror_61",
+        "crit_horror_63",
+        "crit_horror_64",
+        "crit_horror_66"
+      ],
+      "rule": [
+        "rule_dice_rolling",
+        "rule_success",
+        "rule_failure",
+        "rule_ones",
+        "rule_dice_colors",
+        "rule_roll_without_skill",
+        "rule_pushing_rolls",
+        "rule_push_ones",
+        "rule_push_damage",
+        "rule_push_weapon_damage",
+        "rule_push_once",
+        "rule_skill_dice_ones",
+        "rule_willpower",
+        "rule_wp_max",
+        "rule_wp_gm",
+        "rule_wp_stronghold",
+        "rule_modifications",
+        "rule_mod_skill_only",
+        "rule_mod_stacking",
+        "rule_mod_negative",
+        "rule_helping",
+        "rule_help_bonus",
+        "rule_help_max",
+        "rule_help_combat",
+        "rule_opposed_rolls",
+        "rule_opposed_elimination",
+        "rule_opposed_attacker_only",
+        "rule_pride",
+        "rule_pride_fail",
+        "rule_pride_recovery",
+        "rule_reputation",
+        "rule_reputation_recognition",
+        "rule_reputation_kin",
+        "rule_reputation_group",
+        "rule_reputation_growth",
+        "rule_age",
+        "rule_age_attributes",
+        "rule_age_skills",
+        "rule_age_talents",
+        "rule_age_reputation",
+        "rule_attributes",
+        "rule_attr_min",
+        "rule_attr_max",
+        "rule_attr_key",
+        "rule_attr_key_both",
+        "rule_skills_creation",
+        "rule_skill_profession",
+        "rule_skill_other",
+        "rule_talents_creation",
+        "rule_talent_rank",
+        "rule_talent_advance",
+        "rule_encumbrance",
+        "rule_enc_heavy",
+        "rule_enc_light",
+        "rule_enc_tiny",
+        "rule_enc_coins",
+        "rule_enc_over",
+        "rule_consumables",
+        "rule_consume_roll",
+        "rule_consume_depleted",
+        "rule_consume_encumbrance",
+        "rule_consume_units",
+        "rule_initiative",
+        "rule_init_surprise",
+        "rule_init_exchange",
+        "rule_init_npcs",
+        "rule_init_monsters",
+        "rule_actions",
+        "rule_zones",
+        "rule_close_combat",
+        "rule_cc_stance",
+        "rule_cc_prone",
+        "rule_ranged_combat",
+        "rule_sneak_attack",
+        "rule_sneak_free_action",
+        "rule_sneak_no_defense",
+        "rule_ambush_bonus",
+        "rule_damage",
+        "rule_armor_roll",
+        "rule_armor_degrade",
+        "rule_armor_helmets",
+        "rule_armor_cover",
+        "rule_coup_de_grace",
+        "rule_recovery",
+        "rule_recovery_heal",
+        "rule_recovery_auto",
+        "rule_recovery_rest",
+        "rule_critical_injuries",
+        "rule_crit_lethal",
+        "rule_crit_time",
+        "rule_crit_heal_self",
+        "rule_crit_instant",
+        "rule_quarters",
+        "rule_quarter_activities",
+        "rule_quarter_light",
+        "rule_travel_activities",
+        "rule_activity_combine",
+        "rule_activity_no_combine",
+        "rule_hiking",
+        "rule_hike_forced_march",
+        "rule_hike_fourth",
+        "rule_hike_mounts",
+        "rule_hike_darkness",
+        "rule_lead_the_way",
+        "rule_lead_success",
+        "rule_lead_failure",
+        "rule_lead_visited",
+        "rule_keep_watch",
+        "rule_watch_encounter",
+        "rule_watch_scout",
+        "rule_watch_success",
+        "rule_forage",
+        "rule_forage_food",
+        "rule_forage_water",
+        "rule_forage_season",
+        "rule_forage_failure",
+        "rule_hunt",
+        "rule_hunt_prey",
+        "rule_hunt_extra",
+        "rule_hunt_failure",
+        "rule_fish",
+        "rule_fish_success",
+        "rule_fish_failure",
+        "rule_make_camp",
+        "rule_camp_success",
+        "rule_camp_failure",
+        "rule_rest",
+        "rule_rest_interrupt",
+        "rule_sleep",
+        "rule_sleep_bare_ground",
+        "rule_sleep_interrupt",
+        "rule_sea_travel",
+        "rule_sea_mishap",
+        "rule_magic_general",
+        "rule_magic_learning",
+        "rule_magic_talents",
+        "rule_spell_ranks",
+        "rule_spell_chance",
+        "rule_spell_max",
+        "rule_spell_casting",
+        "rule_spell_wp",
+        "rule_spell_power_level",
+        "rule_spell_ingredients",
+        "rule_spell_roll",
+        "rule_spell_overcharge",
+        "rule_spell_mishap",
+        "rule_spell_safe_casting",
+        "rule_grimoires",
+        "rule_grimoire_ready",
+        "rule_grimoire_write",
+        "rule_stronghold_establish",
+        "rule_stronghold_clean",
+        "rule_stronghold_flaw",
+        "rule_stronghold_effects",
+        "rule_stronghold_rest",
+        "rule_stronghold_wp",
+        "rule_stronghold_functions",
+        "rule_function_advance",
+        "rule_function_staff",
+        "rule_function_reputation",
+        "rule_hirelings",
+        "rule_hireling_pay",
+        "rule_hireling_work_hours",
+        "rule_hireling_advance_pay",
+        "rule_hireling_nonpayment",
+        "rule_stronghold_upkeep",
+        "rule_upkeep_failure",
+        "rule_upkeep_handyman",
+        "rule_stronghold_watch",
+        "rule_watch_guard",
+        "rule_stronghold_battles",
+        "rule_battle_rating",
+        "rule_battle_guards",
+        "rule_battle_resolution",
+        "rule_battle_siege",
+        "rule_fear",
+        "rule_fear_range",
+        "rule_darkness",
+        "rule_darkness_shoot",
+        "rule_darkness_modifier",
+        "rule_falling",
+        "rule_falling_damage",
+        "rule_falling_armor",
+        "rule_drowning",
+        "rule_drowning_armor",
+        "rule_drowning_sink",
+        "rule_drowning_damage",
+        "rule_poison",
+        "rule_disease",
+        "rule_disease_break",
+        "rule_disease_recovery",
+        "rule_disease_daily",
+        "rule_experience",
+        "rule_only_one_chance",
+        "rule_group_rolls",
+        "rule_roleplaying",
+        "rule_gm_guidance"
+      ],
+      "combat_action": [
+        "act_slash",
+        "act_stab",
+        "act_punch",
+        "act_grapple",
+        "act_shoot",
+        "act_persuade",
+        "act_taunt",
+        "act_cast",
+        "act_flee",
+        "act_charge",
+        "act_dodge",
+        "act_parry",
+        "act_draw",
+        "act_swing",
+        "act_get_up",
+        "act_shove",
+        "act_disarm",
+        "act_feint",
+        "act_run",
+        "act_retreat",
+        "act_aim",
+        "act_power_word"
+      ],
+      "unknown": [
+        "cond_hungry_recovery",
+        "cond_hungry_damage",
+        "cond_hungry_death",
+        "cond_thirsty_recovery",
+        "cond_thirsty_damage",
+        "cond_thirsty_death",
+        "cond_sleepy_recovery",
+        "cond_sleepy_damage",
+        "cond_sleepy_collapse",
+        "cond_cold_damage",
+        "cond_cold_hallucinate",
+        "cond_cold_recovery",
+        "cond_cold_death"
+      ]
+    },
+    "aliases": {
+      "lightAndDarkness": "exploration_light_darkness",
+      "huntingTable": "__group__:exploration/hunting-table",
+      "leadingTheWayMishaps": "__group__:exploration/lead-mishap",
+      "huntingMishaps": "__group__:exploration/hunt-mishap",
+      "foragingMishaps": "__group__:exploration/forage-mishap",
+      "fishingMishaps": "__group__:exploration/fish-mishap",
+      "makingCampMishaps": "__group__:exploration/camp-mishap",
+      "seaTravelMishaps": "__group__:exploration/sea-mishap",
+      "magicMishaps": "__group__:magic/magic-mishap",
+      "slashWounds": "__group__:injuries/slash",
+      "bluntForce": "__group__:injuries/blunt",
+      "stabWounds": "__group__:injuries/stab",
+      "horror": "__group__:injuries/horror",
+      "rule_broken": "rule_damage",
+      "rule_armor": "rule_damage",
+      "strength": "rule_attributes",
+      "agility": "rule_attributes",
+      "wits": "rule_attributes",
+      "empathy": "rule_attributes",
+      "discipline_healing": "__group__:magic/healing",
+      "discipline_shapeshifting": "__group__:magic/shapeshifting",
+      "discipline_awareness": "__group__:magic/awareness",
+      "discipline_symbolism": "__group__:magic/symbolism",
+      "discipline_stone_song": "__group__:magic/stone-song",
+      "discipline_blood_magic": "__group__:magic/blood-magic",
+      "discipline_death_magic": "__group__:magic/death-magic"
+    }
+  },
+  "unresolved": [
+    "hireling_farmer",
+    "hireling_jailer",
+    "rule_hidden_combinations",
+    "rule_monsters",
+    "rule_mounted_combat"
+  ]
+}

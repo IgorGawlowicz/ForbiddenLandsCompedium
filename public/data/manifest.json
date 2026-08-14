@@ -1,8 +1,9 @@
 {
-  "version": 1,
+  "version": 2,
   "game": "Forbidden Lands",
   "files": [
     "metadata.json",
+    "references.json",
     "characters.json",
     "talents.json",
     "combat.json",

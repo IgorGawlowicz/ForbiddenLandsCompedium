@@ -10,7 +10,8 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "None",
-      "healingTime": "-"
+      "healingTime": "-",
+      "references": []
     },
     {
       "id": "crit_slash_13",
@@ -22,7 +23,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "-1 to MANIPULATE",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "skill_manipulation",
+          "type": "skill",
+          "context": "Penalty to Manipulation"
+        }
+      ]
     },
     {
       "id": "crit_slash_15",
@@ -34,7 +42,8 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "Two-handed weapons cannot be used.",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": []
     },
     {
       "id": "crit_slash_21",
@@ -46,7 +55,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "To RUN becomes a slow action.",
-      "healingTime": "2D6"
+      "healingTime": "2D6",
+      "references": [
+        {
+          "targetId": "act_run",
+          "type": "combat_action",
+          "context": "Affects Run"
+        }
+      ]
     },
     {
       "id": "crit_slash_23",
@@ -58,7 +74,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "To RUN becomes a slow action.",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "act_run",
+          "type": "combat_action",
+          "context": "Affects Run"
+        }
+      ]
     },
     {
       "id": "crit_slash_25",
@@ -70,7 +93,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "-2 to MANIPULATE",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "skill_manipulation",
+          "type": "skill",
+          "context": "Penalty to Manipulation"
+        }
+      ]
     },
     {
       "id": "crit_slash_31",
@@ -82,7 +112,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "To RUN becomes a slow action.",
-      "healingTime": "2D6"
+      "healingTime": "2D6",
+      "references": [
+        {
+          "targetId": "act_run",
+          "type": "combat_action",
+          "context": "Affects Run"
+        }
+      ]
     },
     {
       "id": "crit_slash_33",
@@ -94,7 +131,8 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "Two-handed weapons cannot be used.",
-      "healingTime": "2D6"
+      "healingTime": "2D6",
+      "references": []
     },
     {
       "id": "crit_slash_35",
@@ -106,7 +144,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "-1 to SCOUTING",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "skill_scouting",
+          "type": "skill",
+          "context": "Penalty to Scouting"
+        }
+      ]
     },
     {
       "id": "crit_slash_41",
@@ -118,7 +163,19 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "-2 to MARKSMANSHIP and SCOUTING",
-      "healingTime": "2D6"
+      "healingTime": "2D6",
+      "references": [
+        {
+          "targetId": "skill_marksmanship",
+          "type": "skill",
+          "context": "Penalty to Marksmanship"
+        },
+        {
+          "targetId": "skill_scouting",
+          "type": "skill",
+          "context": "Penalty to Scouting"
+        }
+      ]
     },
     {
       "id": "crit_slash_43",
@@ -130,7 +187,19 @@
       "lethal": "Yes",
       "timeLimit": "D6 days",
       "effects": "-2 to ENDURANCE and MOVE",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "skill_endurance",
+          "type": "skill",
+          "context": "Penalty to Endurance"
+        },
+        {
+          "targetId": "skill_move",
+          "type": "skill",
+          "context": "Penalty to Move"
+        }
+      ]
     },
     {
       "id": "crit_slash_45",
@@ -142,7 +211,14 @@
       "lethal": "Yes",
       "timeLimit": "D6 days",
       "effects": "To RUN becomes a slow action.",
-      "healingTime": "Permanent"
+      "healingTime": "Permanent",
+      "references": [
+        {
+          "targetId": "act_run",
+          "type": "combat_action",
+          "context": "Affects Run"
+        }
+      ]
     },
     {
       "id": "crit_slash_51",
@@ -154,7 +230,24 @@
       "lethal": "Yes",
       "timeLimit": "D6 hours",
       "effects": "1 point of damage at each roll for MIGHT, MOVE and MELEE.",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "skill_might",
+          "type": "skill",
+          "context": "Damaged on use"
+        },
+        {
+          "targetId": "skill_move",
+          "type": "skill",
+          "context": "Damaged on use"
+        },
+        {
+          "targetId": "skill_melee",
+          "type": "skill",
+          "context": "Damaged on use"
+        }
+      ]
     },
     {
       "id": "crit_slash_53",
@@ -166,7 +259,14 @@
       "lethal": "Yes",
       "timeLimit": "D6 hours",
       "effects": "Disease with Virulence 6",
-      "healingTime": "2D6"
+      "healingTime": "2D6",
+      "references": [
+        {
+          "targetId": "rule_disease",
+          "type": "rule",
+          "context": "Inflicts disease"
+        }
+      ]
     },
     {
       "id": "crit_slash_55",
@@ -178,7 +278,8 @@
       "lethal": "Yes, -1",
       "timeLimit": "D6 hours",
       "effects": "Two-handed weapons cannot be used.",
-      "healingTime": "Permanent"
+      "healingTime": "Permanent",
+      "references": []
     },
     {
       "id": "crit_slash_61",
@@ -190,7 +291,14 @@
       "lethal": "Yes, -1",
       "timeLimit": "D6 hours",
       "effects": "To RUN becomes a slow action.",
-      "healingTime": "Permanent"
+      "healingTime": "Permanent",
+      "references": [
+        {
+          "targetId": "act_run",
+          "type": "combat_action",
+          "context": "Affects Run"
+        }
+      ]
     },
     {
       "id": "crit_slash_63",
@@ -202,7 +310,14 @@
       "lethal": "Yes, -1",
       "timeLimit": "D6 turns",
       "effects": "-2 to ENDURANCE",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "skill_endurance",
+          "type": "skill",
+          "context": "Penalty to Endurance"
+        }
+      ]
     },
     {
       "id": "crit_slash_65",
@@ -213,7 +328,8 @@
       "lethal": "Yes",
       "timeLimit": "-",
       "effects": "You die immediately.",
-      "healingTime": "-"
+      "healingTime": "-",
+      "references": []
     },
     {
       "id": "crit_slash_66",
@@ -224,7 +340,8 @@
       "lethal": "Yes",
       "timeLimit": "-",
       "effects": "Your head leaves your body",
-      "healingTime": "-"
+      "healingTime": "-",
+      "references": []
     }
   ],
   "bluntForce": [
@@ -238,7 +355,8 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "None",
-      "healingTime": "-"
+      "healingTime": "-",
+      "references": []
     },
     {
       "id": "crit_blunt_13",
@@ -250,7 +368,8 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "None",
-      "healingTime": "-"
+      "healingTime": "-",
+      "references": []
     },
     {
       "id": "crit_blunt_15",
@@ -262,7 +381,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "-2 to SCOUTING",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "skill_scouting",
+          "type": "skill",
+          "context": "Penalty to Scouting"
+        }
+      ]
     },
     {
       "id": "crit_blunt_21",
@@ -274,7 +400,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "-1 to MANIPULATE",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "skill_manipulation",
+          "type": "skill",
+          "context": "Penalty to Manipulation"
+        }
+      ]
     },
     {
       "id": "crit_blunt_23",
@@ -286,7 +419,8 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "Two-handed weapons can't be used.",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": []
     },
     {
       "id": "crit_blunt_25",
@@ -298,7 +432,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "To RUN becomes a slow action.",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "act_run",
+          "type": "combat_action",
+          "context": "Affects Run"
+        }
+      ]
     },
     {
       "id": "crit_blunt_31",
@@ -310,7 +451,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "-1 to MANIPULATE",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "skill_manipulation",
+          "type": "skill",
+          "context": "Penalty to Manipulation"
+        }
+      ]
     },
     {
       "id": "crit_blunt_34",
@@ -322,7 +470,19 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "1 point of damage suffered at every MOVE or MELEE roll.",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "skill_move",
+          "type": "skill",
+          "context": "Damaged on use"
+        },
+        {
+          "targetId": "skill_melee",
+          "type": "skill",
+          "context": "Damaged on use"
+        }
+      ]
     },
     {
       "id": "crit_blunt_41",
@@ -334,7 +494,19 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "-2 to MOVE and MELEE",
-      "healingTime": "2D6"
+      "healingTime": "2D6",
+      "references": [
+        {
+          "targetId": "skill_move",
+          "type": "skill",
+          "context": "Penalty to Move"
+        },
+        {
+          "targetId": "skill_melee",
+          "type": "skill",
+          "context": "Penalty to Melee"
+        }
+      ]
     },
     {
       "id": "crit_blunt_44",
@@ -346,7 +518,8 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "Two-handed weapons can't be used.",
-      "healingTime": "2D6"
+      "healingTime": "2D6",
+      "references": []
     },
     {
       "id": "crit_blunt_46",
@@ -358,7 +531,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "To RUN becomes a slow action.",
-      "healingTime": "2D6"
+      "healingTime": "2D6",
+      "references": [
+        {
+          "targetId": "act_run",
+          "type": "combat_action",
+          "context": "Affects Run"
+        }
+      ]
     },
     {
       "id": "crit_blunt_52",
@@ -370,7 +550,19 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "-2 to MARKSMANSHIP and SCOUTING",
-      "healingTime": "2D6"
+      "healingTime": "2D6",
+      "references": [
+        {
+          "targetId": "skill_marksmanship",
+          "type": "skill",
+          "context": "Penalty to Marksmanship"
+        },
+        {
+          "targetId": "skill_scouting",
+          "type": "skill",
+          "context": "Penalty to Scouting"
+        }
+      ]
     },
     {
       "id": "crit_blunt_54",
@@ -382,7 +574,14 @@
       "lethal": "Yes",
       "timeLimit": "D6 days",
       "effects": "To RUN becomes a slow action.",
-      "healingTime": "3D6"
+      "healingTime": "3D6",
+      "references": [
+        {
+          "targetId": "act_run",
+          "type": "combat_action",
+          "context": "Affects Run"
+        }
+      ]
     },
     {
       "id": "crit_blunt_56",
@@ -394,7 +593,8 @@
       "lethal": "Yes",
       "timeLimit": "D6 days",
       "effects": "Two-handed weapons can't be used.",
-      "healingTime": "Permanent"
+      "healingTime": "Permanent",
+      "references": []
     },
     {
       "id": "crit_blunt_62",
@@ -406,7 +606,14 @@
       "lethal": "Yes",
       "timeLimit": "D6 days",
       "effects": "To RUN becomes a slow action.",
-      "healingTime": "Permanent"
+      "healingTime": "Permanent",
+      "references": [
+        {
+          "targetId": "act_run",
+          "type": "combat_action",
+          "context": "Affects Run"
+        }
+      ]
     },
     {
       "id": "crit_blunt_64",
@@ -417,7 +624,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "Paralyzed from the neck down. If not HEALED in time, the effect is permanent.",
-      "healingTime": "3D6"
+      "healingTime": "3D6",
+      "references": [
+        {
+          "targetId": "skill_healing",
+          "type": "skill",
+          "context": "Can be healed"
+        }
+      ]
     },
     {
       "id": "crit_blunt_65",
@@ -429,7 +643,8 @@
       "lethal": "Yes",
       "timeLimit": "-",
       "effects": "Your adventure and your life end here.",
-      "healingTime": "-"
+      "healingTime": "-",
+      "references": []
     }
   ],
   "stabWounds": [
@@ -443,7 +658,8 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "None",
-      "healingTime": "-"
+      "healingTime": "-",
+      "references": []
     },
     {
       "id": "crit_stab_14",
@@ -455,7 +671,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "To RUN becomes a slow action.",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "act_run",
+          "type": "combat_action",
+          "context": "Affects Run"
+        }
+      ]
     },
     {
       "id": "crit_stab_21",
@@ -467,7 +690,8 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "Two-handed weapons cannot be used.",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": []
     },
     {
       "id": "crit_stab_24",
@@ -479,7 +703,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "-1 to MANIPULATE",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "skill_manipulation",
+          "type": "skill",
+          "context": "Penalty to Manipulation"
+        }
+      ]
     },
     {
       "id": "crit_stab_31",
@@ -491,7 +722,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "To RUN becomes a slow action.",
-      "healingTime": "2D6"
+      "healingTime": "2D6",
+      "references": [
+        {
+          "targetId": "act_run",
+          "type": "combat_action",
+          "context": "Affects Run"
+        }
+      ]
     },
     {
       "id": "crit_stab_34",
@@ -502,7 +740,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "To RUN becomes a slow action.",
-      "healingTime": "3D6"
+      "healingTime": "3D6",
+      "references": [
+        {
+          "targetId": "act_run",
+          "type": "combat_action",
+          "context": "Affects Run"
+        }
+      ]
     },
     {
       "id": "crit_stab_35",
@@ -514,7 +759,8 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "Two-handed weapons cannot be used.",
-      "healingTime": "2D6"
+      "healingTime": "2D6",
+      "references": []
     },
     {
       "id": "crit_stab_42",
@@ -526,7 +772,19 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "-2 to MARKSMANSHIP and SCOUTING",
-      "healingTime": "2D6"
+      "healingTime": "2D6",
+      "references": [
+        {
+          "targetId": "skill_marksmanship",
+          "type": "skill",
+          "context": "Penalty to Marksmanship"
+        },
+        {
+          "targetId": "skill_scouting",
+          "type": "skill",
+          "context": "Penalty to Scouting"
+        }
+      ]
     },
     {
       "id": "crit_stab_44",
@@ -538,7 +796,19 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "1 point of damage suffered at every MOVE or MELEE roll.",
-      "healingTime": "2D6"
+      "healingTime": "2D6",
+      "references": [
+        {
+          "targetId": "skill_move",
+          "type": "skill",
+          "context": "Damaged on use"
+        },
+        {
+          "targetId": "skill_melee",
+          "type": "skill",
+          "context": "Damaged on use"
+        }
+      ]
     },
     {
       "id": "crit_stab_46",
@@ -550,7 +820,19 @@
       "lethal": "Yes",
       "timeLimit": "D6 days",
       "effects": "-2 to ENDURANCE and MOVE",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "skill_endurance",
+          "type": "skill",
+          "context": "Penalty to Endurance"
+        },
+        {
+          "targetId": "skill_move",
+          "type": "skill",
+          "context": "Penalty to Move"
+        }
+      ]
     },
     {
       "id": "crit_stab_52",
@@ -562,7 +844,24 @@
       "lethal": "Yes",
       "timeLimit": "D6 hours",
       "effects": "1 point of damage at each roll for MIGHT, MOVE and MELEE.",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "skill_might",
+          "type": "skill",
+          "context": "Damaged on use"
+        },
+        {
+          "targetId": "skill_move",
+          "type": "skill",
+          "context": "Damaged on use"
+        },
+        {
+          "targetId": "skill_melee",
+          "type": "skill",
+          "context": "Damaged on use"
+        }
+      ]
     },
     {
       "id": "crit_stab_55",
@@ -574,7 +873,14 @@
       "lethal": "Yes",
       "timeLimit": "D6 hours",
       "effects": "Disease with Virulence 6",
-      "healingTime": "2D6"
+      "healingTime": "2D6",
+      "references": [
+        {
+          "targetId": "rule_disease",
+          "type": "rule",
+          "context": "Inflicts disease"
+        }
+      ]
     },
     {
       "id": "crit_stab_61",
@@ -585,7 +891,8 @@
       "lethal": "Yes, -1",
       "timeLimit": "D6 minutes",
       "effects": "Two-handed weapons cannot be used.",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": []
     },
     {
       "id": "crit_stab_62",
@@ -596,7 +903,14 @@
       "lethal": "Yes, -1",
       "timeLimit": "D6 minutes",
       "effects": "To RUN becomes a slow action.",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "act_run",
+          "type": "combat_action",
+          "context": "Affects Run"
+        }
+      ]
     },
     {
       "id": "crit_stab_63",
@@ -608,7 +922,14 @@
       "lethal": "Yes, -1",
       "timeLimit": "D6 turns",
       "effects": "-2 to ENDURANCE",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "skill_endurance",
+          "type": "skill",
+          "context": "Penalty to Endurance"
+        }
+      ]
     },
     {
       "id": "crit_stab_65",
@@ -620,7 +941,8 @@
       "lethal": "Yes",
       "timeLimit": "-",
       "effects": "Your heart beats for the last time.",
-      "healingTime": "-"
+      "healingTime": "-",
+      "references": []
     }
   ],
   "others": [
@@ -633,7 +955,14 @@
       "lethal": "Yes",
       "timeLimit": "D6 days",
       "effects": "You remain unconscious until you die or are HEALED.",
-      "healingTime": "-"
+      "healingTime": "-",
+      "references": [
+        {
+          "targetId": "skill_healing",
+          "type": "skill",
+          "context": "Can be healed"
+        }
+      ]
     },
     {
       "id": "crit_other_14",
@@ -644,7 +973,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "None.",
-      "healingTime": "-"
+      "healingTime": "-",
+      "references": [
+        {
+          "targetId": "rule_pushing_rolls",
+          "type": "rule",
+          "context": "Result of pushing rolls"
+        }
+      ]
     }
   ],
   "horror": [
@@ -658,7 +994,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "Penalty -1 to all rolls for Agility.",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "agility",
+          "type": "attribute",
+          "context": "Penalty to Agility"
+        }
+      ]
     },
     {
       "id": "crit_horror_21",
@@ -669,7 +1012,8 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "None.",
-      "healingTime": "Permanent"
+      "healingTime": "Permanent",
+      "references": []
     },
     {
       "id": "crit_horror_22",
@@ -681,7 +1025,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "Penalty -1 to all rolls for Wits.",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "wits",
+          "type": "attribute",
+          "context": "Penalty to Wits"
+        }
+      ]
     },
     {
       "id": "crit_horror_25",
@@ -693,7 +1044,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "Penalty -1 to all rolls for Empathy.",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "empathy",
+          "type": "attribute",
+          "context": "Penalty to Empathy"
+        }
+      ]
     },
     {
       "id": "crit_horror_32",
@@ -705,7 +1063,19 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "Make an INSIGHT roll every Quarter Day spent SLEEPING. Failure means that the SLEEP doesn't count.",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": [
+        {
+          "targetId": "skill_insight",
+          "type": "skill",
+          "context": "Uses Insight"
+        },
+        {
+          "targetId": "rule_sleep",
+          "type": "rule",
+          "context": "Affects sleep"
+        }
+      ]
     },
     {
       "id": "crit_horror_36",
@@ -717,7 +1087,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "You can only SLEEP during the light part of the day.",
-      "healingTime": "2D6"
+      "healingTime": "2D6",
+      "references": [
+        {
+          "targetId": "rule_sleep",
+          "type": "rule",
+          "context": "Affects sleep"
+        }
+      ]
     },
     {
       "id": "crit_horror_42",
@@ -729,7 +1106,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "You are terrified by something related to what Broke you. The GM decides what it is. You suffer 1 point of damage to Wits each round within NEAR range of the object of your phobia.",
-      "healingTime": "2D6"
+      "healingTime": "2D6",
+      "references": [
+        {
+          "targetId": "wits",
+          "type": "attribute",
+          "context": "Damages Wits"
+        }
+      ]
     },
     {
       "id": "crit_horror_44",
@@ -741,7 +1125,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "You must drink wine or mead every day, or suffer 1 point of damage to Agility.",
-      "healingTime": "3D6"
+      "healingTime": "3D6",
+      "references": [
+        {
+          "targetId": "agility",
+          "type": "attribute",
+          "context": "Damages Agility"
+        }
+      ]
     },
     {
       "id": "crit_horror_46",
@@ -753,7 +1144,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "Every turn (15 minutes) in a confined environment, you suffer 1 point of damage to Wits.",
-      "healingTime": "2D6"
+      "healingTime": "2D6",
+      "references": [
+        {
+          "targetId": "wits",
+          "type": "attribute",
+          "context": "Damages Wits"
+        }
+      ]
     },
     {
       "id": "crit_horror_52",
@@ -764,7 +1162,8 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "You cannot stop yourself from lying. About everything. The effect should be roleplayed.",
-      "healingTime": "2D6"
+      "healingTime": "2D6",
+      "references": []
     },
     {
       "id": "crit_horror_53",
@@ -776,7 +1175,8 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "You are certain that someone is out to get you. The effect should be roleplayed.",
-      "healingTime": "2D6"
+      "healingTime": "2D6",
+      "references": []
     },
     {
       "id": "crit_horror_55",
@@ -787,7 +1187,8 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "You are totally convinced of something that is totally untrue, for example that a certain kin doesn't exist.",
-      "healingTime": "3D6"
+      "healingTime": "3D6",
+      "references": []
     },
     {
       "id": "crit_horror_56",
@@ -798,7 +1199,14 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "Make an INSIGHT roll every Quarter Day. If you fail, you suffer a powerful hallucination. The GM determines the details.",
-      "healingTime": "3D6"
+      "healingTime": "3D6",
+      "references": [
+        {
+          "targetId": "skill_insight",
+          "type": "skill",
+          "context": "Uses Insight"
+        }
+      ]
     },
     {
       "id": "crit_horror_61",
@@ -810,7 +1218,8 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "Your personality is altered in a fundamental way. Determine how together with the GM. The effect should be roleplayed.",
-      "healingTime": "Permanent"
+      "healingTime": "Permanent",
+      "references": []
     },
     {
       "id": "crit_horror_63",
@@ -821,7 +1230,8 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "You lose all memory, and cannot recollect who you or the other adventurers are. The effect should be roleplayed.",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": []
     },
     {
       "id": "crit_horror_64",
@@ -833,7 +1243,8 @@
       "lethal": "No",
       "timeLimit": "-",
       "effects": "You stare blankly into oblivion, and do not respond to any stimuli.",
-      "healingTime": "D6"
+      "healingTime": "D6",
+      "references": []
     },
     {
       "id": "crit_horror_66",
@@ -844,7 +1255,8 @@
       "lethal": "Yes",
       "timeLimit": "-",
       "effects": "Your heart stops, and you die of pure fright.",
-      "healingTime": "-"
+      "healingTime": "-",
+      "references": []
     }
   ]
 }
