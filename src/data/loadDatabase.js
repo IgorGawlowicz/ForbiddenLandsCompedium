@@ -9,6 +9,8 @@ export async function loadDatabase() {
   const manifest = await manifestRes.json();
   const parts = {};
 
+  console.log('Manifest files:', manifest.files); // Log what's being loaded
+
   await Promise.all(
     manifest.files.map(async (file) => {
       const response = await fetch(`${DATA_BASE}/${file}`);
@@ -16,10 +18,22 @@ export async function loadDatabase() {
         throw new Error(`Failed to load ${file} (${response.status})`);
       }
       const key = file.replace(/\.json$/, "").replace(/-([a-z])/g, (_, c) => c.toUpperCase());
-      parts[key] = await response.json();
+      const data = await response.json();
+      
+      // Log references file specifically
+      if (file === 'references.json') {
+        console.log('Loaded references.json:', data);
+        console.log('References index count:', Object.keys(data.index?.byId || {}).length);
+      }
+      
+      parts[key] = data;
     }),
   );
 
+  // Log the final structure
+  console.log('Final parts keys:', Object.keys(parts));
+  console.log('References in parts:', parts.references ? 'Yes' : 'No');
+  
   return {
     metadata: parts.metadata ?? {},
     references: parts.references ?? { index: { byId: {}, byType: {}, aliases: {} }, unresolved: [] },
