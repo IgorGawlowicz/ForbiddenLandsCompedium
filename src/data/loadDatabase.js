@@ -21,18 +21,18 @@ export async function loadDatabase() {
       const data = await response.json();
       
       // Log references file specifically
-      if (file === 'references.json') {
-        console.log('Loaded references.json:', data);
-        console.log('References index count:', Object.keys(data.index?.byId || {}).length);
-      }
+      //if (file === 'references.json') {
+      //  console.log('Loaded references.json:', data);
+      //  console.log('References index count:', Object.keys(data.index?.byId || {}).length);
+      // }
       
       parts[key] = data;
     }),
   );
 
   // Log the final structure
-  console.log('Final parts keys:', Object.keys(parts));
-  console.log('References in parts:', parts.references ? 'Yes' : 'No');
+  //console.log('Final parts keys:', Object.keys(parts));
+  //console.log('References in parts:', parts.references ? 'Yes' : 'No');
   
   return {
     metadata: parts.metadata ?? {},
