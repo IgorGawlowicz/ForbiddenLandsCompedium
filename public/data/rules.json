@@ -347,6 +347,38 @@
         }
       ]
     },
+          "changePride": {
+        "id": "rule_change_pride",
+        "name": "Change Your Pride",
+        "description": "If you activate your Pride in a skill roll, but still fail, you must immediately erase your Pride.",
+        "effect": "You must then play one entire game session without a Pride, and after that you get to choose a new Pride for yourself.",
+        "references": [
+          {
+            "targetId": "rule_pride",
+            "type": "rule",
+            "context": "Pride rules"
+          }
+        ]
+      },
+      "changeDarkSecret": {
+        "id": "rule_change_dark_secret",
+        "name": "Change Your Dark Secret",
+        "description": "If you, after the end of a game session, feel that your Dark Secret is no longer relevant, you can erase it and come up with a new one.",
+        "effect": "Perhaps your secret has been revealed, or the ominous threat is no longer an issue. Come up with a new Dark Secret together with the GM. Try to connect the new Dark Secret to something that has happened during the course of the game.",
+        "references": [
+          {
+            "targetId": "rule_dark_secret",
+            "type": "rule",
+            "context": "Dark Secret rules"
+          }
+        ]
+      },
+      "changeRelationships": {
+        "id": "rule_change_relationships",
+        "name": "Change Relationships",
+        "description": "After the end of a game session, you are free to redefine your relationships to the other PCs as you see fit.",
+        "references": []
+      },
     "attributes": {
       "id": "rule_attributes",
       "name": "Attributes",
@@ -2348,25 +2380,42 @@
     }
   },
   "experience": {
-    "id": "rule_experience",
-    "name": "Experience Points",
-    "description": "You receive XP after each game session. For each 'yes' answer, you get one XP.",
-    "questions": [
-      "Did you participate in the game session?",
-      "Did you travel through at least one hex you had not visited before?",
-      "Did you discover a new adventure site?",
-      "Did you defeat one or more monsters?",
-      "Did you find a treasure (1 gold or more)?",
-      "Did you build a function in your stronghold?",
-      "Did you activate your Pride?",
-      "Did you suffer from your Dark Secret?",
-      "Did you risk your life for another PC?",
-      "Did you perform an extraordinary action of some kind?"
-    ],
+    "earning": {
+      "id": "rule_experience_earning",
+      "name": "Earning Experience Points",
+      "description": "You receive XP after each game session. For each 'yes' answer, you get one XP.",
+      "questions": [
+        "Did you participate in the game session?",
+        "Did you travel through at least one hex you had not visited before?",
+        "Did you discover a new adventure site?",
+        "Did you defeat one or more monsters?",
+        "Did you find a treasure (1 gold or more)?",
+        "Did you build a function in your stronghold?",
+        "Did you activate your Pride?",
+        "Did you suffer from your Dark Secret?",
+        "Did you risk your life for another PC?",
+        "Did you perform an extraordinary action of some kind?"
+      ],
+      "references": [
+        {
+          "targetId": "rule_pride",
+          "type": "rule",
+          "context": "Pride can earn XP"
+        }
+      ]
+    },
     "spending": {
-      "skills": {
-        "description": "To increase a skill level by one step costs XP equal to the new skill level multiplied by 5.",
-        "newSkill": "Learning a new skill costs 5 XP.",
+      "id": "rule_experience_spending",
+      "name": "Spending Experience Points",
+      "description": "You can use your XP to improve your skills and talents, or to learn new ones. You can only spend XP during a Quarter Day when you REST or SLEEP (see page 157)."
+    },
+    "spending_skills": {
+        "id": "rule_xp_skills",
+        "name": "Improving Skills",
+        "description": "To increase a skill level by one step costs a number of XP equal to the skill level you want to attain multiplied by 5.",
+        "example": "For example, an increase from skill level 2 to 3 costs 15 XP.",
+        "new": "Learning a new skill (at skill level 1) costs 5 XP.",
+        "requirement": "Also, you must either have used the skill and succeeded (without skill level) during the session, or be instructed by a teacher (at skill level 1 or more) during a Quarter Day.",
         "references": [
           {
             "targetId": "rule_skills_creation",
@@ -2375,9 +2424,14 @@
           }
         ]
       },
-      "talents": {
-        "description": "To increase talent rank by one step costs XP equal to the new rank multiplied by 3.",
-        "newTalent": "Learning a new talent costs 3 XP and requires a Quarter Day of practice and a successful Wits roll.",
+      "spending_talents": {
+        "id": "rule_xp_talents",
+        "name": "Improving Talents",
+        "description": "To increase your rank in a talent by one step costs a number of XP equal to the rank you want to attain multiplied by 3.",
+        "example": "For example, an increase from rank 1 to rank 2 costs 6 XP.",
+        "new": "Learning a new talent (at rank 1) costs 3 XP.",
+        "requirement": "It also requires a Quarter Day of practice and a successful Wits roll. You can make one attempt per Quarter Day. If instructed by a teacher with the talent, no roll is needed.",
+        "restriction": "You cannot learn profession talents for other professions than your own, and never kin talents.",
         "references": [
           {
             "targetId": "rule_talents_creation",
@@ -2386,8 +2440,11 @@
           }
         ]
       },
-      "magic": {
-        "description": "Without a teacher, the cost for increasing magical talent rank is tripled.",
+      "spending_magic": {
+        "id": "rule_xp_magic",
+        "name": "Learning Magic",
+        "description": "To develop magical talents, you should try to find a willing teacher with a higher rank in the talent than you.",
+        "cost": "Without a teacher, the cost in XP for increasing the rank in a magical talent or learning a new one is tripled.",
         "references": [
           {
             "targetId": "rule_magic_general",
@@ -2396,14 +2453,6 @@
           }
         ]
       }
-    },
-    "references": [
-      {
-        "targetId": "rule_pride",
-        "type": "rule",
-        "context": "Pride can earn XP"
-      }
-    ]
   },
   "gameplay": {
     "onlyOneChance": {

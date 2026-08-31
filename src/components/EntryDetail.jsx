@@ -313,6 +313,16 @@ export default function EntryDetail({ entry, references, onOpenReference }) {
           </>
         )}
 
+        {category === "Experience" && (
+          <>
+            {data.example && <Field label="Example" value={data.example} />}
+            {data.new && <Field label="New" value={data.new} />}
+            {data.requirement && <Field label="Requirement" value={data.requirement} />}
+            {data.restriction && <Field label="Restrictions" value={data.restriction} />}
+            {data.cost && <Field label="Cost" value={data.cost} />}
+          </>
+        )}
+
         {category === "Skill" && (
           <>
             <Field label="Attribute" value={data.attribute} />
@@ -338,21 +348,49 @@ export default function EntryDetail({ entry, references, onOpenReference }) {
 
         {(category === "Melee Weapon" || category === "Ranged Weapon") && (
           <>
-            <Field label="Grip" value={data.grip} />
-            <Field label="Bonus" value={data.bonus != null ? `+${data.bonus}` : null} />
-            <Field label="Damage" value={data.damage} />
-            <Field label="Range" value={data.range} />
-            <Field label="Cost" value={data.cost != null ? `${data.cost} silver` : null} />
+            {data.combatStats && (
+              <>
+                <Field label="Grip" value={data.combatStats.grip} />
+                <Field label="Bonus" value={data.combatStats.bonus != null ? `+${data.combatStats.bonus}` : null} />
+                <Field label="Damage" value={data.combatStats.damage} />
+                <Field label="Range" value={data.combatStats.range} />
+                <StringList label="Features" items={data.combatStats.features} />
+              </>
+            )}
+            <Field label="Price" value={data.price} />
+            <Field label="Supply" value={data.supply} />
+            <Field label="Weight" value={data.weight} />
+            <Field label="Raw Materials" value={data.rawMaterials} />
+            <Field label="Time" value={data.time} />
+            <Field label="Talent" value={data.talent} />
+            <Field label="Tools" value={data.tools} />
+            <Field label="Effect" value={data.effect} />
+            
             <StringList label="Features" items={data.features} />
           </>
         )}
 
         {category === "Armor" && (
           <>
-            <Field label="Armor Rating" value={data.armorRating} />
-            <Field label="Body Part" value={data.bodyPart} />
-            <Field label="Cost" value={data.cost != null ? `${data.cost} silver` : null} />
-            <StringList label="Features" items={data.features} />
+            {data.combatStats && (
+              <>
+                <Field label="Armor Type" value={data.combatStats.armorType} />
+                <Field label="Bonus" value={data.combatStats.bonus != null ? `+${data.combatStats.bonus}` : null} />
+                <Field label="Armor Rating" value={data.combatStats.armorRating != null ? `+${data.combatStats.armorRating}` : null} />
+                <Field label="Body Part" value={data.combatStats.bodyPart} />
+                <Field label="Damage" value={data.combatStats.damage} />
+                <Field label="Range" value={data.combatStats.range} />
+                <StringList label="Features" items={data.combatStats.features} />
+              </>
+            )}
+            <Field label="Price" value={data.price} />
+            <Field label="Supply" value={data.supply} />
+            <Field label="Weight" value={data.weight} />
+            <Field label="Raw Materials" value={data.rawMaterials} />
+            <Field label="Time" value={data.time} />
+            <Field label="Talent" value={data.talent} />
+            <Field label="Tools" value={data.tools} />
+            <Field label="Effect" value={data.effect} />
           </>
         )}
 
@@ -365,6 +403,54 @@ export default function EntryDetail({ entry, references, onOpenReference }) {
             <StringList label="Features" items={data.features} />
           </>
         )}
+
+        {category === "Transport" && (
+          <>
+            <Field label="Name" value={data.name} />
+            <Field label="Price" value={data.price != null ? `${data.price} silver` : null} />
+            <Field label="Supply" value={data.supply} />
+            <Field label="Raw Materials" value={data.rawMaterials} />
+            <Field label="Time" value={data.time} />
+            <Field label="Talent" value={data.talent} />
+            <Field label="Tools" value={data.tools} />
+            <Field label="Effect" value={data.effect} />
+          </>
+        )}
+
+        {category === "Tools" && (
+          <>
+            <Field label="Name" value={data.name} />
+            <Field label="Price" value={data.price != null ? `${data.price} silver` : null} />
+            <Field label="Supply" value={data.supply} />
+            <Field label="Weight" value={data.weight} />
+            <Field label="Raw Materials" value={data.rawMaterials} />
+            <Field label="Time" value={data.time} />
+            <Field label="Talent" value={data.talent} />
+            <Field label="Tools" value={data.tools} />
+          </>
+        )}
+
+        {category === "Raw Materials" && (
+          <>
+            <Field label="Name" value={data.name} />
+            <Field label="Price" value={data.price != null ? `${data.price} silver` : null} />
+            <Field label="Shelf Life" value={data.shelfLife} />
+            <Field label="Raw Materials" value={data.rawMaterials} />
+            <Field label="Talent" value={data.talent} />
+            <Field label="Comment" value={data.comment} />
+          </>
+        )}
+
+        {category === "Animals" || category === "Services" && (
+          <>
+            <Field label="Name" value={data.name} />
+            <Field label="Price" value={data.price != null ? `${data.price} silver` : null} />
+            <Field label="Supply" value={data.supply} />
+            <Field label="Comment" value={data.comment} />
+          </>
+        )}
+
+
 
         {category === "Condition" && <StringList label="Effects" items={data.effects} />}
 
@@ -407,7 +493,7 @@ export default function EntryDetail({ entry, references, onOpenReference }) {
           </>
         )}
 
-        {(category === "Trade Good" || category.startsWith("Craftable")) && (
+        {(category === "Trade Good") && (
           <>
             <Field label="Price" value={data.price} />
             <Field label="Supply" value={data.supply} />
@@ -428,6 +514,17 @@ export default function EntryDetail({ entry, references, onOpenReference }) {
             <Field label="Requirement" value={data.requirement} />
             <Field label="Reputation" value={data.reputation} />
             <Field label="Effect" value={data.effect} />
+          </>
+        )}
+
+        {category === "Buildings" && (
+          <>
+            <Field label="Name" value={data.name} />
+            <Field label="Price" value={data.price != null ? `${data.price} silver` : null} />
+            <Field label="Raw Materials" value={data.rawMaterials} />
+            <Field label="Time" value={data.time} />
+            <Field label="Talent" value={data.talent} />
+            <Field label="Tools" value={data.tools} />
           </>
         )}
 

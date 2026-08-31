@@ -34,10 +34,10 @@ This writes topic files into `public/data/`:
 | `metadata.json` | Game info |
 | `characters.json` | Kin, professions, skills |
 | `talents.json` | Kin, profession, and general talents |
-| `combat.json` | Weapons, armor, shields, conditions |
+| `combat.json` | conditions |
 | `magic.json` | Spells, disciplines, magic mishaps |
 | `exploration.json` | Terrain, hiking, mishap tables |
-| `gear.json` | Trade goods and craftable items |
+| `gear.json` | Trade goods, Melee Weapons, Ranged Weapons, Armor, Transport, Tools, Raw Materials, Buildings, Animals |
 | `stronghold.json` | Functions and hirelings |
 | `critical-injuries.json` | Injury tables |
 | `rules.json` | Core, combat, travel, magic, and gameplay rules |
@@ -55,3 +55,16 @@ Then rebuild:
 ```bash
 npm run build
 ```
+
+Instruction on adding new section on modyfing already existing ones
+
+Adding new section
+1. Start by adding data to appropriate `json file`
+2. Update `sections.js` to create a reference between section and it's data
+3. Update `EntryDatail.jsx` with details structure based
+4. Update `buildIndex.js` so all data gets populated
+5. Update `README.md` documentation 
+
+Modifing already existing sections
+1. Add new items to `json file` you want to update
+2. update `EntryDetail.jsx` if you want to change the display information

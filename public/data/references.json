@@ -83,82 +83,82 @@
       },
       "skill_might": {
         "id": "skill_might",
-        "type": "skill",
+        "type": "skills",
         "name": "Might"
       },
       "skill_endurance": {
         "id": "skill_endurance",
-        "type": "skill",
+        "type": "skills",
         "name": "Endurance"
       },
       "skill_melee": {
         "id": "skill_melee",
-        "type": "skill",
+        "type": "skills",
         "name": "Melee"
       },
       "skill_crafting": {
         "id": "skill_crafting",
-        "type": "skill",
+        "type": "skills",
         "name": "Crafting"
       },
       "skill_stealth": {
         "id": "skill_stealth",
-        "type": "skill",
+        "type": "skills",
         "name": "Stealth"
       },
       "skill_sleight_of_hand": {
         "id": "skill_sleight_of_hand",
-        "type": "skill",
+        "type": "skills",
         "name": "Sleight of Hand"
       },
       "skill_move": {
         "id": "skill_move",
-        "type": "skill",
+        "type": "skills",
         "name": "Move"
       },
       "skill_marksmanship": {
         "id": "skill_marksmanship",
-        "type": "skill",
+        "type": "skills",
         "name": "Marksmanship"
       },
       "skill_scouting": {
         "id": "skill_scouting",
-        "type": "skill",
+        "type": "skills",
         "name": "Scouting"
       },
       "skill_lore": {
         "id": "skill_lore",
-        "type": "skill",
+        "type": "skills",
         "name": "Lore"
       },
       "skill_survival": {
         "id": "skill_survival",
-        "type": "skill",
+        "type": "skills",
         "name": "Survival"
       },
       "skill_insight": {
         "id": "skill_insight",
-        "type": "skill",
+        "type": "skills",
         "name": "Insight"
       },
       "skill_manipulation": {
         "id": "skill_manipulation",
-        "type": "skill",
+        "type": "skills",
         "name": "Manipulation"
       },
       "skill_performance": {
         "id": "skill_performance",
-        "type": "skill",
+        "type": "skills",
         "name": "Performance"
       },
       "skill_healing": {
         "id": "skill_healing",
-        "type": "skill",
+        "type": "skills",
         "name": "Healing"
       },
       "skill_animal_handling": {
         "id": "skill_animal_handling",
-        "type": "skill",
+        "type": "skills",
         "name": "Animal Handling"
       },
       "talent_adaptive": {

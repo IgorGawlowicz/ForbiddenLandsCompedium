@@ -5,7 +5,7 @@
       "name": "Human",
       "description": "Humans came to Ravenland as intruders. Your ancestors fought against the elves, dwarves, and orcs in the armies from Alderland. When the Blood Mist fell, your ancestors were forced to huddle together for ten generations. But now the Mist has lifted, and the world has opened up again.",
       "keyAttribute": "empathy",
-      "kinTalent": "talent_adaptive",
+      "kinTalent": "Adaptive",
       "typicalProfessions": [
         "druid",
         "fighter",
@@ -88,7 +88,7 @@
       "name": "Elf",
       "description": "At the dawn of time, you fell like a rain of glimmering rubies, scattered across the land by the Red Wanderer of the Heavens. Your task was to cover the barren land in life. You clothed yourself in flesh and brought plants from the ground. Ravenland is your heritage. The despicable ones have stolen it and befouled it. You will cleanse it.",
       "keyAttribute": "agility",
-      "kinTalent": "talent_inner_peace",
+      "kinTalent": "Inner Peace",
       "typicalProfessions": [
         "druid",
         "minstrel",
@@ -141,7 +141,7 @@
       "name": "Half-Elf",
       "description": "You are the best of two kin. Your elven ancestors taught you the ways of magic, granted you wisdom and long life. Your human ancestors gave you vigor. Both your ancestral kin have failed you. The half-elves are the crown of creation and you will strike forth to finally mold the world.",
       "keyAttribute": "wits",
-      "kinTalent": "talent_psychic_power",
+      "kinTalent": "Psychic power",
       "typicalProfessions": [
         "druid",
         "rogue",
@@ -194,7 +194,7 @@
       "name": "Dwarf",
       "description": "In the beginning, the god Huge gave your ancestors a small pebble and the task of building a world around it. They stoked their forges and sang their stone songs. The humans interrupted your holy task of building the world. You chase the vermin with weapon in hand, and the work continues.",
       "keyAttribute": "strength",
-      "kinTalent": "talent_true_grit",
+      "kinTalent": "True Grit",
       "typicalProfessions": [
         "fighter",
         "minstrel",
@@ -247,7 +247,7 @@
       "name": "Halfling",
       "description": "Everyone is happy and tubby in your family. You can't stand it anymore. You're going out into the world and never coming back again. You want blood on your knife and gold in your purse, to eat dangerously spicy food and see streets that no one cares to sweep.",
       "keyAttribute": "empathy",
-      "kinTalent": "talent_hard_to_catch",
+      "kinTalent": "Hard to Catch",
       "typicalProfessions": [
         "minstrel",
         "peddler",
@@ -300,7 +300,7 @@
       "name": "Wolfkin",
       "description": "Weaklings, all of them. You and your pack live as was intended. You hunt. You howl together. Enough is enough. You are leaving to teach the weaklings how everyone should live. And if someone says that the wolfkin did not roam the first forests, they will feel your claws at their throat.",
       "keyAttribute": "agility",
-      "kinTalent": "talent_hunting_instincts",
+      "kinTalent": "Hunting Instincts",
       "typicalProfessions": [
         "druid",
         "fighter",
@@ -353,7 +353,7 @@
       "name": "Orc",
       "description": "Elves and dwarves enslaved your ancestors. But when the war came, they needed the courage and strong arms of the orcs. Then they fled when the tide of war turned against them. Now, you are free. You will kill all the humans that have slaughtered your brothers. This is the time of the orcs.",
       "keyAttribute": "strength",
-      "kinTalent": "talent_unbreakable",
+      "kinTalent": "Unbreakable",
       "typicalProfessions": [
         "fighter",
         "hunter",
@@ -406,7 +406,7 @@
       "name": "Goblin",
       "description": "The elders say you are the dark brothers of the halflings. Like you give a shit! All you know is that you live while the lardbags don't even try. The world's out there, swollen with smells and flavor and silver and thrills. You'll be taking off into the dark.",
       "keyAttribute": "agility",
-      "kinTalent": "talent_sneaky",
+      "kinTalent": "Sneaky",
       "typicalProfessions": [
         "hunter",
         "rider",
@@ -1107,7 +1107,7 @@
   ],
   "skills": [
     {
-      "id": "might",
+      "id": "skill_might",
       "name": "Might",
       "attribute": "strength",
       "description": "You use MIGHT to lift, pull, push, or hold tight to something. If your roll succeeds, you perform this feat of strength.",
@@ -1120,7 +1120,7 @@
       ]
     },
     {
-      "id": "endurance",
+      "id": "skill_endurance",
       "name": "Endurance",
       "attribute": "strength",
       "description": "When the road is long and hard, when your legs can't carry you any longer, roll for ENDURANCE. Roll for this skill when you travel in extreme weather or when you are forced to suffer bitter cold.",
@@ -1138,7 +1138,7 @@
       ]
     },
     {
-      "id": "melee",
+      "id": "skill_melee",
       "name": "Melee",
       "attribute": "strength",
       "description": "To be able to defend yourself with weapon in hand is important to all adventurers. Roll MELEE when you attack or parry in close combat. If the roll succeeds, you hit your adversary and do Weapon Damage.",
@@ -1151,7 +1151,7 @@
       ]
     },
     {
-      "id": "crafting",
+      "id": "skill_crafting",
       "name": "Crafting",
       "attribute": "strength",
       "description": "You often have to make your own gear in the Forbidden Lands, and repair it if it breaks. To do so requires the CRAFTING skill.",
@@ -1164,7 +1164,7 @@
       ]
     },
     {
-      "id": "stealth",
+      "id": "skill_stealth",
       "name": "Stealth",
       "attribute": "agility",
       "description": "It is often wise to avoid combat and sneak past the enemy instead. Roll an opposed roll with your STEALTH skill against your adversary's SCOUT.",
@@ -1182,7 +1182,7 @@
       ]
     },
     {
-      "id": "sleight_of_hand",
+      "id": "skill_sleight_of_hand",
       "name": "Sleight of Hand",
       "attribute": "agility",
       "description": "When you are trying to steal the queen's jewel unnoticed, pick a lock, or perform any other action that requires fine motor skills, you roll SLEIGHT OF HAND.",
@@ -1195,7 +1195,7 @@
       ]
     },
     {
-      "id": "move",
+      "id": "skill_move",
       "name": "Move",
       "attribute": "agility",
       "description": "When you are going to jump, climb, move fast, or perform any other action that requires speed or motor control, you roll MOVE. You can also use MOVE to duck in close combat and run away from conflict.",
@@ -1213,7 +1213,7 @@
       ]
     },
     {
-      "id": "marksmanship",
+      "id": "skill_marksmanship",
       "name": "Marksmanship",
       "attribute": "agility",
       "description": "Using a bow and arrow, sling, or a simple rock, you can stop enemies at a distance. Roll MARKSMANSHIP when you throw or fire a weapon at an enemy at a distance.",
@@ -1226,7 +1226,7 @@
       ]
     },
     {
-      "id": "scouting",
+      "id": "skill_scouting",
       "name": "Scouting",
       "attribute": "wits",
       "description": "As an adventurer in the Forbidden Lands, you always have to be on your guard. You use your SCOUTING skill to discover anyone sneaking up on you. You can also use this skill when you see something at a distance and want to know more about it.",
@@ -1244,7 +1244,7 @@
       ]
     },
     {
-      "id": "lore",
+      "id": "skill_lore",
       "name": "Lore",
       "attribute": "wits",
       "description": "Myths and legends are not just tales to amuse around the campfire. They often contain vital knowledge. Roll for LORE when you want to know more about an adventure site, an important NPC or an artifact.",
@@ -1257,7 +1257,7 @@
       ]
     },
     {
-      "id": "survival",
+      "id": "skill_survival",
       "name": "Survival",
       "attribute": "wits",
       "description": "The Forbidden Lands are dangerous ground, where wild beasts roam the land. You can roll SURVIVAL in a number of different situations when you are traveling in the wilderness.",
@@ -1270,7 +1270,7 @@
       ]
     },
     {
-      "id": "insight",
+      "id": "skill_insight",
       "name": "Insight",
       "attribute": "wits",
       "description": "Being able to read other people and see through lies and deceit can be an important ability. Roll INSIGHT when someone is trying to MANIPULATE you. You can also use this skill to determine an NPC's state of mind.",
@@ -1288,7 +1288,7 @@
       ]
     },
     {
-      "id": "manipulation",
+      "id": "skill_manipulation",
       "name": "Manipulation",
       "attribute": "empathy",
       "description": "Life in the Forbidden Lands is bloody, but you can often reach your goals without violence, through charm, threats, or sensible reasoning. Make an opposed roll with your MANIPULATION against your adversary's INSIGHT.",
@@ -1306,7 +1306,7 @@
       ]
     },
     {
-      "id": "performance",
+      "id": "skill_performance",
       "name": "Performance",
       "attribute": "empathy",
       "description": "Singing and performing are highly valued in the Forbidden Lands. The PERFORMANCE skill can be used to recover Wits or Empathy, or to taunt enemies in combat.",
@@ -1319,7 +1319,7 @@
       ]
     },
     {
-      "id": "healing",
+      "id": "skill_healing",
       "name": "Healing",
       "attribute": "empathy",
       "description": "The Forbidden Lands are a dangerous place. The HEALING skill can be used to recover from being Broken, or to save a life after a critical injury.",
@@ -1332,7 +1332,7 @@
       ]
     },
     {
-      "id": "animal_handling",
+      "id": "skill_animal_handling",
       "name": "Animal Handling",
       "attribute": "empathy",
       "description": "The ANIMAL HANDLING skill can be used to ride mounts, command tame animals, and tame wild animals. It replaces MOVE when you attempt difficult maneuvers on beastback.",

@@ -6,19 +6,14 @@
       "rawMaterials": "200 Stone, 40 Wood",
       "tools": "Sledgehammer, saw",
       "time": "One week",
+      "reputation": null,
       "requirement": "Fireplace, Builder talent",
-      "effect": "Each Quarter Day that the BAKERY is staffed, up to a dozen units of FLOUR can be converted into FOOD (bread).",
+      "effect": "Each Quarter Day that the BAKERY is staffed by a PC or NPC with the CHEF talent, or by the BAKER hireling, up to a dozen units of FLOUR can be converted into an equal number of units of FOOD (bread).",
       "references": [
-        {
-          "targetId": "talent_builder",
-          "type": "talent",
-          "context": "Requires Builder talent"
-        },
-        {
-          "targetId": "function_fireplace",
-          "type": "function",
-          "context": "Requires Fireplace"
-        }
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"},
+        {"targetId": "function_fireplace", "type": "function", "context": "Requires Fireplace"},
+        {"targetId": "talent_chef", "type": "talent", "context": "Can be staffed by someone with Chef talent"},
+        {"targetId": "hireling_baker", "type": "hireling", "context": "Can be staffed by Baker"}
       ]
     },
     {
@@ -28,64 +23,50 @@
       "tools": "Saw, hammer",
       "time": "One day",
       "reputation": 1,
-      "requirement": "Successful ANIMAL HANDLING roll",
-      "effect": "Contains about a dozen pigeons. These can be transported in cages during journeys. When a homing pigeon is released, it flies home to the DOVECOTE.",
+      "requirement": "Successful ANIMAL HANDLING roll to catch and tame the pigeons",
+      "effect": "Contains about a dozen pigeons. These can be transported in cages during journeys. When a homing pigeon is released, it flies home to the DOVECOTE in the stronghold.",
       "references": [
-        {
-          "targetId": "skill_animal_handling",
-          "type": "skill",
-          "context": "Requires Animal Handling roll"
-        }
+        {"targetId": "skill_animal_handling", "type": "skill", "context": "Requires Animal Handling roll"}
       ]
     },
     {
       "id": "function_dungeon",
       "name": "Dungeon",
-      "rawMaterials": "50 Stone, 20 Iron",
+      "rawMaterials": "70 Stone, 20 Iron",
       "tools": "Sledgehammer, saw, hammer",
       "time": "One week",
       "reputation": 1,
-      "effect": "Holds up to four prisoners securely locked away.",
+      "requirement": null,
+      "effect": "Holds up to four prisoners securely locked away. As long as a PC or the JAILER hireling watches the prisoners, they have slim chances of escape.",
       "references": [
-        {
-          "targetId": "hireling_jailer",
-          "type": "hireling",
-          "context": "Can be staffed by Jailer"
-        }
+        {"targetId": "hireling_jailer", "type": "hireling", "context": "Can be staffed by Jailer"}
       ]
     },
     {
       "id": "function_field",
       "name": "Field",
-      "rawMaterials": "-",
+      "rawMaterials": null,
       "tools": "Pickaxe and shovel",
       "time": "One month",
-      "effect": "At one occasion during the FALL, you can harvest 300 units of GRAIN. The work takes one week and can be done by a PC or a FARMER.",
+      "reputation": null,
+      "requirement": null,
+      "effect": "At one occasion during the FALL, you can harvest 300 units of GRAIN. The work takes one week and can be done by a PC or a FARMER hireling. Several people can share the work.",
       "references": [
-        {
-          "targetId": "hireling_farmer",
-          "type": "hireling",
-          "context": "Can be staffed by Farmer"
-        }
+        {"targetId": "hireling_farmer", "type": "hireling", "context": "Can be staffed by Farmer"}
       ]
     },
     {
       "id": "function_fireplace",
       "name": "Fireplace",
       "rawMaterials": "20 Stone",
+      "tools": null,
       "time": "One day",
-      "effect": "Eliminates the effects of cold and darkness in the stronghold.",
+      "reputation": null,
+      "requirement": null,
+      "effect": "Eliminates the effects of cold (see page 111) and darkness (see page 112) in the stronghold.",
       "references": [
-        {
-          "targetId": "condition_cold",
-          "type": "condition",
-          "context": "Protects against cold"
-        },
-        {
-          "targetId": "rule_darkness",
-          "type": "rule",
-          "context": "Eliminates darkness"
-        }
+        {"targetId": "condition_cold", "type": "condition", "context": "Protects against cold"},
+        {"targetId": "rule_darkness", "type": "rule", "context": "Eliminates darkness"}
       ]
     },
     {
@@ -96,44 +77,459 @@
       "time": "One week",
       "reputation": 1,
       "requirement": "Fireplace, Builder talent",
-      "effect": "Each Quarter Day staffed, up to a dozen units of IRON ORE can be turned into IRON.",
+      "effect": "Each Quarter Day during which the FORGE is staffed by a PC or an NPC with the SMITH talent, or the hireling of the same name, up to a dozen units of IRON ORE can be turned into the same number of units of IRON.",
       "references": [
-        {
-          "targetId": "talent_builder",
-          "type": "talent",
-          "context": "Requires Builder talent"
-        },
-        {
-          "targetId": "function_fireplace",
-          "type": "function",
-          "context": "Requires Fireplace"
-        },
-        {
-          "targetId": "hireling_smith",
-          "type": "hireling",
-          "context": "Can be staffed by Smith"
-        }
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"},
+        {"targetId": "function_fireplace", "type": "function", "context": "Requires Fireplace"},
+        {"targetId": "talent_smith", "type": "talent", "context": "Can be staffed by someone with Smith talent"},
+        {"targetId": "hireling_smith", "type": "hireling", "context": "Can be staffed by Smith"}
+      ]
+    },
+    {
+      "id": "function_gallows",
+      "name": "Gallows",
+      "rawMaterials": "20 Wood",
+      "tools": "Saw, hammer",
+      "time": "One day",
+      "reputation": 1,
+      "requirement": null,
+      "effect": "A PC or the EXECUTIONER hireling can execute people at the GALLOWS. A defenseless person can be killed without requiring a coup de grace (see page 108). After a public execution, the risk of unwelcome visitors decreases. Your Reputation score counts as two steps lower for the next roll for events at the stronghold.",
+      "references": [
+        {"targetId": "hireling_executioner", "type": "hireling", "context": "Can be staffed by Executioner"},
+        {"targetId": "rule_coup_de_grace", "type": "rule", "context": "No coup de grace required"},
+        {"targetId": "page_108", "type": "reference", "context": "Coup de grace rules"},
+        {"targetId": "page_12", "type": "reference", "context": "Event roll rules in Gamemaster's Guide"}
+      ]
+    },
+    {
+      "id": "function_garden",
+      "name": "Garden",
+      "rawMaterials": null,
+      "tools": "Pickaxe and shovel",
+      "time": "One month",
+      "reputation": null,
+      "requirement": null,
+      "effect": "During the Summer and Spring, you can harvest 10 units of VEGETABLES per week from the GARDEN. The work takes one Quarter Day and can be carried out by a PC or a FARMER.",
+      "references": [
+        {"targetId": "hireling_farmer", "type": "hireling", "context": "Can be staffed by Farmer"}
+      ]
+    },
+    {
+      "id": "function_guard_tower",
+      "name": "Guard Tower",
+      "rawMaterials": "200 Wood or 400 Stone",
+      "tools": "Saw and hammer (sledgehammer and pickaxe if built of Stone)",
+      "time": "Two weeks",
+      "reputation": null,
+      "requirement": "Builder talent",
+      "effect": "Gives +2 to SCOUTING and increases the Defense Rating of the stronghold by +1 (see page 179).",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"},
+        {"targetId": "skill_scouting", "type": "skill", "context": "+2 to Scouting"},
+        {"targetId": "rule_stronghold_battles", "type": "rule", "context": "Increases Defense Rating"}
+      ]
+    },
+    {
+      "id": "function_inn",
+      "name": "Inn",
+      "rawMaterials": "250 Wood or 500 Stone",
+      "tools": "Saw and hammer (sledgehammer and pickaxe if built of Stone)",
+      "time": "One week",
+      "reputation": 1,
+      "requirement": "Builder talent",
+      "effect": "Each Quarter Day during which the INN is staffed by a PC or the INNKEEPER hireling, up to a dozen units of MEAT or VEGETABLES can be turned into an equal number of units of FOOD.",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"},
+        {"targetId": "hireling_innkeeper", "type": "hireling", "context": "Can be staffed by Innkeeper"}
+      ]
+    },
+    {
+      "id": "function_library",
+      "name": "Library",
+      "rawMaterials": "1000 Wood",
+      "tools": "Saw, hammer",
+      "time": "One week",
+      "reputation": 1,
+      "requirement": "A sizable collection of books (GM's determination)",
+      "effect": "Gives Gear Bonus +2 to LORE during a visit.",
+      "references": [
+        {"targetId": "skill_lore", "type": "skill", "context": "+2 to Lore"}
+      ]
+    },
+    {
+      "id": "function_marketplace",
+      "name": "Marketplace",
+      "rawMaterials": "60 Wood",
+      "tools": "Saw, hammer",
+      "time": "One week",
+      "reputation": 1,
+      "requirement": null,
+      "effect": "The traders in your stronghold can offer all kinds of goods. The supply is the same as in a normal VILLAGE (see page 179). You don't need to pay any salary to the peddlers.",
+      "references": [
+        {"targetId": "page_179", "type": "reference", "context": "Village supply rules"}
+      ]
+    },
+    {
+      "id": "function_mill",
+      "name": "Mill",
+      "rawMaterials": "400 Wood, 10 Stone",
+      "tools": "Saw, hammer",
+      "time": "Two weeks",
+      "reputation": null,
+      "requirement": "Builder talent",
+      "effect": "Converts up to a dozen units of GRAIN to FLOUR each Quarter Day, assuming it's staffed by a PC or a MILLER.",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"},
+        {"targetId": "hireling_miller", "type": "hireling", "context": "Can be staffed by Miller"}
+      ]
+    },
+    {
+      "id": "function_mine",
+      "name": "Mine",
+      "rawMaterials": "60 Wood (for tunnel supports)",
+      "tools": "Sledgehammer, pickaxe, shovel",
+      "time": "One month",
+      "reputation": 1,
+      "requirement": "Builder talent",
+      "effect": "Up to a dozen people can work in the MINE at the same time. Each miner produces two units of IRON ORE per Quarter Day. Roll one Gear Die for each week of work. If you roll a 1, there is a tunnel collapse. Roll another Gear Die for each worker in the mine. Another 1 means that the worker is trapped in the collapse.",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"},
+        {"targetId": "hireling_miner", "type": "hireling", "context": "Can be staffed by Miner"}
+      ]
+    },
+    {
+      "id": "function_moat",
+      "name": "Moat",
+      "rawMaterials": null,
+      "tools": "Pickaxe and shovel",
+      "time": "One month",
+      "reputation": 1,
+      "requirement": "Ramparts, Builder talent",
+      "effect": "Increases the Defense Rating of the stronghold by +1.",
+      "references": [
+        {"targetId": "function_ramparts", "type": "function", "context": "Requires Ramparts"},
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"},
+        {"targetId": "rule_stronghold_battles", "type": "rule", "context": "Increases Defense Rating"}
+      ]
+    },
+    {
+      "id": "function_pasture",
+      "name": "Pasture",
+      "rawMaterials": "20 Wood",
+      "tools": null,
+      "time": "One day",
+      "reputation": null,
+      "requirement": "Up to a dozen cows, which must be bought or stolen separately",
+      "effect": "Once per day, a PC or a FARMER can milk the cows. This takes a Quarter Day and gives one unit of FOOD per cow. You can slaughter cows at any time, providing eight units of MEAT per cow. If you have a bull, D6 calves are born in the PASTURE each year.",
+      "references": [
+        {"targetId": "hireling_farmer", "type": "hireling", "context": "Can be staffed by Farmer"},
+        {"targetId": "animal_cow", "type": "animal", "context": "Requires cows"}
+      ]
+    },
+    {
+      "id": "function_pigsty",
+      "name": "Pigsty",
+      "rawMaterials": "100 Wood",
+      "tools": "Saw, hammer",
+      "time": "One day",
+      "reputation": null,
+      "requirement": "Up to a dozen pigs, which must be bought or stolen separately",
+      "effect": "You can slaughter the pigs at any time. This gives six units of MEAT per pig. 2D6 piglets are born in the PIGSTY each year.",
+      "references": [
+        {"targetId": "animal_pig", "type": "animal", "context": "Requires pigs"}
+      ]
+    },
+    {
+      "id": "function_portcullis",
+      "name": "Portcullis",
+      "rawMaterials": "100 Iron",
+      "tools": null,
+      "time": "One week",
+      "reputation": null,
+      "requirement": "Ramparts, Forge, Builder talent",
+      "effect": "Increases the Defense Rating of the stronghold by +1 (see page 175).",
+      "references": [
+        {"targetId": "function_ramparts", "type": "function", "context": "Requires Ramparts"},
+        {"targetId": "function_forge", "type": "function", "context": "Requires Forge"},
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"},
+        {"targetId": "rule_stronghold_battles", "type": "rule", "context": "Increases Defense Rating"}
+      ]
+    },
+    {
+      "id": "function_quarry",
+      "name": "Quarry",
+      "rawMaterials": null,
+      "tools": "Sledgehammer, pickaxe, shovel",
+      "time": "One day",
+      "reputation": null,
+      "requirement": null,
+      "effect": "Up to a dozen people can work in the QUARRY at the same time. Each worker produces two units of STONE per Quarter Day.",
+      "references": [
+        {"targetId": "hireling_quarry_worker", "type": "hireling", "context": "Can be staffed by Quarry Worker"}
       ]
     },
     {
       "id": "function_ramparts",
       "name": "Ramparts",
       "rawMaterials": "600 Stone",
+      "tools": null,
       "time": "One month",
       "reputation": 1,
       "requirement": "Builder talent",
       "effect": "Increases the Defense Rating of the stronghold by +2.",
       "references": [
-        {
-          "targetId": "talent_builder",
-          "type": "talent",
-          "context": "Requires Builder talent"
-        },
-        {
-          "targetId": "rule_stronghold_battles",
-          "type": "rule",
-          "context": "Increases Defense Rating"
-        }
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"},
+        {"targetId": "rule_stronghold_battles", "type": "rule", "context": "Increases Defense Rating"}
+      ]
+    },
+    {
+      "id": "function_root_cellar",
+      "name": "Root Cellar",
+      "rawMaterials": "200 Stone",
+      "tools": "Sledgehammer, pickaxe",
+      "time": "One week",
+      "reputation": null,
+      "requirement": "Builder talent",
+      "effect": "In the ROOT CELLAR, GRAIN, FLOUR, MEAT, VEGETABLES, and FOOD can be stored ten times longer without spoiling (see page 192).",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"},
+        {"targetId": "page_192", "type": "reference", "context": "Spoilage rules"}
+      ]
+    },
+    {
+      "id": "function_scriptorium",
+      "name": "Scriptorium",
+      "rawMaterials": "100 Wood",
+      "tools": "Saw, hammer",
+      "time": "One week",
+      "reputation": 1,
+      "requirement": "Ink and feather, Builder talent",
+      "effect": "Gives Gear Bonus +2 to a magic user who writes down a spell in a grimoire (see page 120).",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"},
+        {"targetId": "item_ink_quill", "type": "item", "context": "Requires Ink and feather"},
+        {"targetId": "page_120", "type": "reference", "context": "Grimoire rules"}
+      ]
+    },
+    {
+      "id": "function_sheepfold",
+      "name": "Sheepfold",
+      "rawMaterials": "20 Wood",
+      "tools": null,
+      "time": "One day",
+      "reputation": null,
+      "requirement": "Up to a dozen sheep, which must be bought or stolen separately",
+      "effect": "Twice per year, the sheep can be sheared by a PC or a FARMER. This takes one Quarter Day and gives two units of WOOL per sheep in the herd. You can slaughter the sheep at any time, giving five units of MEAT per sheep. D6 lambs are born in the SHEEPFOLD each year.",
+      "references": [
+        {"targetId": "hireling_farmer", "type": "hireling", "context": "Can be staffed by Farmer"},
+        {"targetId": "animal_sheep", "type": "animal", "context": "Requires sheep"}
+      ]
+    },
+    {
+      "id": "function_shooting_range",
+      "name": "Shooting Range",
+      "rawMaterials": "20 Wood",
+      "tools": "Saw, hammer",
+      "time": "One day",
+      "reputation": null,
+      "requirement": null,
+      "effect": "If you practice on the SHOOTING RANGE for a Quarter Day, you gain one extra XP that can only be used to increase your MARKSMANSHIP skill level. You can only gain one such bonus XP between each skill level increase.",
+      "references": [
+        {"targetId": "skill_marksmanship", "type": "skill", "context": "Bonus XP for Marksmanship"}
+      ]
+    },
+    {
+      "id": "function_shrine",
+      "name": "Shrine",
+      "rawMaterials": "80 Wood or 80 Stone",
+      "tools": "Saw and hammer (sledgehammer and pickaxe if built of Stone)",
+      "time": "One week",
+      "reputation": 1,
+      "requirement": "Builder talent",
+      "effect": "Gives each PC one additional Willpower Point when you return to your stronghold from a journey.",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"},
+        {"targetId": "resource_willpower", "type": "resource", "context": "Grants Willpower Points"}
+      ]
+    },
+    {
+      "id": "function_stables",
+      "name": "Stables",
+      "rawMaterials": "400 Wood",
+      "tools": "Saw, hammer",
+      "time": "Two days",
+      "reputation": null,
+      "requirement": null,
+      "effect": "Protects and feeds all riding animals in the stronghold.",
+      "references": [
+        {"targetId": "animal_riding_horse", "type": "animal", "context": "Houses riding animals"}
+      ]
+    },
+    {
+      "id": "function_tailor_shop",
+      "name": "Tailor Shop",
+      "rawMaterials": "100 Wood",
+      "tools": "Saw, hammer",
+      "time": "Two days",
+      "reputation": null,
+      "requirement": "Builder talent",
+      "effect": "Can turn up to a dozen units of WOOL into an equal number of units of CLOTH per Quarter Day, assuming the TAILOR SHOP is staffed by a PC or an NPC with the TAILOR talent or the hireling of the same name. Also gives a Gear Bonus +2 to CRAFTING clothes and other cloth items.",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"},
+        {"targetId": "talent_tailor", "type": "talent", "context": "Can be staffed by someone with Tailor talent"},
+        {"targetId": "hireling_tailor", "type": "hireling", "context": "Can be staffed by Tailor"}
+      ]
+    },
+    {
+      "id": "function_tannery",
+      "name": "Tannery",
+      "rawMaterials": "100 Wood",
+      "tools": "Saw, hammer",
+      "time": "Two days",
+      "reputation": null,
+      "requirement": null,
+      "effect": "In each Quarter Day in which the TANNERY is staffed by a PC or NPC with the TANNER talent, or a hireling of the same name, up to a dozen units of PELTS can be converted into an equal amount of LEATHER.",
+      "references": [
+        {"targetId": "talent_tanner", "type": "talent", "context": "Can be staffed by someone with Tanner talent"},
+        {"targetId": "hireling_tanner", "type": "hireling", "context": "Can be staffed by Tanner"}
+      ]
+    },
+    {
+      "id": "function_training_grounds",
+      "name": "Training Grounds",
+      "rawMaterials": "40 Wood",
+      "tools": "Saw, hammer",
+      "time": "Two days",
+      "reputation": null,
+      "requirement": null,
+      "effect": "If you practice on the TRAINING GROUNDS for a Quarter Day, you gain one extra XP that can only be used to increase your MELEE skill level. You can only gain one such bonus XP between each skill level increase.",
+      "references": [
+        {"targetId": "skill_melee", "type": "skill", "context": "Bonus XP for Melee"}
+      ]
+    },
+    {
+      "id": "function_vault",
+      "name": "Vault",
+      "rawMaterials": "200 Stone, 100 Wood, 10 Iron",
+      "tools": "Sledgehammer, pickaxe, saw, hammer",
+      "time": "Two weeks",
+      "reputation": null,
+      "requirement": "Builder talent",
+      "effect": "In the VAULT, valuables can be stored safely. The ironclad wooden door has Armor Rating 12 and can take 50 points of damage before giving in.",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"}
+      ]
+    },
+    {
+      "id": "function_well",
+      "name": "Well",
+      "rawMaterials": "50 Stone",
+      "tools": "Sledgehammer, shovel",
+      "time": "Two weeks",
+      "reputation": null,
+      "requirement": null,
+      "effect": "Everyone in the stronghold has free access to WATER and can fill their waterskins to Resource Die D12 at any time.",
+      "references": [
+        {"targetId": "item_waterskin", "type": "item", "context": "Can fill waterskins"},
+        {"targetId": "resource_water", "type": "resource", "context": "Provides water"}
+      ]
+    }
+  ],
+      "buildings": [
+    {
+      "id": "building_cottage",
+      "name": "Cottage",
+      "price": "10 gold",
+      "rawMaterials": "200 Wood",
+      "time": "One Week",
+      "talent": "Builder",
+      "tools": "Saw and hammer",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"}
+      ]
+    },
+    {
+      "id": "building_tower",
+      "name": "Tower",
+      "price": "20 gold",
+      "rawMaterials": "400 Stone or 200 Wood",
+      "time": "Two Weeks",
+      "talent": "Builder",
+      "tools": "Sledgehammer and pickaxe or saw and hammer",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"}
+      ]
+    },
+    {
+      "id": "building_stone_house",
+      "name": "Stone House",
+      "price": "30 gold",
+      "rawMaterials": "600 Stone",
+      "time": "One Month",
+      "talent": "Builder",
+      "tools": "Sledgehammer and pickaxe",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"}
+      ]
+    },
+    {
+      "id": "building_farm",
+      "name": "Farm",
+      "price": "50 gold",
+      "rawMaterials": "400 Wood",
+      "time": "One Month",
+      "talent": "Builder",
+      "tools": "Saw and hammer",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"}
+      ]
+    },
+    {
+      "id": "building_fort",
+      "name": "Fort",
+      "price": "250 gold",
+      "rawMaterials": "1,000 Wood and 200 Stone",
+      "time": "Two Months",
+      "talent": "Builder",
+      "tools": "Sledgehammer, pickaxe, saw, hammer",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"}
+      ]
+    },
+    {
+      "id": "building_fortress",
+      "name": "Fortress",
+      "price": "1000 gold",
+      "rawMaterials": "1,000 Wood and 5,000 Stone",
+      "time": "One Year",
+      "talent": "Builder",
+      "tools": "Sledgehammer, pickaxe, saw, hammer",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"}
+      ]
+    },
+    {
+      "id": "building_castle",
+      "name": "Castle",
+      "price": "3000 gold",
+      "rawMaterials": "1,000 Wood and 20,000 Stone",
+      "time": "Five Years",
+      "talent": "Builder",
+      "tools": "Sledgehammer, pickaxe, saw, hammer",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"}
+      ]
+    },
+    {
+      "id": "building_palace",
+      "name": "Palace",
+      "price": "10000 gold",
+      "rawMaterials": "2,000 Wood and 50,000 Stone",
+      "time": "Ten Years",
+      "talent": "Builder",
+      "tools": "Sledgehammer, pickaxe, saw, hammer",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"}
       ]
     }
   ],
@@ -153,16 +549,86 @@
       ]
     },
     {
+      "id": "hireling_bowyer",
+      "name": "Bowyer",
+      "salary": "1 silver",
+      "supply": "Uncommon",
+      "effect": "Can craft arrows, bows, slings and crossbows for you. A BOWYER'S CRAFTING ROLLS SUCCEED AUTOMATICALLY, WITH ONE X.",
+      "references": [
+        {
+          "targetId": "talent_bowyer",
+          "type": "talent",
+          "context": "Has Bowyer talent"
+        }
+      ]
+    },
+    {
+      "id": "hireling_carpenter",
+      "name": "Carpenter",
+      "salary": "7 copper",
+      "supply": "Uncommon",
+      "effect": "Can craft items and functions made from WOOD. A CARPENTER'S CRAFTING ROLLS SUCCEED AUTOMATICALLY, WITH ONE X.",
+      "references": []
+    },
+    {
+      "id": "hireling_executioner",
+      "name": "Executioner",
+      "salary": "1 silver per execution",
+      "supply": "Common",
+      "effect": "Executes prisoners at the GALLOWS.",
+      "references": [
+        {
+          "targetId": "function_gallows",
+          "type": "function",
+          "context": "Staffs Gallows"
+        }
+      ]
+    },
+    {
+      "id": "hireling_farmer",
+      "name": "Farmer",
+      "salary": "5 copper",
+      "supply": "Common",
+      "effect": "Staffs the SHEEPFOLD, GARDENS AND FIELDS.",
+      "references": [
+        {
+          "targetId": "function_sheepfold",
+          "type": "function",
+          "context": "Staffs Sheepfold"
+        },
+        {
+          "targetId": "function_garden",
+          "type": "function",
+          "context": "Staffs Gardens"
+        },
+        {
+          "targetId": "function_field",
+          "type": "function",
+          "context": "Staffs Fields"
+        }
+      ]
+    },
+    {
       "id": "hireling_guard",
       "name": "Guard",
       "salary": "1 silver",
       "supply": "Common",
-      "effect": "An armed guard who watches your stronghold. GUARDS affect the Defense Rating of your stronghold.",
+      "effect": "An armed guard who watches your stronghold. Stats as for a typical soldier (see page 181 of the Gamemaster's Guide). GUARDS affect the Defense Rating of your stronghold (see page 175). Your stronghold can have several GUARDS. A GUARD is always on call, even when off duty.",
       "references": [
         {
           "targetId": "rule_stronghold_battles",
           "type": "rule",
           "context": "Increases Defense Rating"
+        },
+        {
+          "targetId": "page_175",
+          "type": "reference",
+          "context": "Defense Rating rules"
+        },
+        {
+          "targetId": "page_181",
+          "type": "reference",
+          "context": "Soldier stats in Gamemaster's Guide"
         }
       ]
     },
@@ -171,12 +637,12 @@
       "name": "Handyman",
       "salary": "3 copper",
       "supply": "Common",
-      "effect": "Handles the general upkeep of the stronghold.",
+      "effect": "Handles the general upkeep of the stronghold (see page 164).",
       "references": [
         {
-          "targetId": "rule_stronghold_upkeep",
-          "type": "rule",
-          "context": "Manages upkeep"
+          "targetId": "page_164",
+          "type": "reference",
+          "context": "Stronghold upkeep rules"
         }
       ]
     },
@@ -185,7 +651,7 @@
       "name": "Hunter",
       "salary": "6 copper",
       "supply": "Common",
-      "effect": "Produces one unit of MEAT and PELT per Quarter Day's work in the wilderness.",
+      "effect": "Produces one unit of MEAT and PELT per Quarter Day's work in the wilderness. Roll one Base Die for each HUNTER each week. If you roll ●, the hunter is attacked by a wild beast. Roll the die again - if you roll ●, the HUNTER is killed.",
       "references": [
         {
           "targetId": "rule_hunt",
@@ -195,11 +661,58 @@
       ]
     },
     {
+      "id": "hireling_innkeeper",
+      "name": "Innkeeper",
+      "salary": "12 copper",
+      "supply": "Uncommon",
+      "effect": "Staffs the INN.",
+      "references": [
+        {
+          "targetId": "function_inn",
+          "type": "function",
+          "context": "Staffs Inn"
+        }
+      ]
+    },
+    {
+      "id": "hireling_jailer",
+      "name": "Jailer",
+      "salary": "8 copper",
+      "supply": "Common",
+      "effect": "Guards the DUNGEON.",
+      "references": [
+        {
+          "targetId": "function_dungeon",
+          "type": "function",
+          "context": "Guards Dungeon"
+        }
+      ]
+    },
+    {
+      "id": "hireling_lumberjack",
+      "name": "Lumberjack",
+      "salary": "4 copper",
+      "supply": "Uncommon",
+      "effect": "Produces two units of WOOD per Quarter Day's work in the FOREST or DARK FOREST terrain types.",
+      "references": [
+        {
+          "targetId": "terrain_forest",
+          "type": "terrain",
+          "context": "Works in Forest"
+        },
+        {
+          "targetId": "terrain_dark_forest",
+          "type": "terrain",
+          "context": "Works in Dark Forest"
+        }
+      ]
+    },
+    {
       "id": "hireling_master_builder",
       "name": "Master Builder",
       "salary": "2 silver",
       "supply": "Uncommon",
-      "effect": "Can build functions in the stronghold. The MASTER BUILDER automatically succeeds at building a function.",
+      "effect": "Can build functions in the stronghold. The MASTER BUILDER has the BUILDER talent (see page 74) and access to all of the tools on page 192. The MASTER BUILDER automatically succeeds at building a function. No dice are rolled.",
       "references": [
         {
           "targetId": "talent_builder",
@@ -210,6 +723,58 @@
           "targetId": "rule_stronghold_functions",
           "type": "rule",
           "context": "Builds functions"
+        },
+        {
+          "targetId": "page_74",
+          "type": "reference",
+          "context": "Builder talent rules"
+        },
+        {
+          "targetId": "page_192",
+          "type": "reference",
+          "context": "Tools reference"
+        }
+      ]
+    },
+    {
+      "id": "hireling_miller",
+      "name": "Miller",
+      "salary": "8 copper",
+      "supply": "Common",
+      "effect": "Staffs the MILL.",
+      "references": [
+        {
+          "targetId": "function_mill",
+          "type": "function",
+          "context": "Staffs Mill"
+        }
+      ]
+    },
+    {
+      "id": "hireling_miner",
+      "name": "Miner",
+      "salary": "4 copper",
+      "supply": "Common",
+      "effect": "Works in the MINE.",
+      "references": [
+        {
+          "targetId": "function_mine",
+          "type": "function",
+          "context": "Works in Mine"
+        }
+      ]
+    },
+    {
+      "id": "hireling_quarry_worker",
+      "name": "Quarry Worker",
+      "salary": "3 copper",
+      "supply": "Common",
+      "effect": "Works in the QUARRY.",
+      "references": [
+        {
+          "targetId": "function_quarry",
+          "type": "function",
+          "context": "Works in Quarry"
         }
       ]
     },
@@ -229,6 +794,44 @@
           "targetId": "talent_smith",
           "type": "talent",
           "context": "Has Smith talent"
+        }
+      ]
+    },
+    {
+      "id": "hireling_tanner",
+      "name": "Tanner",
+      "salary": "6 copper",
+      "supply": "Uncommon",
+      "effect": "Staffs the TANNERY. Can also craft leather armor and other leather items. A TANNER'S CRAFTING rolls succeed automatically, with one ✗.",
+      "references": [
+        {
+          "targetId": "function_tannery",
+          "type": "function",
+          "context": "Staffs Tannery"
+        },
+        {
+          "targetId": "talent_tanner",
+          "type": "talent",
+          "context": "Has Tanner talent"
+        }
+      ]
+    },
+    {
+      "id": "hireling_tailor",
+      "name": "Tailor",
+      "salary": "8 copper",
+      "supply": "Common",
+      "effect": "Staffs the TAILOR SHOP. Can also sew clothes and other items made from cloth. A TAILOR'S CRAFTING rolls succeed automatically, with one ✗.",
+      "references": [
+        {
+          "targetId": "function_tailor_shop",
+          "type": "function",
+          "context": "Staffs Tailor Shop"
+        },
+        {
+          "targetId": "talent_tailor",
+          "type": "talent",
+          "context": "Has Tailor talent"
         }
       ]
     }

@@ -36,10 +36,6 @@ export const NAV_SECTIONS = [
     id: "combat",
     label: "Combat",
     groups: [
-      { id: "melee", label: "Melee Weapons", filter: (e) => e.category === "Melee Weapon" },
-      { id: "ranged", label: "Ranged Weapons", filter: (e) => e.category === "Ranged Weapon" },
-      { id: "armor", label: "Armor", filter: (e) => e.category === "Armor" },
-      { id: "shield", label: "Shields", filter: (e) => e.category === "Shield" },
       { id: "condition", label: "Conditions", filter: (e) => e.category === "Condition" },
     ],
   },
@@ -79,9 +75,14 @@ export const NAV_SECTIONS = [
     label: "Gear",
     groups: [
       { id: "trade", label: "Trade Goods", filter: (e) => e.category === "Trade Good" },
-      { id: "craft-melee", label: "Melee Weapons", filter: (e) => e.category === "Craftable Melee Weapon" },
-      { id: "craft-ranged", label: "Ranged Weapons", filter: (e) => e.category === "Craftable Ranged Weapon" },
-      { id: "craft-armor", label: "Armor", filter: (e) => e.category === "Craftable Armor" },
+      { id: "craft-melee", label: "Melee Weapons", filter: (e) => e.category === "Melee Weapon" },
+      { id: "craft-ranged", label: "Ranged Weapons", filter: (e) => e.category === "Ranged Weapon" },
+      { id: "craft-armor", label: "Armor", filter: (e) => e.category === "Armor" },
+      { id: "meansOfTransportation", label: "Transport", filter: (e) => e.category === "Transport" },
+      { id: "tools", label: "Tools", filter: (e) => e.category === "Tools" },
+      { id: "rawMaterials", label: "Raw Materials", filter: (e) => e.category === "Raw Materials" },
+      { id: "animals", label: "Animals", filter: (e) => e.category === "Animals" },
+      { id: "services", label: "Services", filter: (e) => e.category === "Services" },
     ],
   },
   {
@@ -89,6 +90,7 @@ export const NAV_SECTIONS = [
     label: "Stronghold",
     groups: [
       { id: "functions", label: "Functions", filter: (e) => e.category === "Stronghold Function" },
+      { id: "buildings", label: "Buildings", filter: (e) => e.category === "Buildings" },
       { id: "hirelings", label: "Hirelings", filter: (e) => e.category === "Hireling" },
     ],
   },

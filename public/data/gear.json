@@ -12,16 +12,8 @@
       "tools": "Forge, knife",
       "effect": "Increases the Arrows Resource Die by one step.",
       "references": [
-        {
-          "targetId": "talent_smith",
-          "type": "talent",
-          "context": "Requires Smith talent"
-        },
-        {
-          "targetId": "talent_bowyer",
-          "type": "talent",
-          "context": "Requires Bowyer talent"
-        }
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_bowyer", "type": "talent", "context": "Requires Bowyer talent"}
       ]
     },
     {
@@ -34,13 +26,9 @@
       "time": "Quarter Day",
       "talent": "Bowyer",
       "tools": "Knife",
-      "effect": "Increases the Arrows Resource Die by one step.",
+      "effect": "Increases the Arrows Resource Die by one step. Armor counts double.",
       "references": [
-        {
-          "targetId": "talent_bowyer",
-          "type": "talent",
-          "context": "Requires Bowyer talent"
-        }
+        {"targetId": "talent_bowyer", "type": "talent", "context": "Requires Bowyer talent"}
       ]
     },
     {
@@ -53,12 +41,9 @@
       "time": "Quarter Day",
       "talent": "Tailor",
       "tools": "Knife",
+      "effect": "Does not encumber the wearer.",
       "references": [
-        {
-          "targetId": "talent_tailor",
-          "type": "talent",
-          "context": "Requires Tailor talent"
-        }
+        {"targetId": "talent_tailor", "type": "talent", "context": "Requires Tailor talent"}
       ]
     },
     {
@@ -73,11 +58,7 @@
       "tools": "Forge",
       "effect": "Gear Bonus +1 when climbing.",
       "references": [
-        {
-          "targetId": "talent_smith",
-          "type": "talent",
-          "context": "Requires Smith talent"
-        }
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
       ]
     },
     {
@@ -92,11 +73,7 @@
       "tools": "Knife",
       "effect": "Gear Bonus +1 when climbing.",
       "references": [
-        {
-          "targetId": "talent_tailor",
-          "type": "talent",
-          "context": "Requires Tailor talent"
-        }
+        {"targetId": "talent_tailor", "type": "talent", "context": "Requires Tailor talent"}
       ]
     },
     {
@@ -107,6 +84,7 @@
       "weight": "Tiny",
       "rawMaterials": "1/10 Cloth, 1/4 Tallow",
       "time": "Quarter Day",
+      "talent": null,
       "tools": "Fire",
       "effect": "Illuminates within Arm's Length for a Quarter Day.",
       "references": []
@@ -119,8 +97,9 @@
       "weight": "Light",
       "rawMaterials": "1 Stone",
       "time": "One Day",
+      "talent": null,
       "tools": "Fire",
-      "effect": "Illuminates within Near range. Requires lamp oil.",
+      "effect": "Illuminates within Near range. Can only be used indoors. Requires lamp oil.",
       "references": []
     },
     {
@@ -135,11 +114,7 @@
       "tools": "Forge",
       "effect": "Illuminates within Near range. Requires lamp oil.",
       "references": [
-        {
-          "targetId": "talent_smith",
-          "type": "talent",
-          "context": "Requires Smith talent"
-        }
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
       ]
     },
     {
@@ -150,8 +125,9 @@
       "weight": "Normal",
       "rawMaterials": "1 Wood",
       "time": "Quarter Day",
+      "talent": null,
       "tools": "Knife or axe",
-      "effect": "Increases the Torches Resource Die one step. Illuminates within Near range. Roll the Resource Die each Turn.",
+      "effect": "Increases the Torches Resource Die one step. Illuminates within Near range. Roll the Resource Die each Turn (15 minutes).",
       "references": []
     },
     {
@@ -164,12 +140,9 @@
       "time": "Quarter Day",
       "talent": "Tailor",
       "tools": "Knife",
+      "effect": "Does not encumber the wearer.",
       "references": [
-        {
-          "targetId": "talent_tailor",
-          "type": "talent",
-          "context": "Requires Tailor talent"
-        }
+        {"targetId": "talent_tailor", "type": "talent", "context": "Requires Tailor talent"}
       ]
     },
     {
@@ -181,13 +154,10 @@
       "rawMaterials": "2 Cloth",
       "time": "Quarter Day",
       "talent": "Tailor",
-      "tools": "Knife",
+      "tools": "Knife, needle and thread",
+      "effect": "Does not encumber the wearer.",
       "references": [
-        {
-          "targetId": "talent_tailor",
-          "type": "talent",
-          "context": "Requires Tailor talent"
-        }
+        {"targetId": "talent_tailor", "type": "talent", "context": "Requires Tailor talent"}
       ]
     },
     {
@@ -200,13 +170,9 @@
       "time": "Quarter Day",
       "talent": "Tanner",
       "tools": "Needle and thread",
-      "effect": "Needed to carry Water.",
+      "effect": "Needed to carry Water. Does not encumber.",
       "references": [
-        {
-          "targetId": "talent_tanner",
-          "type": "talent",
-          "context": "Requires Tanner talent"
-        }
+        {"targetId": "talent_tanner", "type": "talent", "context": "Requires Tanner talent"}
       ]
     },
     {
@@ -221,16 +187,7 @@
       "tools": "Knife",
       "effect": "Gear Bonus +1 to Healing.",
       "references": [
-        {
-          "targetId": "talent_tailor",
-          "type": "talent",
-          "context": "Requires Tailor talent"
-        },
-        {
-          "targetId": "skill_healing",
-          "type": "skill",
-          "context": "Gives bonus to Healing"
-        }
+        {"targetId": "talent_tailor", "type": "talent", "context": "Requires Tailor talent"}
       ]
     },
     {
@@ -245,11 +202,7 @@
       "tools": "Fire",
       "effect": "Lasts a Quarter Day.",
       "references": [
-        {
-          "targetId": "talent_tanner",
-          "type": "talent",
-          "context": "Requires Tanner talent"
-        }
+        {"targetId": "talent_tanner", "type": "talent", "context": "Requires Tanner talent"}
       ]
     },
     {
@@ -264,16 +217,7 @@
       "tools": "Knife, fire",
       "effect": "Can be used to write down spells.",
       "references": [
-        {
-          "targetId": "talent_tanner",
-          "type": "talent",
-          "context": "Requires Tanner talent"
-        },
-        {
-          "targetId": "rule_grimoires",
-          "type": "rule",
-          "context": "Used to write grimoires"
-        }
+        {"targetId": "talent_tanner", "type": "talent", "context": "Requires Tanner talent"}
       ]
     },
     {
@@ -288,16 +232,7 @@
       "tools": "Knife",
       "effect": "Can be used to write down spells.",
       "references": [
-        {
-          "targetId": "talent_tanner",
-          "type": "talent",
-          "context": "Requires Tanner talent"
-        },
-        {
-          "targetId": "rule_grimoires",
-          "type": "rule",
-          "context": "Used to write grimoires"
-        }
+        {"targetId": "talent_tanner", "type": "talent", "context": "Requires Tanner talent"}
       ]
     },
     {
@@ -312,16 +247,7 @@
       "tools": "Knife",
       "effect": "Gear Bonus +1 against cold.",
       "references": [
-        {
-          "targetId": "talent_tailor",
-          "type": "talent",
-          "context": "Requires Tailor talent"
-        },
-        {
-          "targetId": "condition_cold",
-          "type": "condition",
-          "context": "Protects against cold"
-        }
+        {"targetId": "talent_tailor", "type": "talent", "context": "Requires Tailor talent"}
       ]
     },
     {
@@ -336,20 +262,540 @@
       "tools": "Knife",
       "effect": "Gear Bonus +2 against cold.",
       "references": [
-        {
-          "targetId": "talent_tanner",
-          "type": "talent",
-          "context": "Requires Tanner talent"
-        },
-        {
-          "targetId": "condition_cold",
-          "type": "condition",
-          "context": "Protects against cold"
-        }
+        {"targetId": "talent_tanner", "type": "talent", "context": "Requires Tanner talent"}
       ]
+    },
+    {
+      "id": "item_flint_steel",
+      "name": "Flint and Steel",
+      "price": "2 copper",
+      "supply": "Common",
+      "weight": "Tiny",
+      "rawMaterials": "1/10 Iron, 1/4 Stone",
+      "time": "Quarter Day",
+      "talent": null,
+      "tools": null,
+      "effect": "Gear Bonus +1 to Making Camp during journeys.",
+      "references": []
+    },
+    {
+      "id": "item_lockpicks",
+      "name": "Lockpicks",
+      "price": "1 gold",
+      "supply": "Uncommon",
+      "weight": "Tiny",
+      "rawMaterials": "1/4 Iron",
+      "time": "One Day",
+      "talent": "Smith, Lockpicker",
+      "tools": "Forge",
+      "effect": "Gear Bonus +1 to Sleight of Hand when picking locks.",
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_lockpicker", "type": "talent", "context": "Requires Lockpicker talent"}
+      ]
+    },
+    {
+      "id": "item_field_rations",
+      "name": "Field Rations",
+      "price": "1 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1 Meat, Fish or Vegetables",
+      "time": "Quarter Day",
+      "talent": "Chef",
+      "tools": "Fire",
+      "effect": "One unit of Food. Increases the Food Resource Die one step.",
+      "references": [
+        {"targetId": "talent_chef", "type": "talent", "context": "Requires Chef talent"}
+      ]
+    },
+    {
+      "id": "item_field_kitchen",
+      "name": "Field Kitchen",
+      "price": "4 silver",
+      "supply": "Uncommon",
+      "weight": "Heavy",
+      "rawMaterials": "2 Iron",
+      "time": "One Day",
+      "talent": "Chef, Smith",
+      "tools": "Forge",
+      "effect": "Makes it possible to cook 2D6 units of Food in a Quarter Day.",
+      "references": [
+        {"targetId": "talent_chef", "type": "talent", "context": "Requires Chef talent"},
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "item_cauldron",
+      "name": "Cauldron",
+      "price": "18 copper",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1 Iron",
+      "time": "One Day",
+      "talent": "Chef, Smith",
+      "tools": "Forge",
+      "effect": "Gear Bonus +1 when cooking Food.",
+      "references": [
+        {"targetId": "talent_chef", "type": "talent", "context": "Requires Chef talent"},
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "item_metal_chalice",
+      "name": "Metal Chalice",
+      "price": "7 copper",
+      "supply": "Uncommon",
+      "weight": "Light",
+      "rawMaterials": "1/2 Iron",
+      "time": "One Day",
+      "talent": "Smith",
+      "tools": "Forge",
+      "effect": null,
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "item_tankard",
+      "name": "Tankard",
+      "price": "2 copper",
+      "supply": "Common",
+      "weight": "Light",
+      "rawMaterials": "1/2 Wood",
+      "time": "Quarter Day",
+      "talent": null,
+      "tools": null,
+      "effect": null,
+      "references": []
+    },
+    {
+      "id": "item_metal_plate",
+      "name": "Metal Plate",
+      "price": "8 copper",
+      "supply": "Uncommon",
+      "weight": "Light",
+      "rawMaterials": "1/2 Iron",
+      "time": "One Day",
+      "talent": "Smith",
+      "tools": "Forge",
+      "effect": null,
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "item_food_knife",
+      "name": "Food Knife",
+      "price": "6 copper",
+      "supply": "Common",
+      "weight": "Tiny",
+      "rawMaterials": "1/4 Iron",
+      "time": "Quarter Day",
+      "talent": "Smith",
+      "tools": "Forge",
+      "effect": null,
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "item_spoon",
+      "name": "Spoon",
+      "price": "8 copper",
+      "supply": "Uncommon",
+      "weight": "Tiny",
+      "rawMaterials": "1/4 Iron",
+      "time": "One Day",
+      "talent": "Smith",
+      "tools": "Forge",
+      "effect": null,
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "item_bear_trap",
+      "name": "Bear Trap",
+      "price": "5 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1 Iron",
+      "time": "One Day",
+      "talent": "Smith",
+      "tools": "Forge",
+      "effect": "Gear Bonus +2 to Hunting during journeys.",
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "item_snares",
+      "name": "Snares",
+      "price": "1 silver",
+      "supply": "Common",
+      "weight": "Light",
+      "rawMaterials": "1/2 Cloth or Leather",
+      "time": "Quarter Day",
+      "talent": "Master of the Hunt",
+      "tools": "Knife",
+      "effect": "Gear Bonus +1 to Hunting during journeys.",
+      "references": [
+        {"targetId": "talent_master_hunt", "type": "talent", "context": "Requires Master of the Hunt talent"}
+      ]
+    },
+    {
+      "id": "item_barrel",
+      "name": "Barrel",
+      "price": "8 copper",
+      "supply": "Common",
+      "weight": "Heavy",
+      "rawMaterials": "2 Wood",
+      "time": "One Day",
+      "talent": null,
+      "tools": "Saw, hammer",
+      "effect": "Contains 10 units of Water or other liquid.",
+      "references": []
+    },
+    {
+      "id": "item_clay_jug",
+      "name": "Clay Jug",
+      "price": "5 copper",
+      "supply": "Common",
+      "weight": "Light",
+      "rawMaterials": "1 Stone",
+      "time": "One Day",
+      "talent": null,
+      "tools": "Fire",
+      "effect": "Contains one unit of Water or other liquid.",
+      "references": []
+    },
+    {
+      "id": "item_small_tent",
+      "name": "Small Tent",
+      "price": "2 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1 Cloth or Leather",
+      "time": "Quarter Day",
+      "talent": "Tailor or Tanner",
+      "tools": "Knife, needle and thread",
+      "effect": "Room for two. Gear Bonus +2 to Making Camp during journeys.",
+      "references": [
+        {"targetId": "talent_tailor", "type": "talent", "context": "Requires Tailor or Tanner talent"},
+        {"targetId": "talent_tanner", "type": "talent", "context": "Requires Tailor or Tanner talent"}
+      ]
+    },
+    {
+      "id": "item_large_tent",
+      "name": "Large Tent",
+      "price": "5 silver",
+      "supply": "Uncommon",
+      "weight": "Heavy",
+      "rawMaterials": "2 Cloth or Leather",
+      "time": "One Day",
+      "talent": "Tailor or Tanner",
+      "tools": "Knife, needle and thread",
+      "effect": "Room to six. Gear Bonus +2 to Making Camp during journeys.",
+      "references": [
+        {"targetId": "talent_tailor", "type": "talent", "context": "Requires Tailor or Tanner talent"},
+        {"targetId": "talent_tanner", "type": "talent", "context": "Requires Tailor or Tanner talent"}
+      ]
+    },
+    {
+      "id": "item_fishing_hook_line",
+      "name": "Fishing Hook and Line",
+      "price": "4 copper",
+      "supply": "Common",
+      "weight": "Light",
+      "rawMaterials": "1/10 Iron, 1/10 Cloth",
+      "time": "Quarter Day",
+      "talent": "Smith, Tailor",
+      "tools": "Hammer, Forge",
+      "effect": "Gear Bonus +1 to Fishing during journeys.",
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_tailor", "type": "talent", "context": "Requires Tailor talent"}
+      ]
+    },
+    {
+      "id": "item_fishing_net",
+      "name": "Fishing Net",
+      "price": "1 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1 Cloth",
+      "time": "One Day",
+      "talent": "Tailor",
+      "tools": "Knife",
+      "effect": "Gear Bonus +2 to Fishing during journeys.",
+      "references": [
+        {"targetId": "talent_tailor", "type": "talent", "context": "Requires Tailor talent"}
+      ]
+    },
+    {
+      "id": "item_magnifying_glass",
+      "name": "Magnifying Glass",
+      "price": "3 gold",
+      "supply": "Rare",
+      "weight": "Tiny",
+      "rawMaterials": "1/4 Iron, 1/2 Glass",
+      "time": "One Week",
+      "talent": "Smith, Builder",
+      "tools": "Forge",
+      "effect": "Can be used as ingredient in spells.",
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"}
+      ]
+    },
+    {
+      "id": "item_holy_symbol",
+      "name": "Holy Symbol",
+      "price": "1 silver",
+      "supply": "Uncommon",
+      "weight": "Tiny",
+      "rawMaterials": "1/2 Iron",
+      "time": "One Day",
+      "talent": "Smith",
+      "tools": "Forge",
+      "effect": "Can be used by Symbolists.",
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "item_chalk",
+      "name": "Chalk",
+      "price": "2 copper",
+      "supply": "Common",
+      "weight": "Tiny",
+      "rawMaterials": "1/4 Stone",
+      "time": "Quarter Day",
+      "talent": null,
+      "tools": null,
+      "effect": "Can be used as ingredient in spells.",
+      "references": []
+    },
+    {
+      "id": "item_map",
+      "name": "Map",
+      "price": "4 silver",
+      "supply": "Uncommon",
+      "weight": "Tiny",
+      "rawMaterials": "Parchment",
+      "time": "One Day",
+      "talent": "Pathfinder",
+      "tools": "Ink and Quill",
+      "effect": "Can be used as ingredient in spells.",
+      "references": [
+        {"targetId": "talent_pathfinder", "type": "talent", "context": "Requires Pathfinder talent"}
+      ]
+    },
+    {
+      "id": "item_spyglass",
+      "name": "Spyglass",
+      "price": "3 gold",
+      "supply": "Rare",
+      "weight": "Normal",
+      "rawMaterials": "1 Iron, 1 Glass",
+      "time": "Two Weeks",
+      "talent": "Smith, Builder",
+      "tools": "Forge",
+      "effect": "Gear Bonus +2 to Scouting at Long range.",
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"}
+      ]
+    },
+    {
+      "id": "item_crystal_ball",
+      "name": "Crystal Ball",
+      "price": "6 silver",
+      "supply": "Uncommon",
+      "weight": "Light",
+      "rawMaterials": "1 Glass",
+      "time": "One Day",
+      "talent": "Smith",
+      "tools": "Forge",
+      "effect": "Can be used as ingredient in spells.",
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "item_hourglass",
+      "name": "Hourglass",
+      "price": "12 silver",
+      "supply": "Rare",
+      "weight": "Light",
+      "rawMaterials": "1 Stone",
+      "time": "One Week",
+      "talent": "Builder",
+      "tools": "Forge",
+      "effect": "Can be used as ingredient in spells.",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"}
+      ]
+    },
+    {
+      "id": "item_scales",
+      "name": "Scales",
+      "price": "3 silver",
+      "supply": "Uncommon",
+      "weight": "Normal",
+      "rawMaterials": "1/2 Iron",
+      "time": "One Day",
+      "talent": "Smith",
+      "tools": "Forge",
+      "effect": "Can be used as ingredient in spells.",
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "item_flute",
+      "name": "Flute",
+      "price": "15 copper",
+      "supply": "Common",
+      "weight": "Light",
+      "rawMaterials": "1/2 Wood",
+      "time": "One Day",
+      "talent": "Path of the Song",
+      "tools": "Knife",
+      "effect": "Gear Bonus +1 to Performance.",
+      "references": [
+        {"targetId": "talent_path_song", "type": "talent", "context": "Requires Path of the Song talent"}
+      ]
+    },
+    {
+      "id": "item_horn",
+      "name": "Horn",
+      "price": "3 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1 Wood or animal horn",
+      "time": "One Day",
+      "talent": "Path of the Song",
+      "tools": "Knife",
+      "effect": "Gear Bonus +1 to Performance.",
+      "references": [
+        {"targetId": "talent_path_song", "type": "talent", "context": "Requires Path of the Song talent"}
+      ]
+    },
+    {
+      "id": "item_lyre",
+      "name": "Lyre",
+      "price": "5 silver",
+      "supply": "Uncommon",
+      "weight": "Normal",
+      "rawMaterials": "1 Wood, 1/4 Cloth",
+      "time": "One Week",
+      "talent": "Path of the Song",
+      "tools": "Knife",
+      "effect": "Gear Bonus +1 to Performance.",
+      "references": [
+        {"targetId": "talent_path_song", "type": "talent", "context": "Requires Path of the Song talent"}
+      ]
+    },
+    {
+      "id": "item_harp",
+      "name": "Harp",
+      "price": "8 silver",
+      "supply": "Rare",
+      "weight": "Heavy",
+      "rawMaterials": "2 Wood, 1/2 Cloth",
+      "time": "Two Weeks",
+      "talent": "Path of the Song",
+      "tools": "Knife",
+      "effect": "Gear Bonus +1 to Performance.",
+      "references": [
+        {"targetId": "talent_path_song", "type": "talent", "context": "Requires Path of the Song talent"}
+      ]
+    },
+    {
+      "id": "item_drum",
+      "name": "Drum",
+      "price": "18 copper",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1 Wood, 1/2 Leather",
+      "time": "One Day",
+      "talent": "Path of the Song",
+      "tools": "Knife",
+      "effect": "Gear Bonus +1 to Performance.",
+      "references": [
+        {"targetId": "talent_path_song", "type": "talent", "context": "Requires Path of the Song talent"}
+      ]
+    },
+    {
+      "id": "item_lethal_poison",
+      "name": "Lethal Poison",
+      "price": "5 silver",
+      "supply": "Rare",
+      "weight": "Tiny",
+      "rawMaterials": "1 Herbs",
+      "time": "Quarter Day",
+      "talent": "Poisoner",
+      "tools": "Cauldron, fire",
+      "effect": "Lethal poison.",
+      "references": [{"targetId": "talent_poisoner", "type": "talent", "context": "Requires Poisoner talent"}]
+    },
+    {
+      "id": "item_paralyzing_poison",
+      "name": "Paralyzing Poison",
+      "price": "4 silver",
+      "supply": "Rare",
+      "weight": "Tiny",
+      "rawMaterials": "1 Herbs",
+      "time": "Quarter Day",
+      "talent": "Poisoner",
+      "tools": "Cauldron, fire",
+      "effect": "Paralyzing poison.",
+      "references": [{"targetId": "talent_poisoner", "type": "talent", "context": "Requires Poisoner talent"}]
+    },
+    {
+      "id": "item_sleeping_poison",
+      "name": "Sleeping Poison",
+      "price": "3 silver",
+      "supply": "Rare",
+      "weight": "Tiny",
+      "rawMaterials": "1 Herbs",
+      "time": "Quarter Day",
+      "talent": "Poisoner",
+      "tools": "Cauldron, fire",
+      "effect": "Sleeping poison.",
+      "references": [{"targetId": "talent_poisoner", "type": "talent", "context": "Requires Poisoner talent"}]
+    },
+    {
+      "id": "item_hallucinogenic_poison",
+      "name": "Hallucinogenic Poison",
+      "price": "4 silver",
+      "supply": "Rare",
+      "weight": "Tiny",
+      "rawMaterials": "1 Herbs",
+      "time": "Quarter Day",
+      "talent": "Poisoner",
+      "tools": "Cauldron, fire",
+      "effect": "Hallucinogenic poison.",
+      "references": [{"targetId": "talent_poisoner", "type": "talent", "context": "Requires Poisoner talent"}]
     }
   ],
   "meleeWeapons": [
+    {
+      "id": "weapon_unarmed",
+      "name": "Unarmed",
+      "grip": "1H",
+      "bonus": 0,
+      "damage": 1,
+      "range": "Arm's Length",
+      "cost": 0,
+      "features": ["Blunt"],
+      "crafting": null,
+      "references": [
+        {"targetId": "talent_brawler", "type": "talent", "context": "Enhanced by Brawler talent"}
+      ]
+    },
     {
       "id": "gear_knife",
       "name": "Knife",
@@ -360,12 +806,17 @@
       "time": "Quarter Day",
       "talent": "Smith",
       "tools": "Forge",
+      "combatStats": {
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 1,
+        "range": "Arm's Length",
+        "features": ["Light", "Pointed"]
+      },
       "references": [
-        {
-          "targetId": "talent_smith",
-          "type": "talent",
-          "context": "Requires Smith talent"
-        }
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_knife_fighter", "type": "talent", "context": "Enhanced by Knife Fighter talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
       ]
     },
     {
@@ -378,12 +829,17 @@
       "time": "One Day",
       "talent": "Smith",
       "tools": "Forge",
+      "combatStats": {
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 1,
+        "range": "Arm's Length",
+        "features": ["Light", "Edged", "Pointed"]
+      },
       "references": [
-        {
-          "targetId": "talent_smith",
-          "type": "talent",
-          "context": "Requires Smith talent"
-        }
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_knife_fighter", "type": "talent", "context": "Enhanced by Knife Fighter talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
       ]
     },
     {
@@ -396,12 +852,16 @@
       "time": "One Day",
       "talent": "Smith",
       "tools": "Forge",
+      "combatStats": {
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 2,
+        "range": "Arm's Length",
+        "features": ["Edged", "Pointed"]
+      },
       "references": [
-        {
-          "targetId": "talent_smith",
-          "type": "talent",
-          "context": "Requires Smith talent"
-        }
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
       ]
     },
     {
@@ -414,12 +874,17 @@
       "time": "Two Days",
       "talent": "Smith",
       "tools": "Forge",
+      "combatStats": {
+        "grip": "1H",
+        "bonus": 2,
+        "damage": 1,
+        "range": "Arm's Length",
+        "features": ["Edged", "Pointed", "Parrying"]
+      },
       "references": [
-        {
-          "targetId": "talent_smith",
-          "type": "talent",
-          "context": "Requires Smith talent"
-        }
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_sword_fighter", "type": "talent", "context": "Enhanced by Sword Fighter talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
       ]
     },
     {
@@ -432,12 +897,17 @@
       "time": "One Week",
       "talent": "Smith",
       "tools": "Forge",
+      "combatStats": {
+        "grip": "1H",
+        "bonus": 2,
+        "damage": 2,
+        "range": "Arm's Length",
+        "features": ["Edged", "Pointed", "Parrying"]
+      },
       "references": [
-        {
-          "targetId": "talent_smith",
-          "type": "talent",
-          "context": "Requires Smith talent"
-        }
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_sword_fighter", "type": "talent", "context": "Enhanced by Sword Fighter talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
       ]
     },
     {
@@ -450,12 +920,17 @@
       "time": "One Week",
       "talent": "Smith",
       "tools": "Forge",
+      "combatStats": {
+        "grip": "1H",
+        "bonus": 2,
+        "damage": 2,
+        "range": "Arm's Length",
+        "features": ["Heavy", "Edged", "Pointed", "Parrying"]
+      },
       "references": [
-        {
-          "targetId": "talent_smith",
-          "type": "talent",
-          "context": "Requires Smith talent"
-        }
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_sword_fighter", "type": "talent", "context": "Enhanced by Sword Fighter talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
       ]
     },
     {
@@ -468,12 +943,402 @@
       "time": "Two Weeks",
       "talent": "Smith",
       "tools": "Forge",
+      "combatStats": {
+        "grip": "2H",
+        "bonus": 2,
+        "damage": 3,
+        "range": "Arm's Length",
+        "features": ["Heavy", "Edged", "Pointed", "Parrying"]
+      },
       "references": [
-        {
-          "targetId": "talent_smith",
-          "type": "talent",
-          "context": "Requires Smith talent"
-        }
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_sword_fighter", "type": "talent", "context": "Enhanced by Sword Fighter talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
+      ]
+    },
+    {
+      "id": "gear_scimitar",
+      "name": "Scimitar",
+      "price": "8 silver",
+      "supply": "Uncommon",
+      "weight": "Normal",
+      "rawMaterials": "1 Iron, 1/2 Leather",
+      "time": "One Week",
+      "talent": "Smith",
+      "tools": "Forge",
+      "combatStats": {
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 2,
+        "range": "Arm's Length",
+        "features": ["Edged", "Pointed", "Hook", "Parrying"]
+      },
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
+      ]
+    },
+    {
+      "id": "gear_handaxe",
+      "name": "Handaxe",
+      "price": "2 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1/2 Iron, 1 Wood",
+      "time": "Quarter Day",
+      "talent": "Smith",
+      "tools": "Forge",
+      "combatStats": {
+        "grip": "1H",
+        "bonus": 2,
+        "damage": 2,
+        "range": "Arm's Length",
+        "features": ["Edged", "Hook"]
+      },
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_axe_fighter", "type": "talent", "context": "Enhanced by Axe Fighter talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
+      ]
+    },
+    {
+      "id": "gear_battleaxe",
+      "name": "Battleaxe",
+      "price": "6 silver",
+      "supply": "Uncommon",
+      "weight": "Heavy",
+      "rawMaterials": "1 Iron, 1 Wood",
+      "time": "One Day",
+      "talent": "Smith",
+      "tools": "Forge",
+      "combatStats": {
+        "grip": "1H",
+        "bonus": 2,
+        "damage": 2,
+        "range": "Arm's Length",
+        "features": ["Heavy", "Edged", "Hook"]
+      },
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_axe_fighter", "type": "talent", "context": "Enhanced by Axe Fighter talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
+      ]
+    },
+    {
+      "id": "gear_two_handed_axe",
+      "name": "Two-Handed Axe",
+      "price": "24 silver",
+      "supply": "Uncommon",
+      "weight": "Heavy",
+      "rawMaterials": "2 Iron, 2 Wood",
+      "time": "One Week",
+      "talent": "Smith",
+      "tools": "Forge",
+      "combatStats": {
+        "grip": "2H",
+        "bonus": 2,
+        "damage": 3,
+        "range": "Arm's Length",
+        "features": ["Heavy", "Edged", "Hook"]
+      },
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_axe_fighter", "type": "talent", "context": "Enhanced by Axe Fighter talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
+      ]
+    },
+    {
+      "id": "gear_mace",
+      "name": "Mace",
+      "price": "4 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1 Iron, 1 Wood",
+      "time": "One Week",
+      "talent": "Smith",
+      "tools": "Forge",
+      "combatStats": {
+        "grip": "1H",
+        "bonus": 2,
+        "damage": 1,
+        "range": "Arm's Length",
+        "features": ["Blunt"]
+      },
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_hammer_fighter", "type": "talent", "context": "Enhanced by Hammer Fighter talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
+      ]
+    },
+    {
+      "id": "gear_morningstar",
+      "name": "Morningstar",
+      "price": "8 silver",
+      "supply": "Uncommon",
+      "weight": "Normal",
+      "rawMaterials": "1 Iron, 1 Wood",
+      "time": "Two Days",
+      "talent": "Smith",
+      "tools": "Forge",
+      "combatStats": {
+        "grip": "1H",
+        "bonus": 2,
+        "damage": 2,
+        "range": "Arm's Length",
+        "features": ["Blunt"]
+      },
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_hammer_fighter", "type": "talent", "context": "Enhanced by Hammer Fighter talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
+      ]
+    },
+    {
+      "id": "gear_warhammer",
+      "name": "Warhammer",
+      "price": "12 silver",
+      "supply": "Uncommon",
+      "weight": "Normal",
+      "rawMaterials": "1 Iron, 1 Wood",
+      "time": "Two Days",
+      "talent": "Smith",
+      "tools": "Forge",
+      "combatStats": {
+        "grip": "1H",
+        "bonus": 2,
+        "damage": 2,
+        "range": "Arm's Length",
+        "features": ["Blunt", "Hook"]
+      },
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_hammer_fighter", "type": "talent", "context": "Enhanced by Hammer Fighter talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
+      ]
+    },
+    {
+      "id": "gear_flail",
+      "name": "Flail",
+      "price": "16 silver",
+      "supply": "Uncommon",
+      "weight": "Normal",
+      "rawMaterials": "2 Iron, 1 Wood",
+      "time": "One Week",
+      "talent": "Smith",
+      "tools": "Forge",
+      "combatStats": {
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 2,
+        "range": "Near",
+        "features": ["Blunt"]
+      },
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
+      ]
+    },
+    {
+      "id": "gear_wooden_club",
+      "name": "Wooden Club",
+      "price": "1 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1 Wood",
+      "time": "Quarter Day",
+      "talent": null,
+      "tools": null,
+      "combatStats": {
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 1,
+        "range": "Arm's Length",
+        "features": ["Blunt"]
+      },
+      "references": [
+        {"targetId": "talent_brawler", "type": "talent", "context": "Enhanced by Brawler talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
+      ]
+    },
+    {
+      "id": "gear_large_wooden_club",
+      "name": "Large Wooden Club",
+      "price": "2 silver",
+      "supply": "Common",
+      "weight": "Heavy",
+      "rawMaterials": "2 Wood",
+      "time": "Quarter Day",
+      "talent": null,
+      "tools": null,
+      "combatStats": {
+        "grip": "2H",
+        "bonus": 2,
+        "damage": 2,
+        "range": "Arm's Length",
+        "features": ["Heavy", "Blunt"]
+      },
+      "references": [
+        {"targetId": "talent_hammer_fighter", "type": "talent", "context": "Enhanced by Hammer Fighter talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
+      ]
+    },
+    {
+      "id": "gear_heavy_warhammer",
+      "name": "Heavy Warhammer",
+      "price": "22 silver",
+      "supply": "Uncommon",
+      "weight": "Heavy",
+      "rawMaterials": "3 Iron, 2 Wood",
+      "time": "One Week",
+      "talent": "Smith",
+      "tools": "Forge",
+      "combatStats": {
+        "grip": "2H",
+        "bonus": 2,
+        "damage": 3,
+        "range": "Arm's Length",
+        "features": ["Heavy", "Blunt", "Hook"]
+      },
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_hammer_fighter", "type": "talent", "context": "Enhanced by Hammer Fighter talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
+      ]
+    },
+    {
+      "id": "gear_staff",
+      "name": "Staff",
+      "price": "1 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "2 Wood",
+      "time": "Quarter Day",
+      "talent": null,
+      "tools": null,
+      "combatStats": {
+        "grip": "2H",
+        "bonus": 1,
+        "damage": 1,
+        "range": "Near",
+        "features": ["Blunt", "Hook", "Parrying"]
+      },
+      "references": [
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
+      ]
+    },
+    {
+      "id": "gear_short_spear",
+      "name": "Short Spear",
+      "price": "2 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1/2 Iron, 1 Wood",
+      "time": "Quarter Day",
+      "talent": "Smith",
+      "tools": "Forge",
+      "combatStats": {
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 1,
+        "range": "Near",
+        "features": ["Pointed"]
+      },
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_spear_fighter", "type": "talent", "context": "Enhanced by Spear Fighter talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
+      ]
+    },
+    {
+      "id": "gear_long_spear",
+      "name": "Long Spear",
+      "price": "4 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1/2 Iron, 2 Wood",
+      "time": "One Day",
+      "talent": "Smith",
+      "tools": "Forge",
+      "combatStats": {
+        "grip": "2H",
+        "bonus": 2,
+        "damage": 1,
+        "range": "Near",
+        "features": ["Pointed"]
+      },
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_spear_fighter", "type": "talent", "context": "Enhanced by Spear Fighter talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
+      ]
+    },
+    {
+      "id": "gear_pike",
+      "name": "Pike",
+      "price": "12 silver",
+      "supply": "Uncommon",
+      "weight": "Heavy",
+      "rawMaterials": "1/2 Iron, 2 Wood",
+      "time": "Two Days",
+      "talent": "Smith",
+      "tools": "Forge",
+      "combatStats": {
+        "grip": "2H",
+        "bonus": 2,
+        "damage": 2,
+        "range": "Near",
+        "features": ["Heavy", "Pointed"]
+      },
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_spear_fighter", "type": "talent", "context": "Enhanced by Spear Fighter talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
+      ]
+    },
+    {
+      "id": "gear_halberd",
+      "name": "Halberd",
+      "price": "3 gold",
+      "supply": "Rare",
+      "weight": "Heavy",
+      "rawMaterials": "1 Iron, 2 Wood",
+      "time": "One Week",
+      "talent": "Smith",
+      "tools": "Forge",
+      "combatStats": {
+        "grip": "2H",
+        "bonus": 2,
+        "damage": 2,
+        "range": "Near",
+        "features": ["Heavy", "Pointed", "Edged", "Hook"]
+      },
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_spear_fighter", "type": "talent", "context": "Enhanced by Spear Fighter talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
+      ]
+    },
+    {
+      "id": "gear_trident",
+      "name": "Trident",
+      "price": "6 silver",
+      "supply": "Rare",
+      "weight": "Normal",
+      "rawMaterials": "1 Iron, 1 Wood",
+      "time": "Two Days",
+      "talent": "Smith",
+      "tools": "Forge",
+      "combatStats": {
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 1,
+        "range": "Near",
+        "features": ["Pointed", "Hook"]
+      },
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_spear_fighter", "type": "talent", "context": "Enhanced by Spear Fighter talent"},
+        {"targetId": "skill_melee", "type": "skill", "context": "Uses Melee skill"}
       ]
     }
   ],
@@ -488,12 +1353,17 @@
       "time": "Quarter Day",
       "talent": "Smith",
       "tools": "Forge",
+      "combatStats": {
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 1,
+        "range": "Short",
+        "features": ["Light"]
+      },
       "references": [
-        {
-          "targetId": "talent_smith",
-          "type": "talent",
-          "context": "Requires Smith talent"
-        }
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_throwing_arm", "type": "talent", "context": "Enhanced by Throwing Arm talent"},
+        {"targetId": "skill_marksmanship", "type": "skill", "context": "Uses Marksmanship skill"}
       ]
     },
     {
@@ -506,12 +1376,17 @@
       "time": "Quarter Day",
       "talent": "Smith",
       "tools": "Forge",
+      "combatStats": {
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 2,
+        "range": "Short",
+        "features": []
+      },
       "references": [
-        {
-          "targetId": "talent_smith",
-          "type": "talent",
-          "context": "Requires Smith talent"
-        }
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_throwing_arm", "type": "talent", "context": "Enhanced by Throwing Arm talent"},
+        {"targetId": "skill_marksmanship", "type": "skill", "context": "Uses Marksmanship skill"}
       ]
     },
     {
@@ -524,12 +1399,17 @@
       "time": "Quarter Day",
       "talent": "Smith",
       "tools": "Forge",
+      "combatStats": {
+        "grip": "1H",
+        "bonus": 2,
+        "damage": 1,
+        "range": "Short",
+        "features": []
+      },
       "references": [
-        {
-          "targetId": "talent_smith",
-          "type": "talent",
-          "context": "Requires Smith talent"
-        }
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_throwing_arm", "type": "talent", "context": "Enhanced by Throwing Arm talent"},
+        {"targetId": "skill_marksmanship", "type": "skill", "context": "Uses Marksmanship skill"}
       ]
     },
     {
@@ -542,12 +1422,18 @@
       "time": "Quarter Day",
       "talent": "Bowyer",
       "tools": "Knife",
+      "combatStats": {
+        "grip": "1H",
+        "bonus": 1,
+        "damage": 1,
+        "range": "Short",
+        "features": ["Light"]
+      },
       "references": [
-        {
-          "targetId": "talent_bowyer",
-          "type": "talent",
-          "context": "Requires Bowyer talent"
-        }
+        {"targetId": "talent_bowyer", "type": "talent", "context": "Requires Bowyer talent"},
+        {"targetId": "talent_throwing_arm", "type": "talent", "context": "Enhanced by Throwing Arm talent"},
+        {"targetId": "talent_fast_shooter", "type": "talent", "context": "Enhanced by Fast Shooter talent"},
+        {"targetId": "skill_marksmanship", "type": "skill", "context": "Uses Marksmanship skill"}
       ]
     },
     {
@@ -560,12 +1446,18 @@
       "time": "One Day",
       "talent": "Bowyer",
       "tools": "Knife",
+      "combatStats": {
+        "grip": "2H",
+        "bonus": 2,
+        "damage": 1,
+        "range": "Short",
+        "features": ["Light"]
+      },
       "references": [
-        {
-          "targetId": "talent_bowyer",
-          "type": "talent",
-          "context": "Requires Bowyer talent"
-        }
+        {"targetId": "talent_bowyer", "type": "talent", "context": "Requires Bowyer talent"},
+        {"targetId": "talent_sharpshooter", "type": "talent", "context": "Enhanced by Sharpshooter talent"},
+        {"targetId": "talent_fast_shooter", "type": "talent", "context": "Enhanced by Fast Shooter talent"},
+        {"targetId": "skill_marksmanship", "type": "skill", "context": "Uses Marksmanship skill"}
       ]
     },
     {
@@ -578,12 +1470,18 @@
       "time": "Two Days",
       "talent": "Bowyer",
       "tools": "Knife",
+      "combatStats": {
+        "grip": "2H",
+        "bonus": 2,
+        "damage": 1,
+        "range": "Long",
+        "features": []
+      },
       "references": [
-        {
-          "targetId": "talent_bowyer",
-          "type": "talent",
-          "context": "Requires Bowyer talent"
-        }
+        {"targetId": "talent_bowyer", "type": "talent", "context": "Requires Bowyer talent"},
+        {"targetId": "talent_sharpshooter", "type": "talent", "context": "Enhanced by Sharpshooter talent"},
+        {"targetId": "talent_fast_shooter", "type": "talent", "context": "Enhanced by Fast Shooter talent"},
+        {"targetId": "skill_marksmanship", "type": "skill", "context": "Uses Marksmanship skill"}
       ]
     },
     {
@@ -596,17 +1494,18 @@
       "time": "One Week",
       "talent": "Smith, Bowyer",
       "tools": "Forge",
+      "combatStats": {
+        "grip": "2H",
+        "bonus": 1,
+        "damage": 2,
+        "range": "Long",
+        "features": ["Loading is a slow action."]
+      },
       "references": [
-        {
-          "targetId": "talent_smith",
-          "type": "talent",
-          "context": "Requires Smith talent"
-        },
-        {
-          "targetId": "talent_bowyer",
-          "type": "talent",
-          "context": "Requires Bowyer talent"
-        }
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_bowyer", "type": "talent", "context": "Requires Bowyer talent"},
+        {"targetId": "talent_sharpshooter", "type": "talent", "context": "Enhanced by Sharpshooter talent"},
+        {"targetId": "skill_marksmanship", "type": "skill", "context": "Uses Marksmanship skill"}
       ]
     },
     {
@@ -619,17 +1518,18 @@
       "time": "Two Weeks",
       "talent": "Smith, Bowyer",
       "tools": "Forge",
+      "combatStats": {
+        "grip": "2H",
+        "bonus": 1,
+        "damage": 3,
+        "range": "Long",
+        "features": ["Heavy", "Loading is a slow action."]
+      },
       "references": [
-        {
-          "targetId": "talent_smith",
-          "type": "talent",
-          "context": "Requires Smith talent"
-        },
-        {
-          "targetId": "talent_bowyer",
-          "type": "talent",
-          "context": "Requires Bowyer talent"
-        }
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_bowyer", "type": "talent", "context": "Requires Bowyer talent"},
+        {"targetId": "talent_sharpshooter", "type": "talent", "context": "Enhanced by Sharpshooter talent"},
+        {"targetId": "skill_marksmanship", "type": "skill", "context": "Uses Marksmanship skill"}
       ]
     }
   ],
@@ -644,17 +1544,18 @@
       "time": "Quarter Day",
       "talent": "Smith, Tanner",
       "tools": "Forge",
+      "combatStats": {
+        "armorType": "shield",
+        "bonus": 1,
+        "damage": 0,
+        "range": "Arm's Length",
+        "features": ["Light"]
+      },
       "references": [
-        {
-          "targetId": "talent_smith",
-          "type": "talent",
-          "context": "Requires Smith talent"
-        },
-        {
-          "targetId": "talent_tanner",
-          "type": "talent",
-          "context": "Requires Tanner talent"
-        }
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_tanner", "type": "talent", "context": "Requires Tanner talent"},
+        {"targetId": "talent_shield_fighter", "type": "talent", "context": "Enhanced by Shield Fighter talent"},
+        {"targetId": "act_parry", "type": "combat_action", "context": "Used for Parry"}
       ]
     },
     {
@@ -667,22 +1568,23 @@
       "time": "One Day",
       "talent": "Smith, Tanner",
       "tools": "Forge",
+      "combatStats": {
+        "armorType": "shield",
+        "bonus": 2,
+        "damage": 0,
+        "range": "Arm's Length",
+        "features": []
+      },
       "references": [
-        {
-          "targetId": "talent_smith",
-          "type": "talent",
-          "context": "Requires Smith talent"
-        },
-        {
-          "targetId": "talent_tanner",
-          "type": "talent",
-          "context": "Requires Tanner talent"
-        }
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_tanner", "type": "talent", "context": "Requires Tanner talent"},
+        {"targetId": "talent_shield_fighter", "type": "talent", "context": "Enhanced by Shield Fighter talent"},
+        {"targetId": "act_parry", "type": "combat_action", "context": "Used for Parry"}
       ]
     },
     {
       "id": "gear_leather_armor",
-      "name": "Leather",
+      "name": "Leather Armor",
       "price": "4 silver",
       "supply": "Common",
       "weight": "Light",
@@ -690,12 +1592,14 @@
       "time": "One Day",
       "talent": "Tanner",
       "tools": "Knife, needle and thread",
+      "combatStats": {
+        "armorType": "armor",
+        "armorRating": 2,
+        "bodyPart": "Body",
+        "features": ["Light"]
+      },
       "references": [
-        {
-          "targetId": "talent_tanner",
-          "type": "talent",
-          "context": "Requires Tanner talent"
-        }
+        {"targetId": "talent_tanner", "type": "talent", "context": "Requires Tanner talent"}
       ]
     },
     {
@@ -708,17 +1612,867 @@
       "time": "Two Days",
       "talent": "Smith, Tanner",
       "tools": "Forge, knife, needle and thread",
+      "combatStats": {
+        "armorType": "armor",
+        "armorRating": 3,
+        "bodyPart": "Body",
+        "features": []
+      },
       "references": [
-        {
-          "targetId": "talent_smith",
-          "type": "talent",
-          "context": "Requires Smith talent"
-        },
-        {
-          "targetId": "talent_tanner",
-          "type": "talent",
-          "context": "Requires Tanner talent"
-        }
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_tanner", "type": "talent", "context": "Requires Tanner talent"}
+      ]
+    },
+    {
+      "id": "gear_chainmail",
+      "name": "Chainmail",
+      "price": "24 silver",
+      "supply": "Uncommon",
+      "weight": "Heavy",
+      "rawMaterials": "3 Iron",
+      "time": "One Week",
+      "talent": "Smith",
+      "tools": "Forge",
+      "combatStats": {
+        "armorType": "armor",
+        "armorRating": 6,
+        "bodyPart": "Body",
+        "features": ["Armor Rating 3 against arrows and Stabs"]
+      },
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "gear_plate_armor",
+      "name": "Plate Armor",
+      "price": "8 gold",
+      "supply": "Rare",
+      "weight": "Heavy",
+      "rawMaterials": "6 Iron",
+      "time": "Two Weeks",
+      "talent": "Smith",
+      "tools": "Forge",
+      "combatStats": {
+        "armorType": "armor",
+        "armorRating": 8,
+        "bodyPart": "Body",
+        "features": ["Heavy", "Modifies Move by -2"]
+      },
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "gear_studded_leather_cap",
+      "name": "Studded Leather Cap",
+      "price": "3 silver",
+      "supply": "Uncommon",
+      "weight": "Light",
+      "rawMaterials": "1/2 Iron, 1 Leather",
+      "time": "One Day",
+      "talent": "Smith, Tanner",
+      "tools": "Forge, knife, needle and thread",
+      "combatStats": {
+        "armorType": "armor",
+        "armorRating": 1,
+        "bodyPart": "Head",
+        "features": ["Light"]
+      },
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_tanner", "type": "talent", "context": "Requires Tanner talent"}
+      ]
+    },
+    {
+      "id": "gear_open_helmet",
+      "name": "Open Helmet",
+      "price": "8 silver",
+      "supply": "Uncommon",
+      "weight": "Light",
+      "rawMaterials": "1 Iron, 1 Leather",
+      "time": "Two Days",
+      "talent": "Smith, Tanner",
+      "tools": "Forge, knife, needle and thread",
+      "combatStats": {
+        "armorType": "armor",
+        "armorRating": 2,
+        "bodyPart": "Head",
+        "features": ["Light"]
+      },
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_tanner", "type": "talent", "context": "Requires Tanner talent"}
+      ]
+    },
+    {
+      "id": "gear_closed_helmet",
+      "name": "Closed Helmet",
+      "price": "18 silver",
+      "supply": "Uncommon",
+      "weight": "Normal",
+      "rawMaterials": "2 Iron",
+      "time": "Two Days",
+      "talent": "Smith",
+      "tools": "Forge",
+      "combatStats": {
+        "armorType": "armor",
+        "armorRating": 3,
+        "bodyPart": "Head",
+        "features": []
+      },
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "gear_great_helm",
+      "name": "Great Helm",
+      "price": "3 gold",
+      "supply": "Rare",
+      "weight": "Normal",
+      "rawMaterials": "3 Iron",
+      "time": "One Week",
+      "talent": "Smith",
+      "tools": "Forge",
+      "combatStats": {
+        "armorType": "armor",
+        "armorRating": 4,
+        "bodyPart": "Head",
+        "features": ["Modifies Scout by -2"]
+      },
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "gear_rags",
+      "name": "Rags",
+      "price": "5 copper",
+      "supply": "Common",
+      "weight": "Light",
+      "rawMaterials": "1/2 Cloth (wool)",
+      "time": "Quarter Day",
+      "talent": null,
+      "tools": null,
+      "combatStats": null,
+      "effect": "Penalty –2 to Manipulation.",
+      "references": []
+    },
+    {
+      "id": "gear_simple_clothes",
+      "name": "Simple Clothes",
+      "price": "15 copper",
+      "supply": "Common",
+      "weight": "Light",
+      "rawMaterials": "1 Cloth (wool)",
+      "time": "One Day",
+      "talent": "Tailor",
+      "tools": "Needle and thread",
+      "combatStats": null,
+      "effect": "Gear Bonus +2 to Manipulation.",
+      "references": [
+        {"targetId": "talent_tailor", "type": "talent", "context": "Requires Tailor talent"}
+      ]
+    },
+    {
+      "id": "gear_fine_garments",
+      "name": "Fine Garments",
+      "price": "4 gold",
+      "supply": "Rare",
+      "weight": "Light",
+      "rawMaterials": "2 Cloth (silk)",
+      "time": "One Week",
+      "talent": "Tailor",
+      "tools": "Needle and thread",
+      "combatStats": null,
+      "effect": "Gear Bonus -2 against cold.",
+      "references": [
+        {"targetId": "talent_tailor", "type": "talent", "context": "Requires Tailor talent"}
+      ]
+    },
+    {
+      "id": "gear_great_fur",
+      "name": "Great Fur",
+      "price": "3 silver",
+      "supply": "Uncommon",
+      "weight": "Normal",
+      "rawMaterials": "2 Pelts",
+      "time": "Quarter Day",
+      "talent": "Tailor",
+      "tools": "Needle and thread",
+      "combatStats": null,
+      "effect": "Gear Bonus +1 to Hiking.",
+      "references": [
+        {"targetId": "talent_tailor", "type": "talent", "context": "Requires Tailor talent"}
+      ]
+    },
+    {
+      "id": "gear_tunic",
+      "name": "Tunic",
+      "price": "1 silver",
+      "supply": "Common",
+      "weight": "Light",
+      "rawMaterials": "1 Cloth (wool)",
+      "time": "Quarter Day",
+      "talent": "Tailor",
+      "tools": "Needle and thread",
+      "combatStats": null,
+      "effect": "Gear Bonus +1 to Manipulation.",
+      "references": [
+        {"targetId": "talent_tailor", "type": "talent", "context": "Requires Tailor talent"}
+      ]
+    },
+    {
+      "id": "gear_cloak",
+      "name": "Cloak",
+      "price": "2 silver",
+      "supply": "Uncommon",
+      "weight": "Light",
+      "rawMaterials": "2 Cloth (wool)",
+      "time": "Quarter Day",
+      "talent": "Tailor",
+      "tools": "Needle and thread",
+      "combatStats": null,
+      "references": [
+        {"targetId": "talent_tailor", "type": "talent", "context": "Requires Tailor talent"}
+      ]
+    },
+    {
+      "id": "gear_boots",
+      "name": "Boots",
+      "price": "3 silver",
+      "supply": "Uncommon",
+      "weight": "Light",
+      "rawMaterials": "2 Leather",
+      "time": "One Day",
+      "talent": "Tanner",
+      "tools": "Knife, needle and thread",
+      "combatStats": null,
+      "references": [
+        {"targetId": "talent_tanner", "type": "talent", "context": "Requires Tanner talent"}
+      ]
+    },
+    {
+      "id": "gear_silver_buckle",
+      "name": "Silver Buckle",
+      "price": "8 silver",
+      "supply": "Uncommon",
+      "weight": "Tiny",
+      "rawMaterials": "1/2 Silver",
+      "time": "One Day",
+      "talent": "Smith",
+      "tools": "Forge",
+      "combatStats": null,
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    }
+  ],
+  "meansOfTransportation": [
+    {
+      "id": "transport_cart",
+      "name": "Cart",
+      "price": "15 silver",
+      "supply": "Common",
+      "rawMaterials": "30 Wood",
+      "time": "Two Days",
+      "talent": "Builder",
+      "tools": "Saw and hammer",
+      "effect": "Pulled by one animal. Can carry two people and 50 items.",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"}
+      ]
+    },
+    {
+      "id": "transport_wagon",
+      "name": "Wagon",
+      "price": "3 gold",
+      "supply": "Common",
+      "rawMaterials": "90 Wood",
+      "time": "One Week",
+      "talent": "Builder",
+      "tools": "Saw and hammer",
+      "effect": "Pulled by two animals. Can carry four people and 200 items.",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"}
+      ]
+    },
+    {
+      "id": "transport_canoe",
+      "name": "Canoe",
+      "price": "6 silver",
+      "supply": "Common",
+      "rawMaterials": "10 Wood",
+      "time": "One Day",
+      "talent": null,
+      "tools": "Saw and hammer",
+      "effect": "Can carry two people and 10 items.",
+      "references": []
+    },
+    {
+      "id": "transport_rowing_boat",
+      "name": "Rowing Boat",
+      "price": "15 silver",
+      "supply": "Common",
+      "rawMaterials": "20 Wood",
+      "time": "Two Days",
+      "talent": "Builder, Sailor",
+      "tools": "Saw and hammer",
+      "effect": "Can carry four people and 50 items.",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"},
+        {"targetId": "talent_sailor", "type": "talent", "context": "Requires Sailor talent"}
+      ]
+    },
+    {
+      "id": "transport_sailing_boat",
+      "name": "Sailing Boat",
+      "price": "4 gold",
+      "supply": "Uncommon",
+      "rawMaterials": "60 Wood, 10 Cloth",
+      "time": "One Week",
+      "talent": "Builder, Sailor",
+      "tools": "Saw and hammer",
+      "effect": "Can carry six people and 200 items.",
+      "references": [
+        {"targetId": "talent_builder", "type": "talent", "context": "Requires Builder talent"},
+        {"targetId": "talent_sailor", "type": "talent", "context": "Requires Sailor talent"}
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool_saw",
+      "name": "Saw",
+      "price": "5 silver",
+      "supply": "Uncommon",
+      "weight": "Normal",
+      "rawMaterials": "1 Iron, 1 Wood",
+      "time": "One Day",
+      "talent": "Smith",
+      "tools": "Forge",
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "tool_hammer",
+      "name": "Hammer",
+      "price": "1 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1/2 Iron, 1 Wood",
+      "time": "Quarter Day",
+      "talent": "Smith",
+      "tools": "Fire, 1 Stone",
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "tool_sledge_hammer",
+      "name": "Sledge Hammer",
+      "price": "2 silver",
+      "supply": "Common",
+      "weight": "Heavy",
+      "rawMaterials": "1 Iron, 2 Wood",
+      "time": "Quarter Day",
+      "talent": "Smith",
+      "tools": "Fire, Hammer",
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "tool_pickaxe",
+      "name": "Pickaxe",
+      "price": "15 copper",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1 Iron, 1 Wood",
+      "time": "Quarter Day",
+      "talent": "Smith",
+      "tools": "Forge",
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "tool_shovel",
+      "name": "Shovel",
+      "price": "2 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1 Iron, 1 Wood",
+      "time": "One Day",
+      "talent": "Smith",
+      "tools": "Forge",
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "tool_timber_axe",
+      "name": "Timber Axe",
+      "price": "2 silver",
+      "supply": "Common",
+      "weight": "Normal",
+      "rawMaterials": "1/2 Iron, 1 Wood",
+      "time": "One Day",
+      "talent": "Smith",
+      "tools": "Forge",
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "tool_pliers",
+      "name": "Pliers",
+      "price": "2 silver",
+      "supply": "Uncommon",
+      "weight": "Light",
+      "rawMaterials": "1 Iron",
+      "time": "One Day",
+      "talent": "Smith",
+      "tools": "Forge",
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "tool_needle_thread",
+      "name": "Needle and Thread",
+      "price": "3 copper",
+      "supply": "Common",
+      "weight": "Tiny",
+      "rawMaterials": "1/10 Iron, 1/10 Cloth",
+      "time": "Quarter Day",
+      "talent": "Smith, Tailor",
+      "tools": "Forge",
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"},
+        {"targetId": "talent_tailor", "type": "talent", "context": "Requires Tailor talent"}
+      ]
+    }
+  ],
+  "rawMaterials": [
+    {
+      "id": "material_iron_ore",
+      "name": "Iron Ore",
+      "price": "4 copper",
+      "shelfLife": null,
+      "rawMaterials": null,
+      "talent": null,
+      "notes": null,
+      "references": []
+    },
+    {
+      "id": "material_iron",
+      "name": "Iron",
+      "price": "1 silver",
+      "shelfLife": null,
+      "rawMaterials": "Iron Ore",
+      "talent": "Smith",
+      "notes": "Mine. Forge. It's possible to produce Iron without a Forge, but only 1 unit per Quarter Day. It requires a unit of Iron Ore and a Crafting roll.",
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "material_silver",
+      "name": "Silver",
+      "price": "1 gold",
+      "shelfLife": null,
+      "rawMaterials": null,
+      "talent": null,
+      "notes": null,
+      "references": []
+    },
+    {
+      "id": "material_gold",
+      "name": "Gold",
+      "price": "10 gold",
+      "shelfLife": null,
+      "rawMaterials": null,
+      "talent": null,
+      "notes": null,
+      "references": []
+    },
+    {
+      "id": "material_stone",
+      "name": "Stone",
+      "price": "2 copper",
+      "shelfLife": null,
+      "rawMaterials": null,
+      "talent": null,
+      "notes": "Quarry",
+      "references": []
+    },
+    {
+      "id": "material_glass",
+      "name": "Glass",
+      "price": "8 silver",
+      "shelfLife": null,
+      "rawMaterials": "Stone",
+      "talent": "Smith",
+      "notes": "Forge. One unit of Glass can be produced per Quarter Day. It requires a difficult (-2) Crafting roll.",
+      "references": [
+        {"targetId": "talent_smith", "type": "talent", "context": "Requires Smith talent"}
+      ]
+    },
+    {
+      "id": "material_wood",
+      "name": "Wood",
+      "price": "3 copper",
+      "shelfLife": null,
+      "rawMaterials": null,
+      "talent": null,
+      "notes": "Axe. A Quarter Day's work in a Forest or Dark Forest, and a successful Crafting roll, gives a number of units of Wood equal to the number of rolled ✕ doubled.",
+      "references": []
+    },
+    {
+      "id": "material_leather",
+      "name": "Leather",
+      "price": "12 copper",
+      "shelfLife": null,
+      "rawMaterials": "Pelt",
+      "talent": "Tanner",
+      "notes": "Tannery",
+      "references": [
+        {"targetId": "talent_tanner", "type": "talent", "context": "Requires Tanner talent"}
+      ]
+    },
+    {
+      "id": "material_cloth_wool",
+      "name": "Cloth, Wool",
+      "price": "8 copper",
+      "shelfLife": null,
+      "rawMaterials": "Wool",
+      "talent": "Tailor",
+      "notes": "Tailor Shop",
+      "references": [
+        {"targetId": "talent_tailor", "type": "talent", "context": "Requires Tailor talent"}
+      ]
+    },
+    {
+      "id": "material_cloth_silk",
+      "name": "Cloth, Silk",
+      "price": "1 gold",
+      "shelfLife": null,
+      "rawMaterials": "Can't be found in the Forbidden Lands",
+      "talent": "Tailor",
+      "notes": "Tailor Shop",
+      "references": [
+        {"targetId": "talent_tailor", "type": "talent", "context": "Requires Tailor talent"}
+      ]
+    },
+    {
+      "id": "material_wool",
+      "name": "Wool",
+      "price": "4 copper",
+      "shelfLife": "One Month",
+      "rawMaterials": null,
+      "talent": null,
+      "notes": "Sheepfold",
+      "references": []
+    },
+    {
+      "id": "material_grain",
+      "name": "Grain",
+      "price": "3 copper",
+      "shelfLife": "One Month",
+      "rawMaterials": null,
+      "talent": null,
+      "notes": "Field",
+      "references": []
+    },
+    {
+      "id": "material_meat",
+      "name": "Meat",
+      "price": "6 copper",
+      "shelfLife": "One Day",
+      "rawMaterials": null,
+      "talent": null,
+      "notes": "Pasture, Pigsty, or Sheepfold. Read more about hunting on page 151.",
+      "references": []
+    },
+    {
+      "id": "material_pelt",
+      "name": "Pelt",
+      "price": "8 copper",
+      "shelfLife": "One Week",
+      "rawMaterials": null,
+      "talent": null,
+      "notes": null,
+      "references": []
+    },
+    {
+      "id": "material_flour",
+      "name": "Flour",
+      "price": "6 copper",
+      "shelfLife": "One Month",
+      "rawMaterials": "Grain",
+      "talent": null,
+      "notes": "Mill",
+      "references": []
+    },
+    {
+      "id": "material_vegetables",
+      "name": "Vegetables",
+      "price": "4 copper",
+      "shelfLife": "One Day",
+      "rawMaterials": null,
+      "talent": null,
+      "notes": "Garden",
+      "references": []
+    },
+    {
+      "id": "material_fish",
+      "name": "Fish",
+      "price": "5 copper",
+      "shelfLife": "One Day",
+      "rawMaterials": null,
+      "talent": null,
+      "notes": "Net or hook and line. Read more about fishing on page 153.",
+      "references": []
+    },
+    {
+      "id": "material_bread",
+      "name": "Bread",
+      "price": "1 silver",
+      "shelfLife": "One Week",
+      "rawMaterials": "Flour",
+      "talent": null,
+      "notes": "Bakery",
+      "references": []
+    },
+    {
+      "id": "material_tallow",
+      "name": "Tallow",
+      "price": "6 copper",
+      "shelfLife": null,
+      "rawMaterials": null,
+      "talent": "Tanner",
+      "notes": "A killed or slaughtered animal gives a number of units of Tallow equal to half the number of units of Meat (round down).",
+      "references": [
+        {"targetId": "talent_tanner", "type": "talent", "context": "Requires Tanner talent"}
+      ]
+    },
+    {
+      "id": "material_herbs",
+      "name": "Herbs",
+      "price": "2 silver",
+      "shelfLife": "One Week",
+      "rawMaterials": null,
+      "talent": null,
+      "notes": "Garden",
+      "references": []
+    }
+  ],
+  "animals": [
+    {
+      "id": "animal_riding_horse",
+      "name": "Riding Horse",
+      "price": "2 gold",
+      "supply": "Uncommon",
+      "comment": "For stats, see page 124 in the Gamemaster's Guide.",
+      "references": []
+    },
+    {
+      "id": "animal_combat_horse",
+      "name": "Combat Trained Horse",
+      "price": "8 gold",
+      "supply": "Rare",
+      "comment": "For stats, see page 124 in the Gamemaster's Guide.",
+      "references": []
+    },
+    {
+      "id": "animal_donkey",
+      "name": "Donkey",
+      "price": "6 silver",
+      "supply": "Common",
+      "comment": "For stats, see page 124 in the Gamemaster's Guide.",
+      "references": []
+    },
+    {
+      "id": "animal_guard_dog",
+      "name": "Guard Dog",
+      "price": "4 silver",
+      "supply": "Common",
+      "comment": "For stats, see page 125 in the Gamemaster's Guide.",
+      "references": []
+    },
+    {
+      "id": "animal_pig",
+      "name": "Pig",
+      "price": "2 silver",
+      "supply": "Common",
+      "comment": "Gives 6 units of Meat when slaughtered.",
+      "references": []
+    },
+    {
+      "id": "animal_sheep",
+      "name": "Sheep",
+      "price": "3 silver",
+      "supply": "Common",
+      "comment": "Gives 2 units of Wool when sheared and 5 units of Meat when slaughtered.",
+      "references": []
+    },
+    {
+      "id": "animal_cow",
+      "name": "Cow",
+      "price": "1 gold",
+      "supply": "Uncommon",
+      "comment": "Gives 1 unit of Food (milk) when milked, and 6 units of Meat when slaughtered.",
+      "references": []
+    },
+    {
+      "id": "animal_chicken",
+      "name": "Chicken",
+      "price": "4 copper",
+      "supply": "Common",
+      "comment": "Gives 1 unit of Meat when slaughtered.",
+      "references": []
+    },
+    {
+      "id": "animal_homing_pigeon",
+      "name": "Homing Pigeon in Cage",
+      "price": "2 silver",
+      "supply": "Uncommon",
+      "comment": "Flies home to its Dovecote when released.",
+      "references": []
+    }
+  ],
+  "commonServices": [
+    {
+      "id": "service_bath",
+      "name": "Bath at an Inn",
+      "price": "3 copper",
+      "supply": "Common",
+      "comment": null,
+      "references": []
+    },
+    {
+      "id": "service_haircut",
+      "name": "Haircut",
+      "price": "5 copper",
+      "supply": "Common",
+      "comment": null,
+      "references": []
+    },
+    {
+      "id": "service_healing",
+      "name": "Healing",
+      "price": "5 silver",
+      "supply": "Uncommon",
+      "comment": "A typical village healer has Wits 4 and skill level 2 in Healing.",
+      "references": []
+    },
+    {
+      "id": "service_bodyguard",
+      "name": "Bodyguard",
+      "price": "1 silver per day",
+      "supply": "Uncommon",
+      "comment": null,
+      "references": []
+    },
+    {
+      "id": "service_clothes_washed",
+      "name": "Clothes Washed",
+      "price": "5 copper",
+      "supply": "Common",
+      "comment": null,
+      "references": []
+    },
+    {
+      "id": "service_courier",
+      "name": "Courier",
+      "price": "1 silver per hexagon",
+      "supply": "Common",
+      "comment": null,
+      "references": []
+    },
+    {
+      "id": "service_road_toll",
+      "name": "Road Toll",
+      "price": "2 copper",
+      "supply": "Common",
+      "comment": null,
+      "references": []
+    },
+    {
+      "id": "service_lodging_dormitory",
+      "name": "Lodging at Inn, Dormitory",
+      "price": "2 copper",
+      "supply": "Common",
+      "comment": null,
+      "references": []
+    },
+    {
+      "id": "service_lodging_room",
+      "name": "Lodging at Inn, Separate Room",
+      "price": "5 copper",
+      "supply": "Common",
+      "comment": null,
+      "references": []
+    },
+    {
+      "id": "service_fine_dwelling",
+      "name": "Fine Dwelling",
+      "price": "2 silver",
+      "supply": "Uncommon",
+      "comment": null,
+      "references": []
+    },
+    {
+      "id": "service_bowl_stew",
+      "name": "Bowl of Stew",
+      "price": "3 copper",
+      "supply": "Common",
+      "comment": "Covers the daily need of Food.",
+      "references": []
+    },
+    {
+      "id": "service_hearty_meal",
+      "name": "Hearty Meal",
+      "price": "1 silver",
+      "supply": "Common",
+      "comment": "Covers the daily need of Food and Water.",
+      "references": []
+    },
+    {
+      "id": "service_feast",
+      "name": "Feast",
+      "price": "1 gold",
+      "supply": "Uncommon",
+      "comment": "Covers the daily need of Food and Water.",
+      "references": []
+    },
+    {
+      "id": "service_ale",
+      "name": "Flagon of Ale",
+      "price": "2 copper",
+      "supply": "Common",
+      "comment": "Covers the daily need of Water.",
+      "references": []
+    },
+    {
+      "id": "service_wine",
+      "name": "Chalice of Wine",
+      "price": "4 copper",
+      "supply": "Uncommon",
+      "comment": "Covers the daily need of Water.",
+      "references": []
+    },
+    {
+      "id": "service_teacher",
+      "name": "Teacher",
+      "price": "1 silver per day or more",
+      "supply": "Uncommon",
+      "comment": "Read more about teachers on page 40.",
+      "references": [
+        {"targetId": "page_40", "type": "reference", "context": "Read more about teachers on page 40"}
       ]
     }
   ]

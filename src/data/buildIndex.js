@@ -283,58 +283,6 @@ export function buildIndex(db) {
     );
   }
 
-  for (const weapon of db.combat?.weapons?.melee ?? []) {
-    entries.push(
-      makeEntry({
-        id: weapon.id,
-        name: weapon.name,
-        section: "combat",
-        category: "Melee Weapon",
-        subtitle: `${weapon.grip} · dmg ${weapon.damage}`,
-        data: weapon,
-      }),
-    );
-  }
-
-  for (const weapon of db.combat?.weapons?.ranged ?? []) {
-    entries.push(
-      makeEntry({
-        id: weapon.id,
-        name: weapon.name,
-        section: "combat",
-        category: "Ranged Weapon",
-        subtitle: `${weapon.range} · dmg ${weapon.damage}`,
-        data: weapon,
-      }),
-    );
-  }
-
-  for (const armor of db.combat?.armor ?? []) {
-    entries.push(
-      makeEntry({
-        id: armor.id,
-        name: armor.name,
-        section: "combat",
-        category: "Armor",
-        subtitle: `Rating ${armor.armorRating}`,
-        data: armor,
-      }),
-    );
-  }
-
-  for (const shield of db.combat?.shields ?? []) {
-    entries.push(
-      makeEntry({
-        id: shield.id,
-        name: shield.name,
-        section: "combat",
-        category: "Shield",
-        subtitle: `Bonus +${shield.bonus}`,
-        data: shield,
-      }),
-    );
-  }
-
   for (const condition of db.combat?.conditions ?? []) {
     entries.push(
       makeEntry({
@@ -453,7 +401,7 @@ export function buildIndex(db) {
         id: item.id,
         name: item.name,
         section: "gear",
-        category: "Craftable Melee Weapon",
+        category: "Melee Weapon",
         subtitle: item.price,
         data: item,
       }),
@@ -466,7 +414,7 @@ export function buildIndex(db) {
         id: item.id,
         name: item.name,
         section: "gear",
-        category: "Craftable Ranged Weapon",
+        category: "Ranged Weapon",
         subtitle: item.price,
         data: item,
       }),
@@ -479,7 +427,72 @@ export function buildIndex(db) {
         id: item.id,
         name: item.name,
         section: "gear",
-        category: "Craftable Armor",
+        category: "Armor",
+        subtitle: item.price,
+        data: item,
+      }),
+    );
+  }
+
+  for (const item of db.gear?.meansOfTransportation ?? []) {
+    entries.push(
+      makeEntry({
+        id: item.id,
+        name: item.name,
+        section: "gear",
+        category: "Transport",
+        subtitle: item.price,
+        data: item,
+      }),
+    );
+  }
+
+  for (const item of db.gear?.tools ?? []) {
+    entries.push(
+      makeEntry({
+        id: item.id,
+        name: item.name,
+        section: "gear",
+        category: "Tools",
+        subtitle: item.price,
+        data: item,
+      }),
+    );
+  }
+
+  for (const item of db.gear?.rawMaterials ?? []) {
+    entries.push(
+      makeEntry({
+        id: item.id,
+        name: item.name,
+        section: "gear",
+        category: "Raw Materials",
+        subtitle: item.price,
+        data: item,
+      }),
+    );
+  }
+
+  for (const item of db.gear?.animals ?? []) {
+    entries.push(
+      makeEntry({
+        id: item.id,
+        name: item.name,
+        section: "gear",
+        category: "Animals",
+        subtitle: item.price,
+        data: item,
+      }),
+    );
+  }
+
+  for (const item of db.gear?.commonServices ?? []) {
+    entries.push(
+      makeEntry({
+        id: item.id,
+        name: item.name,
+        section: "gear",
+        category: "Services",
         subtitle: item.price,
         data: item,
       }),
@@ -494,6 +507,19 @@ export function buildIndex(db) {
         section: "stronghold",
         category: "Stronghold Function",
         data: fn,
+      }),
+    );
+  }
+
+  for (const item of db.stronghold?.buildings ?? []) {
+    entries.push(
+      makeEntry({
+        id: item.id,
+        name: item.name,
+        section: "stronghold",
+        category: "Buildings",
+        subtitle: item.price,
+        data: item,
       }),
     );
   }
