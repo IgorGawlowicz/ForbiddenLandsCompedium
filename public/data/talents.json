@@ -175,7 +175,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_druid",
+            "targetId": "druid",
             "type": "profession",
             "context": "Druid talent"
           },
@@ -206,7 +206,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_druid",
+            "targetId": "druid",
             "type": "profession",
             "context": "Druid talent"
           },
@@ -237,7 +237,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_druid",
+            "targetId": "druid",
             "type": "profession",
             "context": "Druid talent"
           },
@@ -270,7 +270,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_fighter",
+            "targetId": "fighter",
             "type": "profession",
             "context": "Fighter talent"
           },
@@ -301,7 +301,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_fighter",
+            "targetId": "fighter",
             "type": "profession",
             "context": "Fighter talent"
           },
@@ -332,7 +332,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_fighter",
+            "targetId": "fighter",
             "type": "profession",
             "context": "Fighter talent"
           },
@@ -365,7 +365,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_hunter",
+            "targetId": "hunter",
             "type": "profession",
             "context": "Hunter talent"
           },
@@ -396,7 +396,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_hunter",
+            "targetId": "hunter",
             "type": "profession",
             "context": "Hunter talent"
           },
@@ -427,7 +427,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_hunter",
+            "targetId": "hunter",
             "type": "profession",
             "context": "Hunter talent"
           },
@@ -470,7 +470,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_minstrel",
+            "targetId": "minstrel",
             "type": "profession",
             "context": "Minstrel talent"
           },
@@ -501,7 +501,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_minstrel",
+            "targetId": "minstrel",
             "type": "profession",
             "context": "Minstrel talent"
           },
@@ -532,7 +532,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_minstrel",
+            "targetId": "minstrel",
             "type": "profession",
             "context": "Minstrel talent"
           },
@@ -565,7 +565,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_peddler",
+            "targetId": "peddler",
             "type": "profession",
             "context": "Peddler talent"
           },
@@ -596,7 +596,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_peddler",
+            "targetId": "peddler",
             "type": "profession",
             "context": "Peddler talent"
           },
@@ -627,7 +627,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_peddler",
+            "targetId": "peddler",
             "type": "profession",
             "context": "Peddler talent"
           }
@@ -655,7 +655,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_rider",
+            "targetId": "rider",
             "type": "profession",
             "context": "Rider talent"
           },
@@ -686,7 +686,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_rider",
+            "targetId": "rider",
             "type": "profession",
             "context": "Rider talent"
           },
@@ -722,7 +722,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_rider",
+            "targetId": "rider",
             "type": "profession",
             "context": "Rider talent"
           },
@@ -755,7 +755,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_rogue",
+            "targetId": "rogue",
             "type": "profession",
             "context": "Rogue talent"
           }
@@ -781,7 +781,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_rogue",
+            "targetId": "rogue",
             "type": "profession",
             "context": "Rogue talent"
           },
@@ -812,7 +812,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_rogue",
+            "targetId": "rogue",
             "type": "profession",
             "context": "Rogue talent"
           },
@@ -844,7 +844,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_sorcerer",
+            "targetId": "sorcerer",
             "type": "profession",
             "context": "Sorcerer talent"
           },
@@ -874,7 +874,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_sorcerer",
+            "targetId": "sorcerer",
             "type": "profession",
             "context": "Sorcerer talent"
           },
@@ -904,7 +904,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_sorcerer",
+            "targetId": "sorcerer",
             "type": "profession",
             "context": "Sorcerer talent"
           },
@@ -934,7 +934,7 @@
         ],
         "references": [
           {
-            "targetId": "prof_sorcerer",
+            "targetId": "sorcerer",
             "type": "profession",
             "context": "Sorcerer talent"
           },
@@ -1011,7 +1011,20 @@
     {
       "id": "talent_berserker",
       "name": "Berserker",
-      "effect": "When you are Broken, you can choose to unleash a primal rage. You immediately recover as many points in the Broken attribute as your rank in BERSERKER. You must immediately attack the nearest opponent and keep fighting until Broken again or all opponents are Broken. During your rage, you are immune to MANIPULATION and all close combat attacks do one extra point of damage.",
+      "ranks": [
+        {
+          "rank": 1,
+          "effect": "When you are Broken, you can choose to unleash a primal rage. You immediately recover as many points in the Broken attribute as your rank in BERSERKER.\n You must immediately attack the nearest opponent and keep fighting until Broken again or all opponents are Broken.\n During your rage, you are immune to MANIPULATION and all close combat attacks do one extra point of damage."
+        },
+        {
+          "rank": 2,
+          "effect": "-"
+        },
+        {
+          "rank": 3,
+          "effect": "-"
+        }
+      ],
       "references": [
         {
           "targetId": "rule_broken",

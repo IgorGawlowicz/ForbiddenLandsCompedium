@@ -489,33 +489,33 @@
         "water": "D8"
       },
       "talentOptions": [
-        "talent_path_healing",
-        "talent_path_shifting_shapes",
-        "talent_path_sight"
+        "talent_path_of_healing",
+        "talent_path_of_shifting_shapes",
+        "talent_path_of_sight"
       ],
       "references": [
         {
-          "targetId": "endurance",
+          "targetId": "skill_endurance",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "survival",
+          "targetId": "skill_survival",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "insight",
+          "targetId": "skill_insight",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "healing",
+          "targetId": "skill_healing",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "animal_handling",
+          "targetId": "skill_animal_handling",
           "type": "skill",
           "context": "Class skill"
         },
@@ -569,33 +569,33 @@
         "water": "D6"
       },
       "talentOptions": [
-        "talent_path_blade",
-        "talent_path_enemy",
-        "talent_path_shield"
+        "talent_path_of_the_blade",
+        "talent_path_of_the_enemy",
+        "talent_path_of_the_shield"
       ],
       "references": [
         {
-          "targetId": "might",
+          "targetId": "skill_might",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "endurance",
+          "targetId": "skill_endurance",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "melee",
+          "targetId": "skill_melee",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "crafting",
+          "targetId": "skill_crafting",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "move",
+          "targetId": "skill_move",
           "type": "skill",
           "context": "Class skill"
         },
@@ -650,33 +650,33 @@
         "arrows": "D10"
       },
       "talentOptions": [
-        "talent_path_arrow",
-        "talent_path_beast",
-        "talent_path_forest"
+        "talent_path_of_the_arrow",
+        "talent_path_of_the_beast",
+        "talent_path_of_the_forest"
       ],
       "references": [
         {
-          "targetId": "stealth",
+          "targetId": "skill_stealth",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "move",
+          "targetId": "skill_move",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "marksmanship",
+          "targetId": "skill_marksmanship",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "scouting",
+          "targetId": "skill_scouting",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "survival",
+          "targetId": "skill_survival",
           "type": "skill",
           "context": "Class skill"
         },
@@ -730,33 +730,33 @@
         "water": "D6"
       },
       "talentOptions": [
-        "talent_path_hymn",
-        "talent_path_song",
-        "talent_path_warcry"
+        "talent_path_of_the_hymn",
+        "talent_path_of_the_song",
+        "talent_path_of_the_warcry"
       ],
       "references": [
         {
-          "targetId": "lore",
+          "targetId": "skill_lore",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "insight",
+          "targetId": "skill_insight",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "manipulation",
+          "targetId": "skill_manipulation",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "performance",
+          "targetId": "skill_performance",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "healing",
+          "targetId": "skill_healing",
           "type": "skill",
           "context": "Class skill"
         },
@@ -810,33 +810,33 @@
         "water": "D3"
       },
       "talentOptions": [
-        "talent_path_gold",
-        "talent_path_lies",
-        "talent_path_many_things"
+        "talent_path_of_gold",
+        "talent_path_of_lies",
+        "talent_path_of_many_things"
       ],
       "references": [
         {
-          "targetId": "crafting",
+          "targetId": "skill_crafting",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "sleight_of_hand",
+          "targetId": "skill_sleight_of_hand",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "scouting",
+          "targetId": "skill_scouting",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "insight",
+          "targetId": "skill_insight",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "manipulation",
+          "targetId": "skill_manipulation",
           "type": "skill",
           "context": "Class skill"
         },
@@ -891,33 +891,33 @@
         "arrows": "D10"
       },
       "talentOptions": [
-        "talent_path_companion",
-        "talent_path_knight",
-        "talent_path_plains"
+        "talent_path_of_the_companion",
+        "talent_path_of_the_knight",
+        "talent_path_of_the_plains"
       ],
       "references": [
         {
-          "targetId": "endurance",
+          "targetId": "skill_endurance",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "melee",
+          "targetId": "skill_melee",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "marksmanship",
+          "targetId": "skill_marksmanship",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "survival",
+          "targetId": "skill_survival",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "animal_handling",
+          "targetId": "skill_animal_handling",
           "type": "skill",
           "context": "Class skill"
         },
@@ -971,33 +971,33 @@
         "water": "D6"
       },
       "talentOptions": [
-        "talent_path_face",
-        "talent_path_killer",
-        "talent_path_poison"
+        "talent_path_of_the_face",
+        "talent_path_of_the_killer",
+        "talent_path_of_poison"
       ],
       "references": [
         {
-          "targetId": "melee",
+          "targetId": "skill_melee",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "stealth",
+          "targetId": "skill_stealth",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "sleight_of_hand",
+          "targetId": "skill_sleight_of_hand",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "move",
+          "targetId": "skill_move",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "manipulation",
+          "targetId": "skill_manipulation",
           "type": "skill",
           "context": "Class skill"
         },
@@ -1051,34 +1051,34 @@
         "water": "D8"
       },
       "talentOptions": [
-        "talent_path_blood",
-        "talent_path_death",
-        "talent_path_signs",
-        "talent_path_stone"
+        "talent_path_of_blood",
+        "talent_path_of_death",
+        "talent_path_of_signs",
+        "talent_path_of_stone"
       ],
       "references": [
         {
-          "targetId": "crafting",
+          "targetId": "skill_crafting",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "sleight_of_hand",
+          "targetId": "skill_sleight_of_hand",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "lore",
+          "targetId": "skill_lore",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "insight",
+          "targetId": "skill_insight",
           "type": "skill",
           "context": "Class skill"
         },
         {
-          "targetId": "manipulation",
+          "targetId": "skill_manipulation",
           "type": "skill",
           "context": "Class skill"
         },

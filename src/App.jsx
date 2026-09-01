@@ -10,6 +10,10 @@ import EntryList from "./components/EntryList";
 import EntryDetail from "./components/EntryDetail";
 import HistoryBar from "./components/HistoryBar";
 import LandingPage from "./components/LandingPage";
+import FavoritesSidebar from "./components/FavoritesSidebar";
+import { useFavorites } from "./hooks/useFavorites";
+import { useFavoritesPanel } from "./hooks/useFavoritesPanel";
+import { useIsMobile } from "./hooks/useIsMobile";
 import "./index.css";
 
 export default function App() {
@@ -22,6 +26,9 @@ export default function App() {
   const [showLanding, setShowLanding] = useState(true);
   const [history, setHistory] = useState([]);
   const [mobileNavOpen, setMobileNavOpen] = useState(false);
+  const [mobileFavoritesOpen, setMobileFavoritesOpen] = useState(false);
+  const { favoriteIds, isFavorite, toggleFavorite, removeFavorite } = useFavorites();
+  const isMobile = useIsMobile();
 
   useEffect(() => {
     loadDatabase()
@@ -35,6 +42,15 @@ export default function App() {
   );
 
   const entryById = useMemo(() => buildEntryMap(entries), [entries]);
+
+  const favoriteEntries = useMemo(
+    () => favoriteIds.map((id) => entryById.get(id)).filter(Boolean),
+    [favoriteIds, entryById],
+  );
+
+  const [favoritesPanelOpen, setFavoritesPanelOpen] = useFavoritesPanel(
+    favoriteIds.length,
+  );
 
   const searchResults = useMemo(
     () => (query.trim() ? searchEntries(entries, query) : []),
@@ -103,6 +119,7 @@ export default function App() {
     setSelectedId(null);
     setHistory([]);
     setMobileNavOpen(false);
+    setMobileFavoritesOpen(false);
   }
 
   function leaveLanding() {
@@ -121,6 +138,7 @@ export default function App() {
 
     setQuery("");
     setMobileNavOpen(false);
+    setMobileFavoritesOpen(false);
 
     const nav = findNavForEntry(entry);
     if (nav?.sectionId && nav?.groupId) {
@@ -144,6 +162,7 @@ export default function App() {
       leaveLanding();
       setQuery("");
       setMobileNavOpen(false);
+      setMobileFavoritesOpen(false);
       setSectionId(ref.resolved.sectionId);
       setGroupId(ref.resolved.groupId);
 
@@ -172,6 +191,7 @@ export default function App() {
     setSectionId(nextSectionId);
     setGroupId(nextGroupId);
     setMobileNavOpen(false);
+    setMobileFavoritesOpen(false);
 
     const groupEntries = getGroupEntries(entries, nextSectionId, nextGroupId);
     if (groupEntries.length) {
@@ -219,6 +239,32 @@ export default function App() {
     openEntry(target.id, { recordHistory: false });
   }
 
+  function handleToggleFavorite(entryId) {
+    const adding = !isFavorite(entryId);
+    toggleFavorite(entryId);
+    if (adding) {
+      setFavoritesPanelOpen(true);
+      if (isMobile) {
+        setMobileFavoritesOpen(true);
+      }
+    }
+  }
+
+  function handleFavoritesToggle() {
+    setMobileNavOpen(false);
+    if (isMobile) {
+      setMobileFavoritesOpen((current) => !current);
+      return;
+    }
+    if (favoriteIds.length === 0) return;
+    setFavoritesPanelOpen((current) => !current);
+  }
+
+  function handleCloseFavoritesPanel() {
+    setFavoritesPanelOpen(false);
+    setMobileFavoritesOpen(false);
+  }
+
   function handleSearchSelect(entryId) {
     openEntry(entryId);
   }
@@ -242,6 +288,17 @@ export default function App() {
   const viewingLinkedEntry =
     browsing && selectedEntry && !visibleEntries.some((e) => e.id === selectedEntry.id);
 
+  const showNavSidebar = !query.trim();
+  const showFavoritesPanel = favoritesPanelOpen && favoriteIds.length > 0;
+  const appBodyClass = [
+    "app-body",
+    showLanding ? "landing-layout" : "",
+    !showNavSidebar ? "no-nav-sidebar" : "",
+    showFavoritesPanel ? "favorites-open" : "",
+  ]
+    .filter(Boolean)
+    .join(" ");
+
   return (
     <div className="app-shell">
       <header className="site-header">
@@ -251,7 +308,10 @@ export default function App() {
             className="burger-button"
             aria-label="Open navigation menu"
             aria-expanded={mobileNavOpen}
-            onClick={() => setMobileNavOpen(true)}
+            onClick={() => {
+              setMobileFavoritesOpen(false);
+              setMobileNavOpen(true);
+            }}
           >
             ☰
           </button>
@@ -259,6 +319,26 @@ export default function App() {
             <div className="header-ornament">✦ ✦ ✦</div>
             <h1>Forbidden Lands</h1>
             <p className="site-tagline">Player&apos;s Compendium</p>
+          </button>
+          <button
+            type="button"
+            className={
+              showFavoritesPanel || mobileFavoritesOpen
+                ? "favorites-toggle-button active"
+                : "favorites-toggle-button"
+            }
+            aria-label={
+              showFavoritesPanel || mobileFavoritesOpen
+                ? "Hide favorites"
+                : "Show favorites"
+            }
+            aria-expanded={showFavoritesPanel || mobileFavoritesOpen}
+            onClick={handleFavoritesToggle}
+          >
+            ★
+            {favoriteEntries.length > 0 && (
+              <span className="favorites-badge">{favoriteEntries.length}</span>
+            )}
           </button>
         </div>
         <SearchBar
@@ -268,8 +348,8 @@ export default function App() {
         />
       </header>
 
-      <div className={`app-body${showLanding ? " landing-layout" : ""}`}>
-        {!query.trim() && (
+      <div className={appBodyClass}>
+        {showNavSidebar && (
           <Sidebar
             activeSection={sectionId}
             activeGroup={groupId}
@@ -335,6 +415,8 @@ export default function App() {
                     entry={selectedEntry}
                     references={resolvedReferences}
                     onOpenReference={openReference}
+                    isFavorite={isFavorite(selectedEntry.id)}
+                    onToggleFavorite={handleToggleFavorite}
                   />
                 ) : (
                   <p className="empty-state">Select an entry to read.</p>
@@ -343,6 +425,16 @@ export default function App() {
             </div>
           )}
         </main>
+
+        <FavoritesSidebar
+          favorites={favoriteEntries}
+          selectedId={selectedEntry?.id}
+          desktopOpen={showFavoritesPanel}
+          mobileOpen={mobileFavoritesOpen}
+          onClose={handleCloseFavoritesPanel}
+          onSelect={(entryId) => openEntry(entryId)}
+          onRemove={removeFavorite}
+        />
       </div>
 
       <footer className="site-footer">

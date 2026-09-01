@@ -33,7 +33,7 @@ export async function loadDatabase() {
   // Log the final structure
   //console.log('Final parts keys:', Object.keys(parts));
   //console.log('References in parts:', parts.references ? 'Yes' : 'No');
-  
+  console.log('parts.adventurersAndLegends:', parts.adventurersAndLegends);
   return {
     metadata: parts.metadata ?? {},
     references: parts.references ?? { index: { byId: {}, byType: {}, aliases: {} }, unresolved: [] },
@@ -46,5 +46,6 @@ export async function loadDatabase() {
     stronghold: parts.stronghold ?? { functions: [], hirelings: [] },
     criticalInjuries: parts.criticalInjuries ?? {},
     rules: parts.rules ?? {},
+    adventurersAndLegends: parts.adventurersAndLegends?.adventurersAndLegends ?? {},
   };
 }

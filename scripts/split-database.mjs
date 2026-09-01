@@ -152,6 +152,7 @@ const files = {
   "stronghold.json": db.stronghold,
   "critical-injuries.json": db.criticalInjuries,
   "rules.json": db.rules,
+  "adventurers-and-legends.json": db.adventurersAndLegends,
 };
 
 for (const [name, data] of Object.entries(files)) {

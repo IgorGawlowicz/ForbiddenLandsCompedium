@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "game": "Forbidden Lands",
   "files": [
     "metadata.json",
@@ -12,6 +12,7 @@
     "gear.json",
     "stronghold.json",
     "critical-injuries.json",
-    "rules.json"
+    "rules.json",
+    "adventurers-and-legends.json"
   ]
 }

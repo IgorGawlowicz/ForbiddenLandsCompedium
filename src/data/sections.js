@@ -105,6 +105,21 @@ export const NAV_SECTIONS = [
       { id: "horror", label: "Horror", filter: (e) => e.group === "horror" },
     ],
   },
+  {
+    id: "legends",
+    label: "Legends & Adventurers",
+    groups: [
+      { id: "reference-guide", label: "Reference Guide", filter: (e) => e.category === "Reference Guide" },
+      { id: "kin-table", label: "Kin Table", filter: (e) => e.id === "legends_kin_table" },
+      { id: "childhood", label: "Childhood", filter: (e) => e.category === "Childhood" },
+      { id: "profession-table", label: "Profession Table", filter: (e) => e.id === "legends_profession_table" },
+      { id: "profession-talents", label: "Profession Talents", filter: (e) => e.category === "Profession Talent" && e.section === "legends" },
+      { id: "formative-events", label: "Formative Events", filter: (e) => e.category === "Formative Event" },
+      { id: "how-did-you-meet", label: "How Did You Meet?", filter: (e) => e.category === "How Did You Meet?" },
+      { id: "legend-generator", label: "Legend Generator", filter: (e) => e.category === "Legend Generator" },
+      { id: "monster-generator", label: "Monster Generator", filter: (e) => e.category === "Monster Generator" },
+    ],
+  },
 ];
 
 function sortEntries(entries, sectionId, groupId) {
@@ -118,6 +133,13 @@ function sortEntries(entries, sectionId, groupId) {
     "sea-mishap",
   ]);
   const injuryGroups = new Set(["slash", "blunt", "stab", "other", "horror"]);
+  const legendGroups = new Set([
+    "childhood",
+    "profession-talents",
+    "formative-events",
+    "how-did-you-meet",
+    "reference-guide",
+  ]);
 
   if (mishapGroups.has(groupId) || (sectionId === "injuries" && injuryGroups.has(groupId))) {
     return [...entries].sort((a, b) => {
@@ -130,6 +152,53 @@ function sortEntries(entries, sectionId, groupId) {
     });
   }
 
+  // Sort legend generator and monster generator entries by name
+  if (sectionId === "legends" && (groupId === "legend-generator" || groupId === "monster-generator")) {
+    return [...entries].sort((a, b) => a.name.localeCompare(b.name));
+  }
+
+  // Sort childhood entries by kin then roll
+  if (sectionId === "legends" && groupId === "childhood") {
+    return [...entries].sort((a, b) => {
+      const kinA = a.data?.kin || "";
+      const kinB = b.data?.kin || "";
+      if (kinA !== kinB) return kinA.localeCompare(kinB);
+      return (a.data?.roll || 0) - (b.data?.roll || 0);
+    });
+  }
+
+  // Sort formative events by profession then roll
+  if (sectionId === "legends" && groupId === "formative-events") {
+    return [...entries].sort((a, b) => {
+      const profA = a.data?.profession || "";
+      const profB = b.data?.profession || "";
+      if (profA !== profB) return profA.localeCompare(profB);
+      return (a.data?.roll || 0) - (b.data?.roll || 0);
+    });
+  }
+
+  // Sort how did you meet by range
+  if (sectionId === "legends" && groupId === "how-did-you-meet") {
+    return [...entries].sort((a, b) => {
+      const rangeA = a.data?.range || "";
+      const rangeB = b.data?.range || "";
+      return rangeA.localeCompare(rangeB);
+    });
+  }
+
+  // Sort profession talents by profession then roll
+  if (sectionId === "legends" && groupId === "profession-talents") {
+    return [...entries].sort((a, b) => {
+      const profA = a.data?.profession || "";
+      const profB = b.data?.profession || "";
+      if (profA !== profB) return profA.localeCompare(profB);
+      const rollA = a.data?.roll || "";
+      const rollB = b.data?.roll || "";
+      return rollA.localeCompare(rollB);
+    });
+  }
+
+  // Default sort by name
   return [...entries].sort((a, b) => a.name.localeCompare(b.name));
 }
 

@@ -40,6 +40,17 @@ const RULE_SECTION_LABELS = {
   gameplay: "Gameplay",
 };
 
+const LEGEND_SECTION_LABELS = {
+  referenceGuide: "Reference Guide",
+  childhood: "Childhood",
+  profession: "Profession",
+  professionTalents: "Profession Talents",
+  formativeEvents: "Formative Events",
+  howDidYouMeet: "How Did You Meet?",
+  legendGenerator: "Legend Generator",
+  monsterGenerator: "Monster Generator",
+};
+
 function collectSearchText(value) {
   if (value == null) return "";
   if (typeof value === "string" || typeof value === "number" || typeof value === "boolean") {
@@ -77,6 +88,157 @@ function makeEntry({ id, name, section, category, subtitle, data, group }) {
     searchText,
     references: Array.isArray(data?.references) ? data.references : [],
   };
+}
+
+function addChildhoodEntries(entries, childhoodData) {
+  if (!childhoodData) return;
+  
+  for (const kinGroup of childhoodData) {
+    entries.push(
+      makeEntry({
+        id: `childhood_${kinGroup.kin.toLowerCase().replace(/\s/g, '_')}`,
+        name: `${kinGroup.kin} Childhood`,
+        section: "legends",
+        category: "Childhood",
+        subtitle: `${kinGroup.entries.length} entries`,
+        data: { kin: kinGroup.kin, entries: kinGroup.entries },
+      }),
+    );
+  }
+}
+
+function addProfessionTalentEntries(entries, talentsData) {
+  if (!talentsData?.table) return;
+  
+  for (const professionGroup of talentsData.table) {
+    entries.push(
+      makeEntry({
+        id: `talent_${professionGroup.profession.toLowerCase().replace(/\s/g, '_')}`,
+        name: `${professionGroup.profession} Talents`,
+        section: "legends",
+        category: "Profession Talent",
+        subtitle: `${professionGroup.entries.length} entries`,
+        data: { profession: professionGroup.profession, entries: professionGroup.entries },
+      }),
+    );
+  }
+}
+
+function addFormativeEventEntries(entries, eventsData) {
+  if (!eventsData) return;
+  
+  for (const professionGroup of eventsData) {
+    entries.push(
+      makeEntry({
+        id: `event_${professionGroup.profession.toLowerCase().replace(/\s/g, '_')}`,
+        name: `${professionGroup.profession} Formative Events`,
+        section: "legends",
+        category: "Formative Event",
+        subtitle: `${professionGroup.entries.length} entries`,
+        data: { profession: professionGroup.profession, entries: professionGroup.entries },
+      }),
+    );
+  }
+}
+
+function addHowDidYouMeetEntries(entries, meetData) {
+  if (!meetData) return;
+  
+  for (const meet of meetData) {
+    entries.push(
+      makeEntry({
+        id: `meet_${meet.range.replace('-', '_')}`,
+        name: meet.name,
+        section: "legends",
+        category: "How Did You Meet?",
+        subtitle: `Roll ${meet.range}`,
+        data: meet,
+      }),
+    );
+  }
+}
+
+function addLegendGeneratorEntries(entries, generatorData) {
+  if (!generatorData) return;
+  
+  // Add each table as a separate entry
+  const tableNames = {
+    age: "Legend Age",
+    who: "Legend Character",
+    sought: "Legend Goal",
+    because: "Legend Motivation",
+    location: "Legend Location",
+    distance: "Legend Distance",
+    terrainType: "Legend Terrain",
+    direction: "Legend Direction",
+    whatHappened: "Legend Event",
+    itIsSaid: "Legend Treasure"
+  };
+  
+  for (const [tableKey, tableData] of Object.entries(generatorData)) {
+    if (Array.isArray(tableData)) {
+      entries.push(
+        makeEntry({
+          id: `legend_${tableKey}`,
+          name: tableNames[tableKey] ?? tableKey,
+          section: "legends",
+          category: "Legend Generator",
+          subtitle: `${tableData.length} entries`,
+          data: { table: tableKey, entries: tableData },
+        }),
+      );
+    }
+  }
+}
+
+function addMonsterGeneratorEntries(entries, monsterData) {
+  if (!monsterData) return;
+  
+  const tableNames = {
+    size: "Monster Size",
+    diet: "Monster Diet",
+    limbs: "Monster Limbs",
+    head: "Monster Head",
+    armor: "Monster Armor",
+    tail: "Monster Tail",
+    movement: "Monster Movement",
+    skills: "Monster Skills",
+    traits: "Monster Traits",
+    weaknesses: "Monster Weaknesses",
+    motivations: "Monster Motivations",
+    attacks: "Monster Attacks",
+    sampleAttacks: "Monster Sample Attacks"
+  };
+  
+  for (const [tableKey, tableData] of Object.entries(monsterData)) {
+    if (Array.isArray(tableData)) {
+      entries.push(
+        makeEntry({
+          id: `monster_${tableKey}`,
+          name: tableNames[tableKey] ?? tableKey,
+          section: "legends",
+          category: "Monster Generator",
+          subtitle: `${tableData.length} entries`,
+          data: { table: tableKey, entries: tableData },
+        }),
+      );
+    } else if (typeof tableData === 'object' && tableData !== null) {
+      for (const [subKey, subData] of Object.entries(tableData)) {
+        if (Array.isArray(subData)) {
+          entries.push(
+            makeEntry({
+              id: `monster_attacks_${subKey}`,
+              name: `Monster Attacks - ${subKey}`,
+              section: "legends",
+              category: "Monster Generator",
+              subtitle: `${subData.length} entries`,
+              data: { table: `attacks_${subKey}`, entries: subData },
+            }),
+          );
+        }
+      }
+    }
+  }
 }
 
 export function buildEntryMap(entries) {
@@ -553,8 +715,85 @@ export function buildIndex(db) {
     }
   }
 
-  indexRules(entries, db.rules);
+  if (db.adventurersAndLegends) {
+    const legends = db.adventurersAndLegends;
+    
+    // Reference Guide
+    if (legends.referenceGuide) {
+      entries.push(
+        makeEntry({
+          id: "legends_reference_guide",
+          name: "Reference Guide for Rolling Up an Adventurer",
+          section: "legends",
+          category: "Reference Guide",
+          data: legends.referenceGuide,
+        }),
+      );
+    }
+    
+    // Kin Table
+    if (legends.kin?.table) {
+      entries.push(
+        makeEntry({
+          id: "legends_kin_table",
+          name: "Kin Table",
+          section: "legends",
+          category: "Kin",
+          subtitle: `${legends.kin.table.length} entries`,
+          data: { table: "kin", entries: legends.kin.table },
+        }),
+      );
+    }
+    
+    // Profession Table
+    if (legends.profession?.table) {
+      entries.push(
+        makeEntry({
+          id: "legends_profession_table",
+          name: "Profession Table",
+          section: "legends",
+          category: "Profession",
+          subtitle: `${legends.profession.table.length} entries`,
+          data: { table: "profession", entries: legends.profession.table },
+        }),
+      );
+    }
+    
+    // Childhood Tables
+    if (legends.childhood) {
+      addChildhoodEntries(entries, legends.childhood);
+    }
 
+    // Profession Talents
+    if (legends.professionTalents) {
+      addProfessionTalentEntries(entries, legends.professionTalents);
+    }
+
+    // Formative Events
+    if (legends.formativeEvents) {
+      addFormativeEventEntries(entries, legends.formativeEvents);
+    }
+    
+    // How Did You Meet?
+    if (legends.howDidYouMeet) {
+      addHowDidYouMeetEntries(entries, legends.howDidYouMeet);
+    }
+    
+    // Legend Generator
+    if (legends.legendGenerator) {
+      addLegendGeneratorEntries(entries, legends.legendGenerator);
+    }
+    
+    // Monster Generator
+    if (legends.monsterGenerator) {
+      addMonsterGeneratorEntries(entries, legends.monsterGenerator);
+    }
+  }
+
+  console.log('adventurersAndLegends keys:', Object.keys(db.adventurersAndLegends || {}));
+  console.log('referenceGuide exists?', !!db.adventurersAndLegends?.referenceGuide);
+
+  indexRules(entries, db.rules);
   return entries;
 }
 

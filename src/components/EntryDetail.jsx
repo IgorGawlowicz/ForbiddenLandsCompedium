@@ -46,6 +46,19 @@ function RankList({ ranks }) {
     </div>
   );
 }
+function formatAttributes(attributes) {
+  if (!attributes) return null;
+  return Object.entries(attributes)
+    .map(([key, value]) => `${key}: ${value}`)
+    .join(" · ");
+}
+
+function formatSkills(skills) {
+  if (!skills) return null;
+  return Object.entries(skills)
+    .map(([key, value]) => `${key}: ${value}`)
+    .join(" · ");
+}
 
 function RuleList({ label, rules }) {
   if (!rules?.length) return null;
@@ -92,6 +105,34 @@ function DataTable({ columns, rows }) {
       </table>
     </div>
   );
+}
+function formatText(text) {
+  if (!text) return text;
+  let formatted = text.replace(/_/g, ' ');
+  
+  formatted = formatted.replace(/^talent\s+/i, '');
+  
+  const exceptions = ['of', 'the', 'and', 'for', 'with', 'on', 'at', 'from', 'by', 'in', 'to'];
+  const words = formatted.split(' ');
+  
+  const capitalized = words.map((word, index) => {
+    if (index === 0) {
+      return word.charAt(0).toUpperCase() + word.slice(1).toLowerCase();
+    }
+    
+    if (exceptions.includes(word.toLowerCase())) {
+      return word.toLowerCase();
+    }
+    
+    return word.charAt(0).toUpperCase() + word.slice(1).toLowerCase();
+  });
+  
+  return capitalized.join(' ');
+}
+
+function formatTextArray(items) {
+  if (!items) return items;
+  return items.map(item => formatText(item));
 }
 
 function LightDarknessTable({ data }) {
@@ -239,7 +280,13 @@ function RuleFields({ data }) {
   );
 }
 
-export default function EntryDetail({ entry, references, onOpenReference }) {
+export default function EntryDetail({
+  entry,
+  references,
+  onOpenReference,
+  isFavorite,
+  onToggleFavorite,
+}) {
   const { category, data } = entry;
 
   const isMishap = category.includes("Mishap");
@@ -250,9 +297,22 @@ export default function EntryDetail({ entry, references, onOpenReference }) {
   return (
     <article className="entry-detail">
       <header className="entry-header">
-        <p className="entry-category">{category}</p>
-        <h2>{entry.name}</h2>
-        {entry.subtitle && <p className="entry-subtitle">{entry.subtitle}</p>}
+        <div className="entry-header-top">
+          <div>
+            <p className="entry-category">{category}</p>
+            <h2>{entry.name}</h2>
+            {entry.subtitle && <p className="entry-subtitle">{entry.subtitle}</p>}
+          </div>
+          <button
+            type="button"
+            className={isFavorite ? "favorite-toggle active" : "favorite-toggle"}
+            aria-label={isFavorite ? "Remove from favorites" : "Add to favorites"}
+            aria-pressed={isFavorite}
+            onClick={() => onToggleFavorite?.(entry.id)}
+          >
+            {isFavorite ? "★" : "☆"}
+          </button>
+        </div>
       </header>
 
       <dl className="entry-fields">
@@ -296,20 +356,20 @@ export default function EntryDetail({ entry, references, onOpenReference }) {
           <>
             <Field label="Description" value={data.description} />
             <Field label="Key Attribute" value={data.keyAttribute} />
-            <StringList label="Skills" items={data.skills} />
-            <StringList label="Nicknames" items={data.typicalNicknames} />
-            <StringList label="Pride Options" items={data.prideOptions} />
-            <StringList label="Dark Secret Options" items={data.darkSecretOptions} />
+            <StringList label="Skills" items={formatTextArray(data.skills)} />
+            <StringList label="Nicknames" items={formatTextArray(data.typicalNicknames)} />
+            <StringList label="Pride Options" items={formatTextArray(data.prideOptions)} />
+            <StringList label="Dark Secret Options" items={formatTextArray(data.darkSecretOptions)} />
             <Field label="Starting Gear" value={data.gear} />
             {data.resourceDice && (
               <Field
                 label="Resource Dice"
                 value={Object.entries(data.resourceDice)
-                  .map(([key, val]) => `${key}: ${val}`)
+                  .map(([key, val]) => `${formatText(key)}: ${val}`)
                   .join(" · ")}
               />
             )}
-            <StringList label="Talent Paths" items={data.talentOptions} />
+            <StringList label="Talent Paths" items={formatTextArray(data.talentOptions)} />
           </>
         )}
 
@@ -543,6 +603,134 @@ export default function EntryDetail({ entry, references, onOpenReference }) {
             <Field label="Time Limit" value={data.timeLimit} />
             <Field label="Effects" value={data.effects} />
             <Field label="Healing Time" value={data.healingTime} />
+          </>
+        )}
+        {category === "Reference Guide" && (
+          <>
+            <Field label="Description" value={data.description} />
+            <StringList label="Steps" items={data.steps?.map(s => `Step ${s.step}: ${s.description}${s.details ? ' - ' + s.details : ''}`)} />
+          </>
+        )}
+
+        {category === "Childhood" && data.entries && (
+          <>
+            <Field label="Kin" value={data.kin} />
+            <DataTable
+              columns={[
+                { key: "roll", label: "Roll" },
+                { key: "name", label: "Name" },
+                { key: "description", label: "Description" },
+                { key: "attributes", label: "Attributes" },
+                { key: "skills", label: "Skills" },
+              ]}
+              rows={data.entries.map(e => ({
+                ...e,
+                attributes: Object.entries(e.attributes || {}).map(([k,v]) => `${k}: ${v}`).join(", "),
+                skills: Object.entries(e.skills || {}).map(([k,v]) => `${k}: ${v}`).join(", "),
+              }))}
+            />
+          </>
+        )}
+
+        {category === "Formative Event" && data.entries && (
+          <>
+            <Field label="Profession" value={data.profession} />
+            <DataTable
+              columns={[
+                { key: "roll", label: "Roll" },
+                { key: "name", label: "Name" },
+                { key: "description", label: "Description" },
+                { key: "skills", label: "Skills" },
+                { key: "talent", label: "Talent" },
+                { key: "gear", label: "Gear" },
+              ]}
+              rows={data.entries.map(e => ({
+                ...e,
+                skills: Object.entries(e.skills || {}).map(([k,v]) => `${k}: ${v}`).join(", "),
+              }))}
+            />
+          </>
+        )}
+
+        {category === "How Did You Meet?" && (
+          <>
+            <Field label="Roll" value={data.range} />
+            <Field label="Description" value={data.description} />
+          </>
+        )}
+
+        {category === "Legend Generator" && data.entries && (
+          <DataTable
+            columns={[
+              { key: "range", label: "Roll" },
+              ...Object.keys(data.entries[0] || {})
+                .filter(key => key !== "range")
+                .map(key => ({ key, label: key.charAt(0).toUpperCase() + key.slice(1) }))
+            ]}
+            rows={data.entries}
+          />
+        )}
+
+      {category === "Monster Generator" && data.entries && (
+        <DataTable
+          columns={(() => {
+            const firstRow = data.entries[0] || {};
+            const columns = [];
+            
+            if (firstRow.hasOwnProperty('range')) {
+              columns.push({ key: "range", label: "Roll" });
+            }
+            
+            if (firstRow.hasOwnProperty('attack_range')) {
+              columns.push({ key: "attack_range", label: "Range" });
+            }
+            
+            const excludedKeys = new Set(['range', 'attack_range']);
+            for (const key of Object.keys(firstRow)) {
+              if (!excludedKeys.has(key)) {
+                columns.push({ 
+                  key, 
+                  label: key.charAt(0).toUpperCase() + key.replace(/([A-Z])/g, " $1").trim() 
+                });
+              }
+            }
+            
+            return columns;
+          })()}
+          rows={data.entries}
+        />
+      )}
+
+        {entry.id === "legends_kin_table" && data.entries && (
+          <DataTable
+            columns={[
+              { key: "range", label: "Roll" },
+              { key: "kin", label: "Kin" }
+            ]}
+            rows={data.entries}
+          />
+        )}
+
+        {entry.id === "legends_profession_table" && data.entries && (
+          <DataTable
+            columns={[
+              { key: "range", label: "Roll" },
+              { key: "profession", label: "Profession" }
+            ]}
+            rows={data.entries}
+          />
+        )}
+
+        {category === "Profession Talent" && data.entries && (
+          <>
+            <Field label="Profession" value={data.profession} />
+            <DataTable
+              columns={[
+                { key: "roll", label: "Roll" },
+                { key: "talent", label: "Talent" },
+              ]}
+              rows={data.entries}
+            />
           </>
         )}
 
