@@ -1,0 +1,1 @@
+After opening favorite bookmark scroll down to main content block on mobile

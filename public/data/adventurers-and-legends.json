@@ -4,310 +4,3005 @@
       "id": "reference_guide",
       "name": "Reference Guide for Rolling Up an Adventurer",
       "steps": [
-        { "step": 1, "description": "Roll or choose on the table for Kin.", "details": "Write down the Kin talent (page 33 in the Player's Handbook) for your kin." },
-        { "step": 2, "description": "Roll once on the table for Childhood for the kin that your adventurer belongs to.", "details": "Write down your attributes based on the roll." },
-        { "step": 3, "description": "Write down your skills based on the roll." },
-        { "step": 4, "description": "Roll or choose on the table for profession." },
-        { "step": 5, "description": "Roll or choose on the table for profession talent." },
-        { "step": 6, "description": "Roll once on the table for Formative Events for your profession.", "details": "Write down skills you acquire based on the roll. Write down the talent you acquire based on the roll. Write down any gear you acquire based on the roll." },
-        { "step": 7, "description": "You are now Young. You can choose whether you want to start the game Young (go to step 9), or if you want to roll once more for Formative events and become Adult (repeat step 5, then go to step 7)." },
-        { "step": 8, "description": "You are now Adult. Lower an attribute of your choosing one point. You can choose whether you want to start the game as an Adult (go to step 9) or if you want to roll once more for Formative events and become Old (repeat step 5, then go to step 8)." },
-        { "step": 9, "description": "You are now Old. Lower an attribute of your choosing by one point. No attribute can go to zero. You must now start the game, by going to step 9." },
-        { "step": 10, "description": "You may redistribute one attribute point of your choice, up to a maximum of 6 in the key attribute of your kin or profession (see the Player's Handbook)." },
-        { "step": 11, "description": "Roll once on the table for How Did You Meet? to determine how you met the other adventurers in the group." },
-        { "step": 12, "description": "(Optional) Roll a D3 for Pride, Dark Secret, and relationships with other adventurers." },
-        { "step": 13, "description": "Start the game with silver and Resource Die according to your profession description in Chapter 2 of the Player's Handbook." }
+        {
+          "step": 1,
+          "description": "Roll or choose on the table for Kin.",
+          "details": "Write down the Kin talent (page 33 in the Player's Handbook) for your kin."
+        },
+        {
+          "step": 2,
+          "description": "Roll once on the table for Childhood for the kin that your adventurer belongs to.",
+          "details": "Write down your attributes based on the roll."
+        },
+        {
+          "step": 3,
+          "description": "Write down your skills based on the roll."
+        },
+        {
+          "step": 4,
+          "description": "Roll or choose on the table for profession."
+        },
+        {
+          "step": 5,
+          "description": "Roll or choose on the table for profession talent."
+        },
+        {
+          "step": 6,
+          "description": "Roll once on the table for Formative Events for your profession.",
+          "details": "Write down skills you acquire based on the roll. Write down the talent you acquire based on the roll. Write down any gear you acquire based on the roll."
+        },
+        {
+          "step": 7,
+          "description": "You are now Young. You can choose whether you want to start the game Young (go to step 9), or if you want to roll once more for Formative events and become Adult (repeat step 5, then go to step 7)."
+        },
+        {
+          "step": 8,
+          "description": "You are now Adult. Lower an attribute of your choosing one point. You can choose whether you want to start the game as an Adult (go to step 9) or if you want to roll once more for Formative events and become Old (repeat step 5, then go to step 8)."
+        },
+        {
+          "step": 9,
+          "description": "You are now Old. Lower an attribute of your choosing by one point. No attribute can go to zero. You must now start the game, by going to step 9."
+        },
+        {
+          "step": 10,
+          "description": "You may redistribute one attribute point of your choice, up to a maximum of 6 in the key attribute of your kin or profession (see the Player's Handbook)."
+        },
+        {
+          "step": 11,
+          "description": "Roll once on the table for How Did You Meet? to determine how you met the other adventurers in the group."
+        },
+        {
+          "step": 12,
+          "description": "(Optional) Roll a D3 for Pride, Dark Secret, and relationships with other adventurers."
+        },
+        {
+          "step": 13,
+          "description": "Start the game with silver and Resource Die according to your profession description in Chapter 2 of the Player's Handbook."
+        }
       ]
     },
     "kin": {
       "table": [
-        { "range": "11-22", "kin": "Alderlander Human" },
-        { "range": "23-31", "kin": "Aslene Human" },
-        { "range": "32-34", "kin": "Ailander Human" },
-        { "range": "35-41", "kin": "Half-Elf" },
-        { "range": "42-44", "kin": "Halfling" },
-        { "range": "45-52", "kin": "Goblin" },
-        { "range": "53-56", "kin": "Orc" },
-        { "range": "61-62", "kin": "Wolfkin" },
-        { "range": "63-64", "kin": "Dwarf" },
-        { "range": "65-66", "kin": "Elf" }
+        {
+          "range": "11-22",
+          "kin": "Alderlander Human"
+        },
+        {
+          "range": "23-31",
+          "kin": "Aslene Human"
+        },
+        {
+          "range": "32-34",
+          "kin": "Ailander Human"
+        },
+        {
+          "range": "35-41",
+          "kin": "Half-Elf"
+        },
+        {
+          "range": "42-44",
+          "kin": "Halfling"
+        },
+        {
+          "range": "45-52",
+          "kin": "Goblin"
+        },
+        {
+          "range": "53-56",
+          "kin": "Orc"
+        },
+        {
+          "range": "61-62",
+          "kin": "Wolfkin"
+        },
+        {
+          "range": "63-64",
+          "kin": "Dwarf"
+        },
+        {
+          "range": "65-66",
+          "kin": "Elf"
+        }
       ]
     },
     "childhood": [
       {
         "kin": "Alderlander",
         "entries": [
-          { "roll": 1, "name": "ORPHANED", "description": "You have never met your mother or father, never had a family. Since you were little you've had to care for yourself. It has hardened you and made you strong, but a feeling of rootlessness gnaws within you.", "attributes": { "Strength": 3, "Agility": 5, "Wits": 3, "Empathy": 4 }, "skills": { "Endurance": 1, "Melee": 1, "Scouting": 1, "Sleight of Hand": 1, "Survival": 1, "Insight": 1 } },
-          { "roll": 2, "name": "HERDER", "description": "You were taught as a child that livestock are the source of life. As an apprentice, you wandered the plains of the Forbidden Lands, guarding your herd. You spent your nights under starry skies, dreaming of adventure.", "attributes": { "Strength": 4, "Agility": 4, "Wits": 3, "Empathy": 4 }, "skills": { "Might": 1, "Crafting": 1, "Scouting": 2, "Animal Handling": 2 } },
-          { "roll": 3, "name": "VAGABOND", "description": "You and your family traveled from village to village, making a living doing simple jobs. You never had a real home, every day was a new adventure. You learned to live off the land, and the importance of staying together.", "attributes": { "Strength": 4, "Agility": 4, "Wits": 4, "Empathy": 3 }, "skills": { "Endurance": 1, "Melee": 1, "Scouting": 1, "Survival": 2, "Insight": 1 } },
-          { "roll": 4, "name": "SQUIRE", "description": "You served a proud warrior. Carried her weapons and gear, took care of her horse, and learned everything you could. You dreamed of making a name for yourself in the Forbidden Lands, of one day being your own master.", "attributes": { "Strength": 4, "Agility": 4, "Wits": 3, "Empathy": 4 }, "skills": { "Endurance": 1, "Melee": 2, "Marksmanship": 1, "Move": 1, "Healing": 1 } },
-          { "roll": 5, "name": "LABORER", "description": "You worked on a farm performing menial laborious chores. You know everything about grains, cattle, and crops. But deep inside you longed for something else.", "attributes": { "Strength": 5, "Agility": 3, "Wits": 3, "Empathy": 4 }, "skills": { "Might": 2, "Melee": 1, "Crafting": 1, "Survival": 1, "Animal Handling": 1 } },
-          { "roll": 6, "name": "HARD STUDIES", "description": "A learned man or woman took you under his/her wing and set you to studying the elder writings. The days were long, the learning hard, but in the end, you found that knowledge was the key to the world.", "attributes": { "Strength": 3, "Agility": 3, "Wits": 5, "Empathy": 4 }, "skills": { "Crafting": 1, "Lore": 3, "Insight": 1, "Manipulation": 1 } }
+          {
+            "roll": 1,
+            "name": "ORPHANED",
+            "description": "You have never met your mother or father, never had a family. Since you were little you've had to care for yourself. It has hardened you and made you strong, but a feeling of rootlessness gnaws within you.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 5,
+              "Wits": 3,
+              "Empathy": 4
+            },
+            "skills": {
+              "Endurance": 1,
+              "Melee": 1,
+              "Scouting": 1,
+              "Sleight of Hand": 1,
+              "Survival": 1,
+              "Insight": 1
+            }
+          },
+          {
+            "roll": 2,
+            "name": "HERDER",
+            "description": "You were taught as a child that livestock are the source of life. As an apprentice, you wandered the plains of the Forbidden Lands, guarding your herd. You spent your nights under starry skies, dreaming of adventure.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 4,
+              "Wits": 3,
+              "Empathy": 4
+            },
+            "skills": {
+              "Might": 1,
+              "Crafting": 1,
+              "Scouting": 2,
+              "Animal Handling": 2
+            }
+          },
+          {
+            "roll": 3,
+            "name": "VAGABOND",
+            "description": "You and your family traveled from village to village, making a living doing simple jobs. You never had a real home, every day was a new adventure. You learned to live off the land, and the importance of staying together.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 4,
+              "Wits": 4,
+              "Empathy": 3
+            },
+            "skills": {
+              "Endurance": 1,
+              "Melee": 1,
+              "Scouting": 1,
+              "Survival": 2,
+              "Insight": 1
+            }
+          },
+          {
+            "roll": 4,
+            "name": "SQUIRE",
+            "description": "You served a proud warrior. Carried her weapons and gear, took care of her horse, and learned everything you could. You dreamed of making a name for yourself in the Forbidden Lands, of one day being your own master.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 4,
+              "Wits": 3,
+              "Empathy": 4
+            },
+            "skills": {
+              "Endurance": 1,
+              "Melee": 2,
+              "Marksmanship": 1,
+              "Move": 1,
+              "Healing": 1
+            }
+          },
+          {
+            "roll": 5,
+            "name": "LABORER",
+            "description": "You worked on a farm performing menial laborious chores. You know everything about grains, cattle, and crops. But deep inside you longed for something else.",
+            "attributes": {
+              "Strength": 5,
+              "Agility": 3,
+              "Wits": 3,
+              "Empathy": 4
+            },
+            "skills": {
+              "Might": 2,
+              "Melee": 1,
+              "Crafting": 1,
+              "Survival": 1,
+              "Animal Handling": 1
+            }
+          },
+          {
+            "roll": 6,
+            "name": "HARD STUDIES",
+            "description": "A learned man or woman took you under his/her wing and set you to studying the elder writings. The days were long, the learning hard, but in the end, you found that knowledge was the key to the world.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 3,
+              "Wits": 5,
+              "Empathy": 4
+            },
+            "skills": {
+              "Crafting": 1,
+              "Lore": 3,
+              "Insight": 1,
+              "Manipulation": 1
+            }
+          }
         ]
       },
       {
         "kin": "Aslene",
         "entries": [
-          { "roll": 1, "name": "BORN IN THE SADDLE", "description": "You have always felt more kinship with animals than humans, and it is only on the back of your horse, with the wind whipping your face, that you feel truly free. Together you are one entity, riding across everlasting expanses in the name of the god Horn.", "attributes": { "Strength": 4, "Agility": 5, "Wits": 3, "Empathy": 3 }, "skills": { "Move": 2, "Survival": 2, "Animal Handling": 2 } },
-          { "roll": 2, "name": "DREAMER", "description": "You have always dreamed of gods, legends, and myths. Ever since you were a tiny tot, you sat by the campfire listening to the clan's minstrel telling stories of the volcano god Horn, proud ancestors, and demonic invasions. It is in the dreams of your people, of heroes and legends, that you live to the fullest.", "attributes": { "Strength": 3, "Agility": 3, "Wits": 4, "Empathy": 5 }, "skills": { "Lore": 2, "Manipulation": 1, "Performance": 2, "Animal Handling": 1 } },
-          { "roll": 3, "name": "STRONGEST OF THE CLAN", "description": "Already as a child you learned that you were bigger and stronger than others. You had to work harder, be more responsible, fight the hardest. Some idolized you, others despised you.", "attributes": { "Strength": 5, "Agility": 3, "Wits": 3, "Empathy": 4 }, "skills": { "Might": 2, "Endurance": 1, "Melee": 2, "Animal Handling": 1 } },
-          { "roll": 4, "name": "TAUGHT BY A WISE WOMAN", "description": "As a child you befriended a wise woman of the clan. Soon you became her apprentice, and learned all about the history of your people, of ancient feats of heroism, and bloody wars.", "attributes": { "Strength": 3, "Agility": 3, "Wits": 5, "Empathy": 4 }, "skills": { "Lore": 2, "Insight": 1, "Healing": 2, "Animal Handling": 1 } },
-          { "roll": 5, "name": "HUNTER", "description": "As a child you learned to live in tune with nature. The hunt is your task, and even if you learned to kill, you also learned to honor the value of the life of every animal.", "attributes": { "Strength": 3, "Agility": 4, "Wits": 4, "Empathy": 4 }, "skills": { "Marksmanship": 2, "Scouting": 2, "Survival": 1, "Animal Handling": 1 } },
-          { "roll": 6, "name": "CHILD OF THE WINDS", "description": "You were chosen as a Child of the Winds and set out on a long pilgrimage to the highlands and the mountains. All for the sake of your clan. You fulfilled your duty, but to this day you are still unsure of where you feel at home.", "attributes": { "Strength": 4, "Agility": 4, "Wits": 3, "Empathy": 4 }, "skills": { "Melee": 1, "Marksmanship": 1, "Endurance": 1, "Survival": 2 } }
+          {
+            "roll": 1,
+            "name": "BORN IN THE SADDLE",
+            "description": "You have always felt more kinship with animals than humans, and it is only on the back of your horse, with the wind whipping your face, that you feel truly free. Together you are one entity, riding across everlasting expanses in the name of the god Horn.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 5,
+              "Wits": 3,
+              "Empathy": 3
+            },
+            "skills": {
+              "Move": 2,
+              "Survival": 2,
+              "Animal Handling": 2
+            }
+          },
+          {
+            "roll": 2,
+            "name": "DREAMER",
+            "description": "You have always dreamed of gods, legends, and myths. Ever since you were a tiny tot, you sat by the campfire listening to the clan's minstrel telling stories of the volcano god Horn, proud ancestors, and demonic invasions. It is in the dreams of your people, of heroes and legends, that you live to the fullest.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 3,
+              "Wits": 4,
+              "Empathy": 5
+            },
+            "skills": {
+              "Lore": 2,
+              "Manipulation": 1,
+              "Performance": 2,
+              "Animal Handling": 1
+            }
+          },
+          {
+            "roll": 3,
+            "name": "STRONGEST OF THE CLAN",
+            "description": "Already as a child you learned that you were bigger and stronger than others. You had to work harder, be more responsible, fight the hardest. Some idolized you, others despised you.",
+            "attributes": {
+              "Strength": 5,
+              "Agility": 3,
+              "Wits": 3,
+              "Empathy": 4
+            },
+            "skills": {
+              "Might": 2,
+              "Endurance": 1,
+              "Melee": 2,
+              "Animal Handling": 1
+            }
+          },
+          {
+            "roll": 4,
+            "name": "TAUGHT BY A WISE WOMAN",
+            "description": "As a child you befriended a wise woman of the clan. Soon you became her apprentice, and learned all about the history of your people, of ancient feats of heroism, and bloody wars.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 3,
+              "Wits": 5,
+              "Empathy": 4
+            },
+            "skills": {
+              "Lore": 2,
+              "Insight": 1,
+              "Healing": 2,
+              "Animal Handling": 1
+            }
+          },
+          {
+            "roll": 5,
+            "name": "HUNTER",
+            "description": "As a child you learned to live in tune with nature. The hunt is your task, and even if you learned to kill, you also learned to honor the value of the life of every animal.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 4,
+              "Wits": 4,
+              "Empathy": 4
+            },
+            "skills": {
+              "Marksmanship": 2,
+              "Scouting": 2,
+              "Survival": 1,
+              "Animal Handling": 1
+            }
+          },
+          {
+            "roll": 6,
+            "name": "CHILD OF THE WINDS",
+            "description": "You were chosen as a Child of the Winds and set out on a long pilgrimage to the highlands and the mountains. All for the sake of your clan. You fulfilled your duty, but to this day you are still unsure of where you feel at home.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 4,
+              "Wits": 3,
+              "Empathy": 4
+            },
+            "skills": {
+              "Melee": 1,
+              "Marksmanship": 1,
+              "Endurance": 1,
+              "Survival": 2
+            }
+          }
         ]
       },
       {
         "kin": "Ailander",
         "entries": [
-          { "roll": 1, "name": "CHILD OF THE RAVEN", "description": "You grew up among the Raven Sisters, and learned to venerate the Raven god. You learned to fear the Rust Brothers, and to live off the land. It is in the wind that you feel the most free.", "attributes": { "Strength": 3, "Agility": 4, "Wits": 4, "Empathy": 4 }, "skills": { "Crafting": 1, "Move": 1, "Scouting": 1, "Lore": 2, "Insight": 1 } },
-          { "roll": 2, "name": "DRUID'S APPRENTICE", "description": "You were apprenticed to a druid, and learned everything you could of the holy mysteries, of rituals and sorcery. Your master is long dead, but you still remember his/her words.", "attributes": { "Strength": 3, "Agility": 4, "Wits": 5, "Empathy": 3 }, "skills": { "Scouting": 1, "Lore": 1, "Survival": 2, "Healing": 1, "Animal Handling": 1 } },
-          { "roll": 3, "name": "GUARDIAN", "description": "The Ailanders were always an oppressed and hunted people. You realized this early on, and were trained to protect your people from dangers with shield and sword in hand. You were soon hardened by battle, and wear the scars to prove it.", "attributes": { "Strength": 5, "Agility": 4, "Wits": 3, "Empathy": 3 }, "skills": { "Might": 1, "Melee": 2, "Marksmanship": 2, "Move": 1 } },
-          { "roll": 4, "name": "WANDERER", "description": "You had no fixed place in life, the road was your home, and the Forbidden Lands was your neighborhood. Already as a child, you had seen more of the land than most.", "attributes": { "Strength": 4, "Agility": 4, "Wits": 3, "Empathy": 4 }, "skills": { "Endurance": 1, "Melee": 1, "Scouting": 1, "Survival": 2, "Animal Handling": 1 } },
-          { "roll": 5, "name": "LABORER", "description": "You worked on a farm performing menial, laborious chores. You know everything about grains, cattle, and crops. But deep inside, you longed for something else.", "attributes": { "Strength": 5, "Agility": 3, "Wits": 3, "Empathy": 4 }, "skills": { "Might": 2, "Melee": 1, "Crafting": 1, "Survival": 1, "Animal Handling": 1 } },
-          { "roll": 6, "name": "HERDER", "description": "You were taught as a child that livestock are the source of life. As an apprentice, you wandered the plains of the Forbidden Lands, guarding your herd. You spent your nights under starry skies, dreaming of adventure.", "attributes": { "Strength": 4, "Agility": 4, "Wits": 3, "Empathy": 4 }, "skills": { "Might": 1, "Crafting": 1, "Scouting": 2, "Animal Handling": 2 } }
+          {
+            "roll": 1,
+            "name": "CHILD OF THE RAVEN",
+            "description": "You grew up among the Raven Sisters, and learned to venerate the Raven god. You learned to fear the Rust Brothers, and to live off the land. It is in the wind that you feel the most free.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 4,
+              "Wits": 4,
+              "Empathy": 4
+            },
+            "skills": {
+              "Crafting": 1,
+              "Move": 1,
+              "Scouting": 1,
+              "Lore": 2,
+              "Insight": 1
+            }
+          },
+          {
+            "roll": 2,
+            "name": "DRUID'S APPRENTICE",
+            "description": "You were apprenticed to a druid, and learned everything you could of the holy mysteries, of rituals and sorcery. Your master is long dead, but you still remember his/her words.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 4,
+              "Wits": 5,
+              "Empathy": 3
+            },
+            "skills": {
+              "Scouting": 1,
+              "Lore": 1,
+              "Survival": 2,
+              "Healing": 1,
+              "Animal Handling": 1
+            }
+          },
+          {
+            "roll": 3,
+            "name": "GUARDIAN",
+            "description": "The Ailanders were always an oppressed and hunted people. You realized this early on, and were trained to protect your people from dangers with shield and sword in hand. You were soon hardened by battle, and wear the scars to prove it.",
+            "attributes": {
+              "Strength": 5,
+              "Agility": 4,
+              "Wits": 3,
+              "Empathy": 3
+            },
+            "skills": {
+              "Might": 1,
+              "Melee": 2,
+              "Marksmanship": 2,
+              "Move": 1
+            }
+          },
+          {
+            "roll": 4,
+            "name": "WANDERER",
+            "description": "You had no fixed place in life, the road was your home, and the Forbidden Lands was your neighborhood. Already as a child, you had seen more of the land than most.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 4,
+              "Wits": 3,
+              "Empathy": 4
+            },
+            "skills": {
+              "Endurance": 1,
+              "Melee": 1,
+              "Scouting": 1,
+              "Survival": 2,
+              "Animal Handling": 1
+            }
+          },
+          {
+            "roll": 5,
+            "name": "LABORER",
+            "description": "You worked on a farm performing menial, laborious chores. You know everything about grains, cattle, and crops. But deep inside, you longed for something else.",
+            "attributes": {
+              "Strength": 5,
+              "Agility": 3,
+              "Wits": 3,
+              "Empathy": 4
+            },
+            "skills": {
+              "Might": 2,
+              "Melee": 1,
+              "Crafting": 1,
+              "Survival": 1,
+              "Animal Handling": 1
+            }
+          },
+          {
+            "roll": 6,
+            "name": "HERDER",
+            "description": "You were taught as a child that livestock are the source of life. As an apprentice, you wandered the plains of the Forbidden Lands, guarding your herd. You spent your nights under starry skies, dreaming of adventure.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 4,
+              "Wits": 3,
+              "Empathy": 4
+            },
+            "skills": {
+              "Might": 1,
+              "Crafting": 1,
+              "Scouting": 2,
+              "Animal Handling": 2
+            }
+          }
         ]
       },
       {
         "kin": "Half-Elf",
         "entries": [
-          { "roll": 1, "name": "ON THE RUN", "description": "You have always been on the run from something. Never felt safe, and never had a lasting home. You have traveled from village to village in the Forbidden Lands, but have never been able to sleep with your back to the door.", "attributes": { "Strength": 4, "Agility": 5, "Wits": 3, "Empathy": 3 }, "skills": { "Melee": 1, "Stealth": 2, "Scouting": 2, "Insight": 1 } },
-          { "roll": 2, "name": "ARTIST", "description": "Already as a child you discovered that you had a talent for artistic endeavors. It was in the arts and performance that you found peace, that was where you lived life to the fullest.", "attributes": { "Strength": 3, "Agility": 3, "Wits": 4, "Empathy": 5 }, "skills": { "Crafting": 2, "Move": 1, "Lore": 1, "Performance": 2 } },
-          { "roll": 3, "name": "STUDENT", "description": "You always knew that you were a little wiser than your friends. When a sage teacher took you on, you immersed yourself in the mysteries of the world. What you found in books was all that you had ever dreamed of and more.", "attributes": { "Strength": 3, "Agility": 4, "Wits": 5, "Empathy": 3 }, "skills": { "Crafting": 1, "Lore": 3, "Insight": 1, "Healing": 1 } },
-          { "roll": 4, "name": "ACROBAT", "description": "As a child you were agile and nimble, climbed everywhere, and discovered every nook in your neighborhood of the village. You learned the art of performance, and the importance of beauty in the Forbidden Lands.", "attributes": { "Strength": 3, "Agility": 5, "Wits": 3, "Empathy": 4 }, "skills": { "Stealth": 1, "Move": 2, "Sleight of Hand": 2, "Performance": 1 } },
-          { "roll": 5, "name": "FIGHTER", "description": "You learned early on that you were talented with weapons. Soon, you were taken on by a warrior who taught you the mysteries of battle. You trained hard and long, and in time you became your master's equal.", "attributes": { "Strength": 4, "Agility": 5, "Wits": 3, "Empathy": 3 }, "skills": { "Might": 1, "Endurance": 1, "Melee": 2, "Marksmanship": 2 } },
-          { "roll": 6, "name": "GHOST CHILD", "description": "You grew up without a real family or home. Instead, you sought out other youths who had run away or been cast out. You were called ghost children, and lived by stealing and performing odd jobs.", "attributes": { "Strength": 3, "Agility": 4, "Wits": 4, "Empathy": 4 }, "skills": { "Melee": 1, "Stealth": 2, "Sleight of Hand": 2, "Insight": 1 } }
+          {
+            "roll": 1,
+            "name": "ON THE RUN",
+            "description": "You have always been on the run from something. Never felt safe, and never had a lasting home. You have traveled from village to village in the Forbidden Lands, but have never been able to sleep with your back to the door.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 5,
+              "Wits": 3,
+              "Empathy": 3
+            },
+            "skills": {
+              "Melee": 1,
+              "Stealth": 2,
+              "Scouting": 2,
+              "Insight": 1
+            }
+          },
+          {
+            "roll": 2,
+            "name": "ARTIST",
+            "description": "Already as a child you discovered that you had a talent for artistic endeavors. It was in the arts and performance that you found peace, that was where you lived life to the fullest.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 3,
+              "Wits": 4,
+              "Empathy": 5
+            },
+            "skills": {
+              "Crafting": 2,
+              "Move": 1,
+              "Lore": 1,
+              "Performance": 2
+            }
+          },
+          {
+            "roll": 3,
+            "name": "STUDENT",
+            "description": "You always knew that you were a little wiser than your friends. When a sage teacher took you on, you immersed yourself in the mysteries of the world. What you found in books was all that you had ever dreamed of and more.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 4,
+              "Wits": 5,
+              "Empathy": 3
+            },
+            "skills": {
+              "Crafting": 1,
+              "Lore": 3,
+              "Insight": 1,
+              "Healing": 1
+            }
+          },
+          {
+            "roll": 4,
+            "name": "ACROBAT",
+            "description": "As a child you were agile and nimble, climbed everywhere, and discovered every nook in your neighborhood of the village. You learned the art of performance, and the importance of beauty in the Forbidden Lands.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 5,
+              "Wits": 3,
+              "Empathy": 4
+            },
+            "skills": {
+              "Stealth": 1,
+              "Move": 2,
+              "Sleight of Hand": 2,
+              "Performance": 1
+            }
+          },
+          {
+            "roll": 5,
+            "name": "FIGHTER",
+            "description": "You learned early on that you were talented with weapons. Soon, you were taken on by a warrior who taught you the mysteries of battle. You trained hard and long, and in time you became your master's equal.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 5,
+              "Wits": 3,
+              "Empathy": 3
+            },
+            "skills": {
+              "Might": 1,
+              "Endurance": 1,
+              "Melee": 2,
+              "Marksmanship": 2
+            }
+          },
+          {
+            "roll": 6,
+            "name": "GHOST CHILD",
+            "description": "You grew up without a real family or home. Instead, you sought out other youths who had run away or been cast out. You were called ghost children, and lived by stealing and performing odd jobs.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 4,
+              "Wits": 4,
+              "Empathy": 4
+            },
+            "skills": {
+              "Melee": 1,
+              "Stealth": 2,
+              "Sleight of Hand": 2,
+              "Insight": 1
+            }
+          }
         ]
       },
       {
         "kin": "Halfling",
         "entries": [
-          { "roll": 1, "name": "BAKER'S APPRENTICE", "description": "You have always loved the scent of freshly baked bread. Since childhood, you have worked in the kitchen, baking bread that'd make anyone's mouth water.", "attributes": { "Strength": 4, "Agility": 4, "Wits": 3, "Empathy": 4 }, "skills": { "Crafting": 2, "Sleight of Hand": 1, "Lore": 1, "Survival": 1, "Performance": 1 } },
-          { "roll": 2, "name": "LABORER", "description": "You worked on a farm, performing menial, laborious chores. You know everything about grains, cattle, and crops. But deep inside you longed for something else.", "attributes": { "Strength": 4, "Agility": 4, "Wits": 3, "Empathy": 4 }, "skills": { "Might": 2, "Melee": 1, "Crafting": 1, "Survival": 1, "Animal Handling": 1 } },
-          { "roll": 3, "name": "CRAFTSMAN", "description": "You were always skilled with your fingers, and learned to master a craft early on. You expressed yourself through the objects you created. But they also made you long to see the works of the real masters.", "attributes": { "Strength": 3, "Agility": 4, "Wits": 4, "Empathy": 4 }, "skills": { "Melee": 1, "Crafting": 3, "Lore": 1, "Insight": 1 } },
-          { "roll": 4, "name": "RAISED IN THE KITCHEN", "description": "You spent almost all of your childhood in the kitchen. Among the scents of soups, stews, and brews. You learned the secrets of spices and the joy of a well-cooked meal.", "attributes": { "Strength": 4, "Agility": 4, "Wits": 3, "Empathy": 4 }, "skills": { "Crafting": 2, "Sleight of Hand": 1, "Lore": 1, "Survival": 1, "Animal Handling": 1 } },
-          { "roll": 5, "name": "BOOKWORM", "description": "When other children played in the forest, you preferred to bury your nose in an old book, reading of myths, dragons, and treasures.", "attributes": { "Strength": 3, "Agility": 3, "Wits": 5, "Empathy": 4 }, "skills": { "Lore": 3, "Insight": 1, "Manipulation": 1, "Healing": 1 } },
-          { "roll": 6, "name": "LONER", "description": "You have never felt at home among your people, always keeping to yourself. You grew up in the shadow of your comrades. You saw things they didn't see, did things they never imagined.", "attributes": { "Strength": 4, "Agility": 4, "Wits": 4, "Empathy": 3 }, "skills": { "Melee": 1, "Stealth": 2, "Sleight of Hand": 1, "Scouting": 1 } }
+          {
+            "roll": 1,
+            "name": "BAKER'S APPRENTICE",
+            "description": "You have always loved the scent of freshly baked bread. Since childhood, you have worked in the kitchen, baking bread that'd make anyone's mouth water.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 4,
+              "Wits": 3,
+              "Empathy": 4
+            },
+            "skills": {
+              "Crafting": 2,
+              "Sleight of Hand": 1,
+              "Lore": 1,
+              "Survival": 1,
+              "Performance": 1
+            }
+          },
+          {
+            "roll": 2,
+            "name": "LABORER",
+            "description": "You worked on a farm, performing menial, laborious chores. You know everything about grains, cattle, and crops. But deep inside you longed for something else.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 4,
+              "Wits": 3,
+              "Empathy": 4
+            },
+            "skills": {
+              "Might": 2,
+              "Melee": 1,
+              "Crafting": 1,
+              "Survival": 1,
+              "Animal Handling": 1
+            }
+          },
+          {
+            "roll": 3,
+            "name": "CRAFTSMAN",
+            "description": "You were always skilled with your fingers, and learned to master a craft early on. You expressed yourself through the objects you created. But they also made you long to see the works of the real masters.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 4,
+              "Wits": 4,
+              "Empathy": 4
+            },
+            "skills": {
+              "Melee": 1,
+              "Crafting": 3,
+              "Lore": 1,
+              "Insight": 1
+            }
+          },
+          {
+            "roll": 4,
+            "name": "RAISED IN THE KITCHEN",
+            "description": "You spent almost all of your childhood in the kitchen. Among the scents of soups, stews, and brews. You learned the secrets of spices and the joy of a well-cooked meal.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 4,
+              "Wits": 3,
+              "Empathy": 4
+            },
+            "skills": {
+              "Crafting": 2,
+              "Sleight of Hand": 1,
+              "Lore": 1,
+              "Survival": 1,
+              "Animal Handling": 1
+            }
+          },
+          {
+            "roll": 5,
+            "name": "BOOKWORM",
+            "description": "When other children played in the forest, you preferred to bury your nose in an old book, reading of myths, dragons, and treasures.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 3,
+              "Wits": 5,
+              "Empathy": 4
+            },
+            "skills": {
+              "Lore": 3,
+              "Insight": 1,
+              "Manipulation": 1,
+              "Healing": 1
+            }
+          },
+          {
+            "roll": 6,
+            "name": "LONER",
+            "description": "You have never felt at home among your people, always keeping to yourself. You grew up in the shadow of your comrades. You saw things they didn't see, did things they never imagined.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 4,
+              "Wits": 4,
+              "Empathy": 3
+            },
+            "skills": {
+              "Melee": 1,
+              "Stealth": 2,
+              "Sleight of Hand": 1,
+              "Scouting": 1
+            }
+          }
         ]
       },
       {
         "kin": "Goblin",
         "entries": [
-          { "roll": 1, "name": "WOLFLING", "description": "Your parents abandoned you when you were a child, but you found a new home with a wolf pack. You became one of the wolves, howled at the moon, loped across the plains, and ate raw flesh.", "attributes": { "Strength": 4, "Agility": 5, "Wits": 3, "Empathy": 3 }, "skills": { "Endurance": 1, "Melee": 1, "Stealth": 1, "Move": 1, "Animal Handling": 2 } },
-          { "roll": 2, "name": "SCROUNGER", "description": "You learned as a child that the ownership of objects is nothing but a fleeting thought. You have always had a talent for acquiring things that aren't yours. It's like they just... appear.", "attributes": { "Strength": 3, "Agility": 5, "Wits": 3, "Empathy": 4 }, "skills": { "Stealth": 2, "Scouting": 2, "Insight": 1, "Manipulation": 1 } },
-          { "roll": 3, "name": "CHILD OF THE WOODS", "description": "You grew up under the cover of the forest. You climbed the trees, and felt the wind whisper among the leaves. It is in the forest that you feel safe, and you know that its creatures will always protect you.", "attributes": { "Strength": 4, "Agility": 4, "Wits": 4, "Empathy": 3 }, "skills": { "Endurance": 1, "Move": 1, "Marksmanship": 1, "Scouting": 1, "Survival": 2 } },
-          { "roll": 4, "name": "WILDLING", "description": "Your clan was a bunch of mavericks who didn't care for old lineages and pacts. You grew up wild and free, no one has ever been able to tell you what to do.", "attributes": { "Strength": 4, "Agility": 4, "Wits": 3, "Empathy": 4 }, "skills": { "Might": 1, "Melee": 2, "Move": 2, "Survival": 1 } },
-          { "roll": 5, "name": "WANDERER", "description": "You had no fixed place in life, the road was your home, and the Forbidden Lands was your neighborhood. Already as a child, you had seen more of the land than most.", "attributes": { "Strength": 4, "Agility": 4, "Wits": 4, "Empathy": 3 }, "skills": { "Endurance": 1, "Melee": 1, "Scouting": 1, "Survival": 2, "Animal Handling": 1 } },
-          { "roll": 6, "name": "STORYTELLER", "description": "As a wee goblin, you sat by the fire, eyes like saucers, and listened to the legends of your people being told by the clan elder. In your mind, you traveled through time and space, and relived the fantastic stories. You made sure that you learned all you could from the old goblin, and it didn't take long before you became one of the clan's storytellers.", "attributes": { "Strength": 3, "Agility": 4, "Wits": 3, "Empathy": 5 }, "skills": { "Lore": 1, "Manipulation": 2, "Performance": 3 } }
+          {
+            "roll": 1,
+            "name": "WOLFLING",
+            "description": "Your parents abandoned you when you were a child, but you found a new home with a wolf pack. You became one of the wolves, howled at the moon, loped across the plains, and ate raw flesh.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 5,
+              "Wits": 3,
+              "Empathy": 3
+            },
+            "skills": {
+              "Endurance": 1,
+              "Melee": 1,
+              "Stealth": 1,
+              "Move": 1,
+              "Animal Handling": 2
+            }
+          },
+          {
+            "roll": 2,
+            "name": "SCROUNGER",
+            "description": "You learned as a child that the ownership of objects is nothing but a fleeting thought. You have always had a talent for acquiring things that aren't yours. It's like they just... appear.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 5,
+              "Wits": 3,
+              "Empathy": 4
+            },
+            "skills": {
+              "Stealth": 2,
+              "Scouting": 2,
+              "Insight": 1,
+              "Manipulation": 1
+            }
+          },
+          {
+            "roll": 3,
+            "name": "CHILD OF THE WOODS",
+            "description": "You grew up under the cover of the forest. You climbed the trees, and felt the wind whisper among the leaves. It is in the forest that you feel safe, and you know that its creatures will always protect you.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 4,
+              "Wits": 4,
+              "Empathy": 3
+            },
+            "skills": {
+              "Endurance": 1,
+              "Move": 1,
+              "Marksmanship": 1,
+              "Scouting": 1,
+              "Survival": 2
+            }
+          },
+          {
+            "roll": 4,
+            "name": "WILDLING",
+            "description": "Your clan was a bunch of mavericks who didn't care for old lineages and pacts. You grew up wild and free, no one has ever been able to tell you what to do.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 4,
+              "Wits": 3,
+              "Empathy": 4
+            },
+            "skills": {
+              "Might": 1,
+              "Melee": 2,
+              "Move": 2,
+              "Survival": 1
+            }
+          },
+          {
+            "roll": 5,
+            "name": "WANDERER",
+            "description": "You had no fixed place in life, the road was your home, and the Forbidden Lands was your neighborhood. Already as a child, you had seen more of the land than most.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 4,
+              "Wits": 4,
+              "Empathy": 3
+            },
+            "skills": {
+              "Endurance": 1,
+              "Melee": 1,
+              "Scouting": 1,
+              "Survival": 2,
+              "Animal Handling": 1
+            }
+          },
+          {
+            "roll": 6,
+            "name": "STORYTELLER",
+            "description": "As a wee goblin, you sat by the fire, eyes like saucers, and listened to the legends of your people being told by the clan elder. In your mind, you traveled through time and space, and relived the fantastic stories. You made sure that you learned all you could from the old goblin, and it didn't take long before you became one of the clan's storytellers.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 4,
+              "Wits": 3,
+              "Empathy": 5
+            },
+            "skills": {
+              "Lore": 1,
+              "Manipulation": 2,
+              "Performance": 3
+            }
+          }
         ]
       },
       {
         "kin": "Orc",
         "entries": [
-          { "roll": 1, "name": "MINSTREL", "description": "It was in the stories of the suffering of your people that you found your true self. In your youth, you learned the songs of the betrayal of the elves, and the blood spilt in the wars. You will never forget.", "attributes": { "Strength": 3, "Agility": 3, "Wits": 4, "Empathy": 5 }, "skills": { "Lore": 1, "Insight": 1, "Manipulation": 1, "Performance": 3 } },
-          { "roll": 2, "name": "WORKER", "description": "Life was hard, even as a young orc. You have toiled for as long as you can remember. Worked hard to be able to live your life as you please.", "attributes": { "Strength": 5, "Agility": 4, "Wits": 3, "Empathy": 3 }, "skills": { "Might": 2, "Endurance": 2, "Crafting": 2 } },
-          { "roll": 3, "name": "BRIGAND", "description": "A strong orc is an orc that can care for himself. You realized early on that you must steal to survive. And why not? The orcs have been betrayed time and time again.", "attributes": { "Strength": 4, "Agility": 4, "Wits": 4, "Empathy": 3 }, "skills": { "Melee": 2, "Stealth": 1, "Sleight of Hand": 1, "Scouting": 1, "Survival": 1 } },
-          { "roll": 4, "name": "DRIFTER", "description": "You grew up on the road, in the forest, and on the plains. You have never been able to settle in one place. Your restless legs won't let you.", "attributes": { "Strength": 4, "Agility": 4, "Wits": 3, "Empathy": 4 }, "skills": { "Endurance": 1, "Melee": 1, "Scouting": 1, "Survival": 2, "Animal Handling": 1 } },
-          { "roll": 5, "name": "WARRIOR", "description": "You grew up on the battlefield. Had already slain your first enemy as a young orc. It was with weapon in hand that you felt respected for the first time.", "attributes": { "Strength": 5, "Agility": 4, "Wits": 3, "Empathy": 3 }, "skills": { "Might": 1, "Melee": 2, "Marksmanship": 2, "Move": 1 } },
-          { "roll": 6, "name": "LONER", "description": "You have never felt at home among your people, always keeping to yourself. You grew up in the shadow of your comrades. You saw things they didn't see, did things they never imagined.", "attributes": { "Strength": 4, "Agility": 3, "Wits": 5, "Empathy": 3 }, "skills": { "Melee": 1, "Scouting": 1, "Insight": 2, "Survival": 2 } }
+          {
+            "roll": 1,
+            "name": "MINSTREL",
+            "description": "It was in the stories of the suffering of your people that you found your true self. In your youth, you learned the songs of the betrayal of the elves, and the blood spilt in the wars. You will never forget.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 3,
+              "Wits": 4,
+              "Empathy": 5
+            },
+            "skills": {
+              "Lore": 1,
+              "Insight": 1,
+              "Manipulation": 1,
+              "Performance": 3
+            }
+          },
+          {
+            "roll": 2,
+            "name": "WORKER",
+            "description": "Life was hard, even as a young orc. You have toiled for as long as you can remember. Worked hard to be able to live your life as you please.",
+            "attributes": {
+              "Strength": 5,
+              "Agility": 4,
+              "Wits": 3,
+              "Empathy": 3
+            },
+            "skills": {
+              "Might": 2,
+              "Endurance": 2,
+              "Crafting": 2
+            }
+          },
+          {
+            "roll": 3,
+            "name": "BRIGAND",
+            "description": "A strong orc is an orc that can care for himself. You realized early on that you must steal to survive. And why not? The orcs have been betrayed time and time again.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 4,
+              "Wits": 4,
+              "Empathy": 3
+            },
+            "skills": {
+              "Melee": 2,
+              "Stealth": 1,
+              "Sleight of Hand": 1,
+              "Scouting": 1,
+              "Survival": 1
+            }
+          },
+          {
+            "roll": 4,
+            "name": "DRIFTER",
+            "description": "You grew up on the road, in the forest, and on the plains. You have never been able to settle in one place. Your restless legs won't let you.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 4,
+              "Wits": 3,
+              "Empathy": 4
+            },
+            "skills": {
+              "Endurance": 1,
+              "Melee": 1,
+              "Scouting": 1,
+              "Survival": 2,
+              "Animal Handling": 1
+            }
+          },
+          {
+            "roll": 5,
+            "name": "WARRIOR",
+            "description": "You grew up on the battlefield. Had already slain your first enemy as a young orc. It was with weapon in hand that you felt respected for the first time.",
+            "attributes": {
+              "Strength": 5,
+              "Agility": 4,
+              "Wits": 3,
+              "Empathy": 3
+            },
+            "skills": {
+              "Might": 1,
+              "Melee": 2,
+              "Marksmanship": 2,
+              "Move": 1
+            }
+          },
+          {
+            "roll": 6,
+            "name": "LONER",
+            "description": "You have never felt at home among your people, always keeping to yourself. You grew up in the shadow of your comrades. You saw things they didn't see, did things they never imagined.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 3,
+              "Wits": 5,
+              "Empathy": 3
+            },
+            "skills": {
+              "Melee": 1,
+              "Scouting": 1,
+              "Insight": 2,
+              "Survival": 2
+            }
+          }
         ]
       },
       {
         "kin": "Wolfkin",
         "entries": [
-          { "roll": 1, "name": "HOWLER", "description": "You grew up among the howlers, wolfkin that moved between the clans, their own masters, free. You were trained in the telling of the tragic legends that have been told by generations of howlers before you.", "attributes": { "Strength": 3, "Agility": 4, "Wits": 4, "Empathy": 4 }, "skills": { "Lore": 1, "Manipulation": 1, "Performance": 3, "Survival": 1 } },
-          { "roll": 2, "name": "HUNTER", "description": "Already as a young pup you learned that blood is life. The older hunters in the clan taught you to respect the animals, even as you kill them. The hunt is the basis of life.", "attributes": { "Strength": 4, "Agility": 4, "Wits": 4, "Empathy": 3 }, "skills": { "Endurance": 1, "Melee": 1, "Scouting": 2, "Survival": 2 } },
-          { "roll": 3, "name": "OUTCAST", "description": "When the other cubs ran with the pack, you were cast out. Alone, you learned to live off the forest, and that other kin could be more kind than your own. One day, you will find your way home.", "attributes": { "Strength": 4, "Agility": 3, "Wits": 5, "Empathy": 3 }, "skills": { "Melee": 1, "Scouting": 1, "Insight": 2, "Survival": 2 } },
-          { "roll": 4, "name": "TRACKER", "description": "You learned early on that your sense of smell was better than your comrades, and you soon realized that you could find the most amazing things if you just followed your snout.", "attributes": { "Strength": 3, "Agility": 4, "Wits": 5, "Empathy": 3 }, "skills": { "Stealth": 2, "Scouting": 3, "Survival": 1 } },
-          { "roll": 5, "name": "FIGHTER", "description": "You were the strongest in your litter, and completely dominated your siblings' games. As you grew bigger, the elders in the clan saw that you were a natural fighter, and trained you in the secrets of battle.", "attributes": { "Strength": 5, "Agility": 4, "Wits": 3, "Empathy": 3 }, "skills": { "Might": 2, "Melee": 3, "Move": 1 } },
-          { "roll": 6, "name": "CHILD OF THE FOREST", "description": "Ever since you were a child, you've been drawn to the fruits of the forests, to flowers, herbs, and lakes. You learned everything you could from the clan's herbalist, the scent of every flower, and which plants nurtured life — or ended it.", "attributes": { "Strength": 3, "Agility": 4, "Wits": 4, "Empathy": 4 }, "skills": { "Lore": 2, "Scouting": 1, "Survival": 3 } }
+          {
+            "roll": 1,
+            "name": "HOWLER",
+            "description": "You grew up among the howlers, wolfkin that moved between the clans, their own masters, free. You were trained in the telling of the tragic legends that have been told by generations of howlers before you.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 4,
+              "Wits": 4,
+              "Empathy": 4
+            },
+            "skills": {
+              "Lore": 1,
+              "Manipulation": 1,
+              "Performance": 3,
+              "Survival": 1
+            }
+          },
+          {
+            "roll": 2,
+            "name": "HUNTER",
+            "description": "Already as a young pup you learned that blood is life. The older hunters in the clan taught you to respect the animals, even as you kill them. The hunt is the basis of life.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 4,
+              "Wits": 4,
+              "Empathy": 3
+            },
+            "skills": {
+              "Endurance": 1,
+              "Melee": 1,
+              "Scouting": 2,
+              "Survival": 2
+            }
+          },
+          {
+            "roll": 3,
+            "name": "OUTCAST",
+            "description": "When the other cubs ran with the pack, you were cast out. Alone, you learned to live off the forest, and that other kin could be more kind than your own. One day, you will find your way home.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 3,
+              "Wits": 5,
+              "Empathy": 3
+            },
+            "skills": {
+              "Melee": 1,
+              "Scouting": 1,
+              "Insight": 2,
+              "Survival": 2
+            }
+          },
+          {
+            "roll": 4,
+            "name": "TRACKER",
+            "description": "You learned early on that your sense of smell was better than your comrades, and you soon realized that you could find the most amazing things if you just followed your snout.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 4,
+              "Wits": 5,
+              "Empathy": 3
+            },
+            "skills": {
+              "Stealth": 2,
+              "Scouting": 3,
+              "Survival": 1
+            }
+          },
+          {
+            "roll": 5,
+            "name": "FIGHTER",
+            "description": "You were the strongest in your litter, and completely dominated your siblings' games. As you grew bigger, the elders in the clan saw that you were a natural fighter, and trained you in the secrets of battle.",
+            "attributes": {
+              "Strength": 5,
+              "Agility": 4,
+              "Wits": 3,
+              "Empathy": 3
+            },
+            "skills": {
+              "Might": 2,
+              "Melee": 3,
+              "Move": 1
+            }
+          },
+          {
+            "roll": 6,
+            "name": "CHILD OF THE FOREST",
+            "description": "Ever since you were a child, you've been drawn to the fruits of the forests, to flowers, herbs, and lakes. You learned everything you could from the clan's herbalist, the scent of every flower, and which plants nurtured life — or ended it.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 4,
+              "Wits": 4,
+              "Empathy": 4
+            },
+            "skills": {
+              "Lore": 2,
+              "Scouting": 1,
+              "Survival": 3
+            }
+          }
         ]
       },
       {
         "kin": "Dwarf",
         "entries": [
-          { "roll": 1, "name": "SMITH'S APPRENTICE", "description": "It was always in the sweltering heat of the forge that you felt most at home. You learned the mystery of steel during many long days in the glow of the fire.", "attributes": { "Strength": 5, "Agility": 3, "Wits": 4, "Empathy": 3 }, "skills": { "Might": 1, "Endurance": 1, "Melee": 1, "Crafting": 3 } },
-          { "roll": 2, "name": "MINEBORN", "description": "Already as a child, you learned to navigate in the darkness, deep below the earth. It was in the presence of the rock and the cold that you felt most at home.", "attributes": { "Strength": 4, "Agility": 4, "Wits": 4, "Empathy": 3 }, "skills": { "Endurance": 2, "Crafting": 1, "Scouting": 1, "Survival": 2 } },
-          { "roll": 3, "name": "SCOUT'S APPRENTICE", "description": "You were always perceptive, always curious. It soon came to the attention of your clan members, and you were handpicked to learn the duties of a scout. Many long days were spent hiding, watching the dangers of the Forbidden Lands.", "attributes": { "Strength": 4, "Agility": 4, "Wits": 4, "Empathy": 3 }, "skills": { "Melee": 1, "Stealth": 2, "Scouting": 2, "Survival": 1 } },
-          { "roll": 4, "name": "GUARDIAN-IN-TRAINING", "description": "You were chosen to be a guardian-in-training, serving as something similar to a squire to a proud and powerful dwarven warrior. It was arduous work, but also educational. Your master taught you to handle weapons, to temper your courage, and to stand proud - no matter the dangers you face.", "attributes": { "Strength": 5, "Agility": 4, "Wits": 3, "Empathy": 3 }, "skills": { "Might": 2, "Endurance": 1, "Melee": 2, "Marksmanship": 1 } },
-          { "roll": 5, "name": "CARVER", "description": "Dwarves have always burrowed inwards and downwards. Created life out of rock. As a child you were fascinated by the art of shaping the mountain after your image. You became a carver, an engineer and builder, who worked as much with the mind as with brute strength.", "attributes": { "Strength": 4, "Agility": 3, "Wits": 5, "Empathy": 3 }, "skills": { "Might": 1, "Crafting": 2, "Lore": 2, "Survival": 1 } },
-          { "roll": 6, "name": "HARD STUDIES", "description": "A learned man or woman took you under his/her wing, and set you to studying the elder writings. The days were long, but in the end, you found that knowledge was the key to the world.", "attributes": { "Strength": 3, "Agility": 3, "Wits": 5, "Empathy": 4 }, "skills": { "Crafting": 1, "Lore": 3, "Insight": 1, "Manipulation": 1 } }
+          {
+            "roll": 1,
+            "name": "SMITH'S APPRENTICE",
+            "description": "It was always in the sweltering heat of the forge that you felt most at home. You learned the mystery of steel during many long days in the glow of the fire.",
+            "attributes": {
+              "Strength": 5,
+              "Agility": 3,
+              "Wits": 4,
+              "Empathy": 3
+            },
+            "skills": {
+              "Might": 1,
+              "Endurance": 1,
+              "Melee": 1,
+              "Crafting": 3
+            }
+          },
+          {
+            "roll": 2,
+            "name": "MINEBORN",
+            "description": "Already as a child, you learned to navigate in the darkness, deep below the earth. It was in the presence of the rock and the cold that you felt most at home.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 4,
+              "Wits": 4,
+              "Empathy": 3
+            },
+            "skills": {
+              "Endurance": 2,
+              "Crafting": 1,
+              "Scouting": 1,
+              "Survival": 2
+            }
+          },
+          {
+            "roll": 3,
+            "name": "SCOUT'S APPRENTICE",
+            "description": "You were always perceptive, always curious. It soon came to the attention of your clan members, and you were handpicked to learn the duties of a scout. Many long days were spent hiding, watching the dangers of the Forbidden Lands.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 4,
+              "Wits": 4,
+              "Empathy": 3
+            },
+            "skills": {
+              "Melee": 1,
+              "Stealth": 2,
+              "Scouting": 2,
+              "Survival": 1
+            }
+          },
+          {
+            "roll": 4,
+            "name": "GUARDIAN-IN-TRAINING",
+            "description": "You were chosen to be a guardian-in-training, serving as something similar to a squire to a proud and powerful dwarven warrior. It was arduous work, but also educational. Your master taught you to handle weapons, to temper your courage, and to stand proud - no matter the dangers you face.",
+            "attributes": {
+              "Strength": 5,
+              "Agility": 4,
+              "Wits": 3,
+              "Empathy": 3
+            },
+            "skills": {
+              "Might": 2,
+              "Endurance": 1,
+              "Melee": 2,
+              "Marksmanship": 1
+            }
+          },
+          {
+            "roll": 5,
+            "name": "CARVER",
+            "description": "Dwarves have always burrowed inwards and downwards. Created life out of rock. As a child you were fascinated by the art of shaping the mountain after your image. You became a carver, an engineer and builder, who worked as much with the mind as with brute strength.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 3,
+              "Wits": 5,
+              "Empathy": 3
+            },
+            "skills": {
+              "Might": 1,
+              "Crafting": 2,
+              "Lore": 2,
+              "Survival": 1
+            }
+          },
+          {
+            "roll": 6,
+            "name": "HARD STUDIES",
+            "description": "A learned man or woman took you under his/her wing, and set you to studying the elder writings. The days were long, but in the end, you found that knowledge was the key to the world.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 3,
+              "Wits": 5,
+              "Empathy": 4
+            },
+            "skills": {
+              "Crafting": 1,
+              "Lore": 3,
+              "Insight": 1,
+              "Manipulation": 1
+            }
+          }
         ]
       },
       {
         "kin": "Elf",
         "entries": [
-          { "roll": 1, "name": "LONER", "description": "You have never felt at home among your people, always keeping to yourself. You grew up in the shadow of your comrades. You saw things they didn't see, did things they never imagined.", "attributes": { "Strength": 4, "Agility": 3, "Wits": 5, "Empathy": 3 }, "skills": { "Melee": 1, "Scouting": 1, "Insight": 2, "Survival": 2 } },
-          { "roll": 2, "name": "FIGHTER", "description": "You learned early on that you were talented with weapons. Soon you were taken on by a warrior who taught you the mysteries of battle. You trained hard and long, and in time you became your master's equal.", "attributes": { "Strength": 4, "Agility": 5, "Wits": 3, "Empathy": 3 }, "skills": { "Might": 1, "Endurance": 1, "Melee": 2, "Marksmanship": 2 } },
-          { "roll": 3, "name": "CHILD OF THE FOREST", "description": "Ever since you were a child, you've been drawn to the fruits of the forests, to flowers, herbs, and lakes. You learned everything you could from the clan's herbalist, the scent of every flower and which plants nurtured life - or ended it.", "attributes": { "Strength": 3, "Agility": 4, "Wits": 4, "Empathy": 4 }, "skills": { "Lore": 2, "Scouting": 1, "Survival": 3 } },
-          { "roll": 4, "name": "HARD STUDIES", "description": "A learned man or woman took you under his/her wing and set you to studying the elder writings. The days were long, the learning hard, but in the end, you found that knowledge was the key to the world.", "attributes": { "Strength": 3, "Agility": 3, "Wits": 5, "Empathy": 4 }, "skills": { "Crafting": 1, "Lore": 3, "Insight": 1, "Manipulation": 1 } },
-          { "roll": 5, "name": "WANDERER", "description": "You had no fixed place in life, the road was your home, and the Forbidden Lands was your neighborhood. Already as a child you had seen more of the land than most.", "attributes": { "Strength": 4, "Agility": 4, "Wits": 3, "Empathy": 4 }, "skills": { "Endurance": 1, "Melee": 1, "Scouting": 1, "Survival": 2, "Animal Handling": 1 } },
-          { "roll": 6, "name": "DRUID'S APPRENTICE", "description": "You were apprenticed to a druid, and learned everything you could of the holy mysteries, of rituals and sorcery. Your master is long dead or disappeared, but you still remember his/her words.", "attributes": { "Strength": 3, "Agility": 4, "Wits": 5, "Empathy": 3 }, "skills": { "Scouting": 1, "Lore": 1, "Survival": 2, "Healing": 1, "Animal Handling": 1 } }
+          {
+            "roll": 1,
+            "name": "LONER",
+            "description": "You have never felt at home among your people, always keeping to yourself. You grew up in the shadow of your comrades. You saw things they didn't see, did things they never imagined.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 3,
+              "Wits": 5,
+              "Empathy": 3
+            },
+            "skills": {
+              "Melee": 1,
+              "Scouting": 1,
+              "Insight": 2,
+              "Survival": 2
+            }
+          },
+          {
+            "roll": 2,
+            "name": "FIGHTER",
+            "description": "You learned early on that you were talented with weapons. Soon you were taken on by a warrior who taught you the mysteries of battle. You trained hard and long, and in time you became your master's equal.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 5,
+              "Wits": 3,
+              "Empathy": 3
+            },
+            "skills": {
+              "Might": 1,
+              "Endurance": 1,
+              "Melee": 2,
+              "Marksmanship": 2
+            }
+          },
+          {
+            "roll": 3,
+            "name": "CHILD OF THE FOREST",
+            "description": "Ever since you were a child, you've been drawn to the fruits of the forests, to flowers, herbs, and lakes. You learned everything you could from the clan's herbalist, the scent of every flower and which plants nurtured life - or ended it.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 4,
+              "Wits": 4,
+              "Empathy": 4
+            },
+            "skills": {
+              "Lore": 2,
+              "Scouting": 1,
+              "Survival": 3
+            }
+          },
+          {
+            "roll": 4,
+            "name": "HARD STUDIES",
+            "description": "A learned man or woman took you under his/her wing and set you to studying the elder writings. The days were long, the learning hard, but in the end, you found that knowledge was the key to the world.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 3,
+              "Wits": 5,
+              "Empathy": 4
+            },
+            "skills": {
+              "Crafting": 1,
+              "Lore": 3,
+              "Insight": 1,
+              "Manipulation": 1
+            }
+          },
+          {
+            "roll": 5,
+            "name": "WANDERER",
+            "description": "You had no fixed place in life, the road was your home, and the Forbidden Lands was your neighborhood. Already as a child you had seen more of the land than most.",
+            "attributes": {
+              "Strength": 4,
+              "Agility": 4,
+              "Wits": 3,
+              "Empathy": 4
+            },
+            "skills": {
+              "Endurance": 1,
+              "Melee": 1,
+              "Scouting": 1,
+              "Survival": 2,
+              "Animal Handling": 1
+            }
+          },
+          {
+            "roll": 6,
+            "name": "DRUID'S APPRENTICE",
+            "description": "You were apprenticed to a druid, and learned everything you could of the holy mysteries, of rituals and sorcery. Your master is long dead or disappeared, but you still remember his/her words.",
+            "attributes": {
+              "Strength": 3,
+              "Agility": 4,
+              "Wits": 5,
+              "Empathy": 3
+            },
+            "skills": {
+              "Scouting": 1,
+              "Lore": 1,
+              "Survival": 2,
+              "Healing": 1,
+              "Animal Handling": 1
+            }
+          }
         ]
       }
     ],
     "profession": {
       "table": [
-        { "range": "1-14", "profession": "Druid" },
-        { "range": "15-23", "profession": "Fighter" },
-        { "range": "24-33", "profession": "Hunter" },
-        { "range": "34-42", "profession": "Minstrel" },
-        { "range": "43-46", "profession": "Peddler" },
-        { "range": "51-54", "profession": "Rider" },
-        { "range": "55-62", "profession": "Rogue" },
-        { "range": "63-66", "profession": "Sorcerer" }
+        {
+          "range": "1-14",
+          "profession": "Druid"
+        },
+        {
+          "range": "15-23",
+          "profession": "Fighter"
+        },
+        {
+          "range": "24-33",
+          "profession": "Hunter"
+        },
+        {
+          "range": "34-42",
+          "profession": "Minstrel"
+        },
+        {
+          "range": "43-46",
+          "profession": "Peddler"
+        },
+        {
+          "range": "51-54",
+          "profession": "Rider"
+        },
+        {
+          "range": "55-62",
+          "profession": "Rogue"
+        },
+        {
+          "range": "63-66",
+          "profession": "Sorcerer"
+        }
       ]
     },
     "professionTalents": {
       "table": [
-        { "profession": "Druid", "entries": [{ "roll": "1-2", "talent": "Path of Healing" }, { "roll": "3-4", "talent": "Path of Shifting Shapes" }, { "roll": "5-6", "talent": "Path of Sight" }] },
-        { "profession": "Fighter", "entries": [{ "roll": "1-2", "talent": "Path of the Blade" }, { "roll": "3-4", "talent": "Path of the Shield" }, { "roll": "5-6", "talent": "Path of the Enemy" }] },
-        { "profession": "Hunter", "entries": [{ "roll": "1-2", "talent": "Path of the Beast" }, { "roll": "3-4", "talent": "Path of the Arrow" }, { "roll": "5-6", "talent": "Path of the Forest" }] },
-        { "profession": "Minstrel", "entries": [{ "roll": "1-2", "talent": "Path of the Song" }, { "roll": "3-4", "talent": "Path of the Hymn" }, { "roll": "5-6", "talent": "Path of Warcry" }] },
-        { "profession": "Peddler", "entries": [{ "roll": "1-2", "talent": "Path of Gold" }, { "roll": "3-4", "talent": "Path of Many Things" }, { "roll": "5-6", "talent": "Path of Lies" }] },
-        { "profession": "Rider", "entries": [{ "roll": "1-2", "talent": "Path of the Companion" }, { "roll": "3-4", "talent": "Path of the Knight" }, { "roll": "5-6", "talent": "Path of the Plains" }] },
-        { "profession": "Rogue", "entries": [{ "roll": "1-2", "talent": "Path of the Face" }, { "roll": "3-4", "talent": "Path of the Poison" }, { "roll": "5-6", "talent": "Path of the Killer" }] },
-        { "profession": "Sorcerer", "entries": [{ "roll": "1-2", "talent": "Path of Signs" }, { "roll": "3-4", "talent": "Path of Stone" }, { "roll": "5-6", "talent": "Path of Blood" }, { "roll": "7-8", "talent": "Path of Death" }] }
+        {
+          "profession": "Druid",
+          "entries": [
+            {
+              "roll": "1-2",
+              "talent": "Path of Healing"
+            },
+            {
+              "roll": "3-4",
+              "talent": "Path of Shifting Shapes"
+            },
+            {
+              "roll": "5-6",
+              "talent": "Path of Sight"
+            }
+          ]
+        },
+        {
+          "profession": "Fighter",
+          "entries": [
+            {
+              "roll": "1-2",
+              "talent": "Path of the Blade"
+            },
+            {
+              "roll": "3-4",
+              "talent": "Path of the Shield"
+            },
+            {
+              "roll": "5-6",
+              "talent": "Path of the Enemy"
+            }
+          ]
+        },
+        {
+          "profession": "Hunter",
+          "entries": [
+            {
+              "roll": "1-2",
+              "talent": "Path of the Beast"
+            },
+            {
+              "roll": "3-4",
+              "talent": "Path of the Arrow"
+            },
+            {
+              "roll": "5-6",
+              "talent": "Path of the Forest"
+            }
+          ]
+        },
+        {
+          "profession": "Minstrel",
+          "entries": [
+            {
+              "roll": "1-2",
+              "talent": "Path of the Song"
+            },
+            {
+              "roll": "3-4",
+              "talent": "Path of the Hymn"
+            },
+            {
+              "roll": "5-6",
+              "talent": "Path of Warcry"
+            }
+          ]
+        },
+        {
+          "profession": "Peddler",
+          "entries": [
+            {
+              "roll": "1-2",
+              "talent": "Path of Gold"
+            },
+            {
+              "roll": "3-4",
+              "talent": "Path of Many Things"
+            },
+            {
+              "roll": "5-6",
+              "talent": "Path of Lies"
+            }
+          ]
+        },
+        {
+          "profession": "Rider",
+          "entries": [
+            {
+              "roll": "1-2",
+              "talent": "Path of the Companion"
+            },
+            {
+              "roll": "3-4",
+              "talent": "Path of the Knight"
+            },
+            {
+              "roll": "5-6",
+              "talent": "Path of the Plains"
+            }
+          ]
+        },
+        {
+          "profession": "Rogue",
+          "entries": [
+            {
+              "roll": "1-2",
+              "talent": "Path of the Face"
+            },
+            {
+              "roll": "3-4",
+              "talent": "Path of the Poison"
+            },
+            {
+              "roll": "5-6",
+              "talent": "Path of the Killer"
+            }
+          ]
+        },
+        {
+          "profession": "Sorcerer",
+          "entries": [
+            {
+              "roll": "1-2",
+              "talent": "Path of Signs"
+            },
+            {
+              "roll": "3-4",
+              "talent": "Path of Stone"
+            },
+            {
+              "roll": "5-6",
+              "talent": "Path of Blood"
+            },
+            {
+              "roll": "7-8",
+              "talent": "Path of Death"
+            }
+          ]
+        }
       ]
     },
     "formativeEvents": [
       {
         "profession": "Druid",
         "entries": [
-          { "roll": 1, "name": "PILGRIMAGE", "description": "You performed a pilgrimage that lead you across the Forbidden Lands. You reached your destination after many hardships, but you will never forget your perilous journey.", "skills": { "Lore": 1, "Survival": 1 }, "talent": "Wanderer", "gear": "Staff, backpack, waterskin" },
-          { "roll": 2, "name": "HUNTED", "description": "Something happened that forced you to run for your life. Maybe you rubbed the wrong person the wrong way, maybe you were accused of something you hadn't done.", "skills": { "Melee": 1, "Move": 1 }, "talent": "Sixth Sense", "gear": "D3 doses sleeping poison, dagger" },
-          { "roll": 3, "name": "UNEXPECTED FIND", "description": "You found a treasure marked with the sign of your god. You saw this as a sign that your mission was righteous, but others didn't see it the same way. Maybe there is still someone looking for the treasure?", "skills": { "Crafting": 1, "Survival": 1 }, "talent": "Lucky", "gear": "Roll once on Valuable finds in the lair (reroll if below 32)" },
-          { "roll": 4, "name": "STUDIED WITH A MASTER", "description": "A wise druid took you under his/her wing and taught you for a long period. It was an intense time, but also educational. Maybe your master is still alive somewhere, maybe he/she was killed by the Iron Guard.", "skills": { "Lore": 1, "Healing": 1 }, "talent": "Sharp Tongue", "gear": "Parchment, ink, quill" },
-          { "roll": 5, "name": "PROTECTED THE FOREST", "description": "You took it upon yourself to protect a forest against the evil and violence of strangers. You lived in the cover of proud trees, one with the beings of the forest.", "skills": { "Marksmanship": 1, "Animal Handling": 1 }, "talent": "Herbalist", "gear": "Short bow, D12 Resource Die for arrows" },
-          { "roll": 6, "name": "LIVED AS A HERMIT", "description": "You sought the beauty of nature, away from the violent conflicts of the Forbidden Lands. When you finally returned to the land, you did so with newfound strength.", "skills": { "Endurance": 1, "Survival": 1 }, "talent": "Pathfinder", "gear": "Tent, field kitchen" }
+          {
+            "roll": 1,
+            "name": "PILGRIMAGE",
+            "description": "You performed a pilgrimage that lead you across the Forbidden Lands. You reached your destination after many hardships, but you will never forget your perilous journey.",
+            "skills": {
+              "Lore": 1,
+              "Survival": 1
+            },
+            "talent": "Wanderer",
+            "gear": "Staff, backpack, waterskin"
+          },
+          {
+            "roll": 2,
+            "name": "HUNTED",
+            "description": "Something happened that forced you to run for your life. Maybe you rubbed the wrong person the wrong way, maybe you were accused of something you hadn't done.",
+            "skills": {
+              "Melee": 1,
+              "Move": 1
+            },
+            "talent": "Sixth Sense",
+            "gear": "D3 doses sleeping poison, dagger"
+          },
+          {
+            "roll": 3,
+            "name": "UNEXPECTED FIND",
+            "description": "You found a treasure marked with the sign of your god. You saw this as a sign that your mission was righteous, but others didn't see it the same way. Maybe there is still someone looking for the treasure?",
+            "skills": {
+              "Crafting": 1,
+              "Survival": 1
+            },
+            "talent": "Lucky",
+            "gear": "Roll once on Valuable finds in the lair (reroll if below 32)"
+          },
+          {
+            "roll": 4,
+            "name": "STUDIED WITH A MASTER",
+            "description": "A wise druid took you under his/her wing and taught you for a long period. It was an intense time, but also educational. Maybe your master is still alive somewhere, maybe he/she was killed by the Iron Guard.",
+            "skills": {
+              "Lore": 1,
+              "Healing": 1
+            },
+            "talent": "Sharp Tongue",
+            "gear": "Parchment, ink, quill"
+          },
+          {
+            "roll": 5,
+            "name": "PROTECTED THE FOREST",
+            "description": "You took it upon yourself to protect a forest against the evil and violence of strangers. You lived in the cover of proud trees, one with the beings of the forest.",
+            "skills": {
+              "Marksmanship": 1,
+              "Animal Handling": 1
+            },
+            "talent": "Herbalist",
+            "gear": "Short bow, D12 Resource Die for arrows"
+          },
+          {
+            "roll": 6,
+            "name": "LIVED AS A HERMIT",
+            "description": "You sought the beauty of nature, away from the violent conflicts of the Forbidden Lands. When you finally returned to the land, you did so with newfound strength.",
+            "skills": {
+              "Endurance": 1,
+              "Survival": 1
+            },
+            "talent": "Pathfinder",
+            "gear": "Tent, field kitchen"
+          }
         ]
       },
       {
         "profession": "Hunter",
         "entries": [
-          { "roll": 1, "name": "HUNTED A BEAST", "description": "The hunt was everything. You tracked the beast over land, water, and mountain. At times, the roles were reversed, maybe at times you were the prey?", "skills": { "Melee": 1, "Scouting": 1 }, "talent": "Spear Fighter", "gear": "Short spear, bear trap" },
-          { "roll": 2, "name": "LIVED OFF THE FOREST", "description": "You dwelt in the forest and lived off it. During the days you hunted, and at night, you slept under the open sky. It was a simple but good life. It had to end one day.", "skills": { "Marksmanship": 1, "Survival": 1 }, "talent": "Master of the Hunt", "gear": "Throwing spear, dagger" },
-          { "roll": 3, "name": "TAMED A MOUNT", "description": "You caught a wild horse (or another suitable animal). It wasn't easy, but after a long time you tamed the creature and in time you became inseparable.", "skills": { "Animal Handling": 2 }, "talent": "Horseback Archer", "gear": "Mount of your choice (cannot be a warhorse)" },
-          { "roll": 4, "name": "WON AN ARCHERY COMPETITION", "description": "You realized early on that you had a natural talent for archery, and set out to become even better. When you visited a large village or castle, you participated in a competition and won.", "skills": { "Marksmanship": 2 }, "talent": "Sharpshooter", "gear": "Longbow, D12 Resource Die for arrows" },
-          { "roll": 5, "name": "GUIDE", "description": "You loaned your talents as a guide to those who paid the best. You led caravans of peddlers, troops of soldiers, and curious adventurers. You learned the art of traversing the Forbidden Lands and living off of it.", "skills": { "Scouting": 2 }, "talent": "Pathfinder", "gear": "Tent, cauldron, blanket" },
-          { "roll": 6, "name": "HUNTED FOR A LORD", "description": "A nobleman noticed your skills and hired you as his forester. You lived a good life, half of the time in comfort in the lord's castle, the rest of the time hunting in the woods.", "skills": { "Marksmanship": 1, "Insight": 1 }, "talent": "Sixth Sense", "gear": "Well-sewn cloak, sleeping fur" }
+          {
+            "roll": 1,
+            "name": "HUNTED A BEAST",
+            "description": "The hunt was everything. You tracked the beast over land, water, and mountain. At times, the roles were reversed, maybe at times you were the prey?",
+            "skills": {
+              "Melee": 1,
+              "Scouting": 1
+            },
+            "talent": "Spear Fighter",
+            "gear": "Short spear, bear trap"
+          },
+          {
+            "roll": 2,
+            "name": "LIVED OFF THE FOREST",
+            "description": "You dwelt in the forest and lived off it. During the days you hunted, and at night, you slept under the open sky. It was a simple but good life. It had to end one day.",
+            "skills": {
+              "Marksmanship": 1,
+              "Survival": 1
+            },
+            "talent": "Master of the Hunt",
+            "gear": "Throwing spear, dagger"
+          },
+          {
+            "roll": 3,
+            "name": "TAMED A MOUNT",
+            "description": "You caught a wild horse (or another suitable animal). It wasn't easy, but after a long time you tamed the creature and in time you became inseparable.",
+            "skills": {
+              "Animal Handling": 2
+            },
+            "talent": "Horseback Archer",
+            "gear": "Mount of your choice (cannot be a warhorse)"
+          },
+          {
+            "roll": 4,
+            "name": "WON AN ARCHERY COMPETITION",
+            "description": "You realized early on that you had a natural talent for archery, and set out to become even better. When you visited a large village or castle, you participated in a competition and won.",
+            "skills": {
+              "Marksmanship": 2
+            },
+            "talent": "Sharpshooter",
+            "gear": "Longbow, D12 Resource Die for arrows"
+          },
+          {
+            "roll": 5,
+            "name": "GUIDE",
+            "description": "You loaned your talents as a guide to those who paid the best. You led caravans of peddlers, troops of soldiers, and curious adventurers. You learned the art of traversing the Forbidden Lands and living off of it.",
+            "skills": {
+              "Scouting": 2
+            },
+            "talent": "Pathfinder",
+            "gear": "Tent, cauldron, blanket"
+          },
+          {
+            "roll": 6,
+            "name": "HUNTED FOR A LORD",
+            "description": "A nobleman noticed your skills and hired you as his forester. You lived a good life, half of the time in comfort in the lord's castle, the rest of the time hunting in the woods.",
+            "skills": {
+              "Marksmanship": 1,
+              "Insight": 1
+            },
+            "talent": "Sixth Sense",
+            "gear": "Well-sewn cloak, sleeping fur"
+          }
         ]
       },
       {
         "profession": "Fighter",
         "entries": [
-          { "roll": 1, "name": "CAPTURED", "description": "You were shamefully captured by enemies. You were thrown in a dungeon to be forgotten and die. When the opportunity arose to escape, you took it.", "skills": { "Might": 1, "Survival": 1 }, "talent": "Pain Resistant", "gear": "Studded leather armor" },
-          { "roll": 2, "name": "BLOODY BATTLE", "description": "You took part in a terrible battle and were badly injured. When dawn broke, your friends had been defeated to the last man, and the enemy had left you to the ravens.", "skills": { "Melee": 2 }, "talent": "Sword Fighter", "gear": "Longsword" },
-          { "roll": 3, "name": "A LONG MARCH", "description": "You signed on as a soldier and marched across the Forbidden Lands. You barely remember what you fought for, or who your enemies were. But you remember how the forces of nature took your friends one by one.", "skills": { "Survival": 1, "Healing": 1 }, "talent": "Scrounger", "gear": "Tent, blanket, cauldron" },
-          { "roll": 4, "name": "ON HORSEBACK", "description": "You learned to ride and signed on as a knight with a lord. You fought in skirmishes, patrolled and guarded the country from enemies.", "skills": { "Melee": 1, "Animal Handling": 1 }, "talent": "Horseback Archer", "gear": "Mount of your choice (not warhorse)" },
-          { "roll": 5, "name": "SCOUT", "description": "You signed on with a company of soldiers and were placed in the vanguard as a scout. Your task was to discover the enemy before they discovered you, and you were good at it. Maybe something happened to your squad, maybe you weren't paying attention just that once?", "skills": { "Scouting": 1, "Marksmanship": 1 }, "talent": "Defender", "gear": "Light crossbow, D12 Resource Die for arrows" },
-          { "roll": 6, "name": "COMMANDER", "description": "You commanded a squad of soldiers. Your comrades looked up to you and would die for you. But something happened, maybe you were betrayed, maybe defeated in an ambush. Your comrades fell or fled, but you survived.", "skills": { "Lore": 1, "Manipulation": 1 }, "talent": "Cold Blooded", "gear": "Chainmail armor, closed helmet" }
+          {
+            "roll": 1,
+            "name": "CAPTURED",
+            "description": "You were shamefully captured by enemies. You were thrown in a dungeon to be forgotten and die. When the opportunity arose to escape, you took it.",
+            "skills": {
+              "Might": 1,
+              "Survival": 1
+            },
+            "talent": "Pain Resistant",
+            "gear": "Studded leather armor"
+          },
+          {
+            "roll": 2,
+            "name": "BLOODY BATTLE",
+            "description": "You took part in a terrible battle and were badly injured. When dawn broke, your friends had been defeated to the last man, and the enemy had left you to the ravens.",
+            "skills": {
+              "Melee": 2
+            },
+            "talent": "Sword Fighter",
+            "gear": "Longsword"
+          },
+          {
+            "roll": 3,
+            "name": "A LONG MARCH",
+            "description": "You signed on as a soldier and marched across the Forbidden Lands. You barely remember what you fought for, or who your enemies were. But you remember how the forces of nature took your friends one by one.",
+            "skills": {
+              "Survival": 1,
+              "Healing": 1
+            },
+            "talent": "Scrounger",
+            "gear": "Tent, blanket, cauldron"
+          },
+          {
+            "roll": 4,
+            "name": "ON HORSEBACK",
+            "description": "You learned to ride and signed on as a knight with a lord. You fought in skirmishes, patrolled and guarded the country from enemies.",
+            "skills": {
+              "Melee": 1,
+              "Animal Handling": 1
+            },
+            "talent": "Horseback Archer",
+            "gear": "Mount of your choice (not warhorse)"
+          },
+          {
+            "roll": 5,
+            "name": "SCOUT",
+            "description": "You signed on with a company of soldiers and were placed in the vanguard as a scout. Your task was to discover the enemy before they discovered you, and you were good at it. Maybe something happened to your squad, maybe you weren't paying attention just that once?",
+            "skills": {
+              "Scouting": 1,
+              "Marksmanship": 1
+            },
+            "talent": "Defender",
+            "gear": "Light crossbow, D12 Resource Die for arrows"
+          },
+          {
+            "roll": 6,
+            "name": "COMMANDER",
+            "description": "You commanded a squad of soldiers. Your comrades looked up to you and would die for you. But something happened, maybe you were betrayed, maybe defeated in an ambush. Your comrades fell or fled, but you survived.",
+            "skills": {
+              "Lore": 1,
+              "Manipulation": 1
+            },
+            "talent": "Cold Blooded",
+            "gear": "Chainmail armor, closed helmet"
+          }
         ]
       },
       {
         "profession": "Sorcerer",
         "entries": [
-          { "roll": 1, "name": "FAILED EXPERIMENT", "description": "You performed a magical experiment that failed catastrophically. Maybe someone was seriously injured, maybe you were banished from your home.", "skills": { "Lore": 1, "Healing": 1 }, "talent": "Poisoner", "gear": "D6 doses of hallucinogenic poison" },
-          { "roll": 2, "name": "SECLUDED STUDIES", "description": "You sought out a secluded location to immerse yourself in the study of magic. You lived off nature and your books and scrolls were your only companions.", "skills": { "Lore": 1, "Survival": 1 }, "talent": "Quartermaster", "gear": "Small tent, cauldron" },
-          { "roll": 3, "name": "FOUND STRANGE ARTIFACT", "description": "You found a strange artifact during your travels through the Forbidden Lands. You became obsessed with its history and the thought that it might hold magical powers.", "skills": { "Crafting": 1, "Insight": 1 }, "talent": "Incorruptible", "gear": "Roll once on Valuable finds in the lair (reroll if below 32)" },
-          { "roll": 4, "name": "COURT MAGICIAN", "description": "You took employment with a local lord and served as his arcane advisor. Maybe the lord had a hidden agenda, maybe you got into a conflict with higher ranking advisors. You learned much about people in positions of power.", "skills": { "Insight": 1, "Manipulation": 1 }, "talent": "Sharp Tongue", "gear": "Bottle of expensive wine, cloak" },
-          { "roll": 5, "name": "ENTERTAINER", "description": "You worked as an entertainer, using your knowledge of magic to perform illusions and tricks. Maybe you worked at a run down inn, maybe you were employed at a lord's court.", "skills": { "Manipulation": 2 }, "talent": "Lightning Fast", "gear": "Fine garments, crystal ball" },
-          { "roll": 6, "name": "ENLISTED", "description": "You were enlisted in a company of soldiers. You spent a long time in the field where you assisted with your magical expertise. You saw comrades killed, but you managed to make it out with just an ugly scar or two.", "skills": { "Melee": 1, "Healing": 1 }, "talent": "Defender", "gear": "Studded leather armor, closed helmet" }
+          {
+            "roll": 1,
+            "name": "FAILED EXPERIMENT",
+            "description": "You performed a magical experiment that failed catastrophically. Maybe someone was seriously injured, maybe you were banished from your home.",
+            "skills": {
+              "Lore": 1,
+              "Healing": 1
+            },
+            "talent": "Poisoner",
+            "gear": "D6 doses of hallucinogenic poison"
+          },
+          {
+            "roll": 2,
+            "name": "SECLUDED STUDIES",
+            "description": "You sought out a secluded location to immerse yourself in the study of magic. You lived off nature and your books and scrolls were your only companions.",
+            "skills": {
+              "Lore": 1,
+              "Survival": 1
+            },
+            "talent": "Quartermaster",
+            "gear": "Small tent, cauldron"
+          },
+          {
+            "roll": 3,
+            "name": "FOUND STRANGE ARTIFACT",
+            "description": "You found a strange artifact during your travels through the Forbidden Lands. You became obsessed with its history and the thought that it might hold magical powers.",
+            "skills": {
+              "Crafting": 1,
+              "Insight": 1
+            },
+            "talent": "Incorruptible",
+            "gear": "Roll once on Valuable finds in the lair (reroll if below 32)"
+          },
+          {
+            "roll": 4,
+            "name": "COURT MAGICIAN",
+            "description": "You took employment with a local lord and served as his arcane advisor. Maybe the lord had a hidden agenda, maybe you got into a conflict with higher ranking advisors. You learned much about people in positions of power.",
+            "skills": {
+              "Insight": 1,
+              "Manipulation": 1
+            },
+            "talent": "Sharp Tongue",
+            "gear": "Bottle of expensive wine, cloak"
+          },
+          {
+            "roll": 5,
+            "name": "ENTERTAINER",
+            "description": "You worked as an entertainer, using your knowledge of magic to perform illusions and tricks. Maybe you worked at a run down inn, maybe you were employed at a lord's court.",
+            "skills": {
+              "Manipulation": 2
+            },
+            "talent": "Lightning Fast",
+            "gear": "Fine garments, crystal ball"
+          },
+          {
+            "roll": 6,
+            "name": "ENLISTED",
+            "description": "You were enlisted in a company of soldiers. You spent a long time in the field where you assisted with your magical expertise. You saw comrades killed, but you managed to make it out with just an ugly scar or two.",
+            "skills": {
+              "Melee": 1,
+              "Healing": 1
+            },
+            "talent": "Defender",
+            "gear": "Studded leather armor, closed helmet"
+          }
         ]
       },
       {
         "profession": "Peddler",
         "entries": [
-          { "roll": 1, "name": "CARAVAN", "description": "You were part of an arduous trade caravan that traveled through the Forbidden Lands. The caravan encountered many dangers, and not everyone made it to the final destination. Maybe someone was left behind on the way?", "skills": { "Animal Handling": 1, "Manipulation": 1 }, "talent": "Wanderer", "gear": "Donkey" },
-          { "roll": 2, "name": "LOCAL BUSINESS", "description": "You saw a financial opportunity and you made the most of it. Maybe you imported fruit to a lord's castle, maybe you sold fabrics from Alderland. Business went swimmingly - for a while.", "skills": { "Insight": 1, "Manipulation": 1 }, "talent": "Lucky", "gear": "Cart" },
-          { "roll": 3, "name": "CHEATED", "description": "A trusted companion deceived you and left you destitute. You learned an important lesson the hard way, and had to spend a long time rebuilding your life from the rubble. Maybe your old companion is still alive?", "skills": { "Insight": 2 }, "talent": "Incorruptible", "gear": "Small tent, blanket, cauldron" },
-          { "roll": 4, "name": "SIDE MISSION", "description": "You teamed up with a group of adventurers and went on a great adventure in the Forbidden Lands. You had to face many dangers, and many perished on the journey, but you learned a lot about yourself on the way.", "skills": { "Melee": 1, "Lore": 1 }, "talent": "Fearless", "gear": "Chainmail armor, small shield" },
-          { "roll": 5, "name": "SMUGGLER", "description": "You created a lucrative business by smuggling contraband between the settlements of the Forbidden Lands. Maybe you smuggled weapons, maybe forbidden drugs. You learned the importance of discretion and how to avoid attention.", "skills": { "Scouting": 1, "Insight": 1 }, "talent": "Sixth Sense", "gear": "Spyglass" },
-          { "roll": 6, "name": "RAN A SHOP", "description": "You chose to settle in a village and run a shop for a period of your life. You could live off of it, but not very well. In the end, you realized that the quiet existence wasn't for you.", "skills": { "Manipulation": 2 }, "talent": "Sharp Tongue", "gear": "Scale, ink, quill, parchment" }
+          {
+            "roll": 1,
+            "name": "CARAVAN",
+            "description": "You were part of an arduous trade caravan that traveled through the Forbidden Lands. The caravan encountered many dangers, and not everyone made it to the final destination. Maybe someone was left behind on the way?",
+            "skills": {
+              "Animal Handling": 1,
+              "Manipulation": 1
+            },
+            "talent": "Wanderer",
+            "gear": "Donkey"
+          },
+          {
+            "roll": 2,
+            "name": "LOCAL BUSINESS",
+            "description": "You saw a financial opportunity and you made the most of it. Maybe you imported fruit to a lord's castle, maybe you sold fabrics from Alderland. Business went swimmingly - for a while.",
+            "skills": {
+              "Insight": 1,
+              "Manipulation": 1
+            },
+            "talent": "Lucky",
+            "gear": "Cart"
+          },
+          {
+            "roll": 3,
+            "name": "CHEATED",
+            "description": "A trusted companion deceived you and left you destitute. You learned an important lesson the hard way, and had to spend a long time rebuilding your life from the rubble. Maybe your old companion is still alive?",
+            "skills": {
+              "Insight": 2
+            },
+            "talent": "Incorruptible",
+            "gear": "Small tent, blanket, cauldron"
+          },
+          {
+            "roll": 4,
+            "name": "SIDE MISSION",
+            "description": "You teamed up with a group of adventurers and went on a great adventure in the Forbidden Lands. You had to face many dangers, and many perished on the journey, but you learned a lot about yourself on the way.",
+            "skills": {
+              "Melee": 1,
+              "Lore": 1
+            },
+            "talent": "Fearless",
+            "gear": "Chainmail armor, small shield"
+          },
+          {
+            "roll": 5,
+            "name": "SMUGGLER",
+            "description": "You created a lucrative business by smuggling contraband between the settlements of the Forbidden Lands. Maybe you smuggled weapons, maybe forbidden drugs. You learned the importance of discretion and how to avoid attention.",
+            "skills": {
+              "Scouting": 1,
+              "Insight": 1
+            },
+            "talent": "Sixth Sense",
+            "gear": "Spyglass"
+          },
+          {
+            "roll": 6,
+            "name": "RAN A SHOP",
+            "description": "You chose to settle in a village and run a shop for a period of your life. You could live off of it, but not very well. In the end, you realized that the quiet existence wasn't for you.",
+            "skills": {
+              "Manipulation": 2
+            },
+            "talent": "Sharp Tongue",
+            "gear": "Scale, ink, quill, parchment"
+          }
         ]
       },
       {
         "profession": "Rider",
         "entries": [
-          { "roll": 1, "name": "ENLISTED", "description": "You joined a company of soldiers. Maybe you joined of your own free will, maybe you were conscripted. With your comrades you braved many hardships: battles, long marches, and harsh weather. In the end, something happened to make you leave the company.", "skills": { "Melee": 1, "Marksmanship": 1 }, "talent": "Horseback Archer", "gear": "Studded leather armor, large shield" },
-          { "roll": 2, "name": "COMPETED", "description": "You earned a living as a competitive rider, and traveled from village to village, castle to castle and competed against other riders. As long as you were winning you had a good life, but when you started losing, it was time to move on.", "skills": { "Move": 1, "Animal Handling": 1 }, "talent": "Fast Footwork", "gear": "Cloak" },
-          { "roll": 3, "name": "TRAVELED THE LAND", "description": "Your lust for adventure took over, and you went out for a long ride across the Forbidden Lands. You rode through miserable wastes, severe storms, and braved many dangers.", "skills": { "Survival": 1, "Scouting": 1 }, "talent": "Herbalist", "gear": "Small tent, cauldron, blanket" },
-          { "roll": 4, "name": "CARAVAN GUARD", "description": "You took employment as a guard in a caravan, and escorted peddlers through dark forests and high mountains.", "skills": { "Melee": 1, "Scouting": 1 }, "talent": "Pathfinder", "gear": "Short spear" },
-          { "roll": 5, "name": "CATTLE HERDER", "description": "You herded livestock to greener pastures in the Forbidden Lands. In the daytime, you guarded the herd from horseback. At night, you slept under the open sky.", "skills": { "Move": 1, "Animal Handling": 1 }, "talent": "Quartermaster", "gear": "Lantern, waterskin" },
-          { "roll": 6, "name": "STEPPE RIDER", "description": "You rode across the everlasting steppes of the Forbidden Lands and lived simply by hunting and selling meat and animal hides.", "skills": { "Marksmanship": 1, "Animal Handling": 1 }, "talent": "Tanner", "gear": "Short bow, D12 Resource Die for arrows" }
+          {
+            "roll": 1,
+            "name": "ENLISTED",
+            "description": "You joined a company of soldiers. Maybe you joined of your own free will, maybe you were conscripted. With your comrades you braved many hardships: battles, long marches, and harsh weather. In the end, something happened to make you leave the company.",
+            "skills": {
+              "Melee": 1,
+              "Marksmanship": 1
+            },
+            "talent": "Horseback Archer",
+            "gear": "Studded leather armor, large shield"
+          },
+          {
+            "roll": 2,
+            "name": "COMPETED",
+            "description": "You earned a living as a competitive rider, and traveled from village to village, castle to castle and competed against other riders. As long as you were winning you had a good life, but when you started losing, it was time to move on.",
+            "skills": {
+              "Move": 1,
+              "Animal Handling": 1
+            },
+            "talent": "Fast Footwork",
+            "gear": "Cloak"
+          },
+          {
+            "roll": 3,
+            "name": "TRAVELED THE LAND",
+            "description": "Your lust for adventure took over, and you went out for a long ride across the Forbidden Lands. You rode through miserable wastes, severe storms, and braved many dangers.",
+            "skills": {
+              "Survival": 1,
+              "Scouting": 1
+            },
+            "talent": "Herbalist",
+            "gear": "Small tent, cauldron, blanket"
+          },
+          {
+            "roll": 4,
+            "name": "CARAVAN GUARD",
+            "description": "You took employment as a guard in a caravan, and escorted peddlers through dark forests and high mountains.",
+            "skills": {
+              "Melee": 1,
+              "Scouting": 1
+            },
+            "talent": "Pathfinder",
+            "gear": "Short spear"
+          },
+          {
+            "roll": 5,
+            "name": "CATTLE HERDER",
+            "description": "You herded livestock to greener pastures in the Forbidden Lands. In the daytime, you guarded the herd from horseback. At night, you slept under the open sky.",
+            "skills": {
+              "Move": 1,
+              "Animal Handling": 1
+            },
+            "talent": "Quartermaster",
+            "gear": "Lantern, waterskin"
+          },
+          {
+            "roll": 6,
+            "name": "STEPPE RIDER",
+            "description": "You rode across the everlasting steppes of the Forbidden Lands and lived simply by hunting and selling meat and animal hides.",
+            "skills": {
+              "Marksmanship": 1,
+              "Animal Handling": 1
+            },
+            "talent": "Tanner",
+            "gear": "Short bow, D12 Resource Die for arrows"
+          }
         ]
       },
       {
         "profession": "Minstrel",
         "entries": [
-          { "roll": 1, "name": "WROTE A POPULAR BALLAD", "description": "A ballad or story that you wrote became immensely popular in the surrounding area. To this day, you hear local minstrels performing your piece.", "skills": { "Manipulation": 1, "Performance": 1 }, "talent": "Lucky", "gear": "Ink, feather, parchment" },
-          { "roll": 2, "name": "WORKED AS A MINSTREL", "description": "You used your artistic talents to make a living as a minstrel. Maybe you were of the traveling kind, maybe you worked at a more permanent location, like a tavern or a castle.", "skills": { "Performance": 2 }, "talent": "Sharp Tongue", "gear": "Lute" },
-          { "roll": 3, "name": "INSPIRATIONAL JOURNEY", "description": "You went on a journey across the Forbidden Lands, to learn of the kin, cultures, and legends. On your journey you encountered many adventures and gathered enough material to fill a smaller book of ballads.", "skills": { "Lore": 1, "Survival": 1 }, "talent": "Wanderer", "gear": "Small tent, blanket, cauldron" },
-          { "roll": 4, "name": "SANG FOR A LORD", "description": "Your talent drew the attention of a local lord and he offered you a place as an entertainer at his court. Your time in the castle was filled with wine, delicious food, and clinking silver. But also insidious intrigue, assassinations, and jealousy.", "skills": { "Insight": 1, "Performance": 1 }, "talent": "Sharp Tongue", "gear": "Fine garments, dagger" },
-          { "roll": 5, "name": "ENLISTED", "description": "Life took an unexpected turn and you were enlisted in a company of soldiers. Life in the field was rough, but you made faithful friends and learned to live off the land.", "skills": { "Melee": 1, "Survival": 1 }, "talent": "Scrounger", "gear": "Leather armor, open helmet" },
-          { "roll": 6, "name": "DUELED A RIVAL", "description": "A rival saw you as a thorn in his side. For a period, your fates were intertwined in the most troublesome ways: love, money, and work. In the end, it was too much. You were challenged to a duel, and you were injured. Maybe your rival is still out there somewhere.", "skills": { "Melee": 1, "Healing": 1 }, "talent": "Sword Fighter", "gear": "Short sword" }
+          {
+            "roll": 1,
+            "name": "WROTE A POPULAR BALLAD",
+            "description": "A ballad or story that you wrote became immensely popular in the surrounding area. To this day, you hear local minstrels performing your piece.",
+            "skills": {
+              "Manipulation": 1,
+              "Performance": 1
+            },
+            "talent": "Lucky",
+            "gear": "Ink, feather, parchment"
+          },
+          {
+            "roll": 2,
+            "name": "WORKED AS A MINSTREL",
+            "description": "You used your artistic talents to make a living as a minstrel. Maybe you were of the traveling kind, maybe you worked at a more permanent location, like a tavern or a castle.",
+            "skills": {
+              "Performance": 2
+            },
+            "talent": "Sharp Tongue",
+            "gear": "Lute"
+          },
+          {
+            "roll": 3,
+            "name": "INSPIRATIONAL JOURNEY",
+            "description": "You went on a journey across the Forbidden Lands, to learn of the kin, cultures, and legends. On your journey you encountered many adventures and gathered enough material to fill a smaller book of ballads.",
+            "skills": {
+              "Lore": 1,
+              "Survival": 1
+            },
+            "talent": "Wanderer",
+            "gear": "Small tent, blanket, cauldron"
+          },
+          {
+            "roll": 4,
+            "name": "SANG FOR A LORD",
+            "description": "Your talent drew the attention of a local lord and he offered you a place as an entertainer at his court. Your time in the castle was filled with wine, delicious food, and clinking silver. But also insidious intrigue, assassinations, and jealousy.",
+            "skills": {
+              "Insight": 1,
+              "Performance": 1
+            },
+            "talent": "Sharp Tongue",
+            "gear": "Fine garments, dagger"
+          },
+          {
+            "roll": 5,
+            "name": "ENLISTED",
+            "description": "Life took an unexpected turn and you were enlisted in a company of soldiers. Life in the field was rough, but you made faithful friends and learned to live off the land.",
+            "skills": {
+              "Melee": 1,
+              "Survival": 1
+            },
+            "talent": "Scrounger",
+            "gear": "Leather armor, open helmet"
+          },
+          {
+            "roll": 6,
+            "name": "DUELED A RIVAL",
+            "description": "A rival saw you as a thorn in his side. For a period, your fates were intertwined in the most troublesome ways: love, money, and work. In the end, it was too much. You were challenged to a duel, and you were injured. Maybe your rival is still out there somewhere.",
+            "skills": {
+              "Melee": 1,
+              "Healing": 1
+            },
+            "talent": "Sword Fighter",
+            "gear": "Short sword"
+          }
         ]
       },
       {
         "profession": "Rogue",
         "entries": [
-          { "roll": 1, "name": "STOLE FROM THE WRONG PERSON", "description": "It was the perfect crime. For a while. You stole something valuable from the wrong person, at the wrong time. You were hunted and had to run for your life.", "skills": { "Sleight of Hand": 1, "Move": 1 }, "talent": "Lightning Fast", "gear": "Lockpicks" },
-          { "roll": 2, "name": "IMPRISONED", "description": "Guilty or not, you were caught and thrown in jail. You had to spend a long time in the darkness but never gave up. Finally, the chance to escape emerged, and you took it.", "skills": { "Endurance": 1, "Survival": 1 }, "talent": "Pain Resistant", "gear": "Dagger" },
-          { "roll": 3, "name": "SUCCESSFUL HEIST", "description": "You planned and successfully performed a heist. Maybe it was against a rich peddler, maybe against a local lord.", "skills": { "Sleight of Hand": 1, "Stealth": 1 }, "talent": "Lucky", "gear": "Item from Valuable finds in a lair (reroll if below 33)" },
-          { "roll": 4, "name": "JOINED A GUILD OF THIEVES", "description": "You sought out an association of thieves and became a part of the community. Together, you planned heists, and carried out dangerous missions.", "skills": { "Insight": 1, "Scouting": 1 }, "talent": "Fast Footwork", "gear": "Leather armor" },
-          { "roll": 5, "name": "ENLISTED", "description": "You found yourself, probably against your will, enlisted in a company of soldiers. There you worked as a scout, and ranged far ahead of the others. Your time there was filled with misery and dangers, but also friendship.", "skills": { "Marksmanship": 1, "Scouting": 1 }, "talent": "Pathfinder", "gear": "Short bow, D12 Resource Die for arrows" },
-          { "roll": 6, "name": "BAND OF ROBBERS", "description": "You disappeared into the woods and joined a band of robbers that lived off peddlers and caravans who stumbled into their path. Life in the forest was carefree and good for as long as it lasted, but in the end, the robbers were ousted from the woods.", "skills": { "Melee": 1, "Survival": 1 }, "talent": "Fast Footwork", "gear": "Short sword" }
+          {
+            "roll": 1,
+            "name": "STOLE FROM THE WRONG PERSON",
+            "description": "It was the perfect crime. For a while. You stole something valuable from the wrong person, at the wrong time. You were hunted and had to run for your life.",
+            "skills": {
+              "Sleight of Hand": 1,
+              "Move": 1
+            },
+            "talent": "Lightning Fast",
+            "gear": "Lockpicks"
+          },
+          {
+            "roll": 2,
+            "name": "IMPRISONED",
+            "description": "Guilty or not, you were caught and thrown in jail. You had to spend a long time in the darkness but never gave up. Finally, the chance to escape emerged, and you took it.",
+            "skills": {
+              "Endurance": 1,
+              "Survival": 1
+            },
+            "talent": "Pain Resistant",
+            "gear": "Dagger"
+          },
+          {
+            "roll": 3,
+            "name": "SUCCESSFUL HEIST",
+            "description": "You planned and successfully performed a heist. Maybe it was against a rich peddler, maybe against a local lord.",
+            "skills": {
+              "Sleight of Hand": 1,
+              "Stealth": 1
+            },
+            "talent": "Lucky",
+            "gear": "Item from Valuable finds in a lair (reroll if below 33)"
+          },
+          {
+            "roll": 4,
+            "name": "JOINED A GUILD OF THIEVES",
+            "description": "You sought out an association of thieves and became a part of the community. Together, you planned heists, and carried out dangerous missions.",
+            "skills": {
+              "Insight": 1,
+              "Scouting": 1
+            },
+            "talent": "Fast Footwork",
+            "gear": "Leather armor"
+          },
+          {
+            "roll": 5,
+            "name": "ENLISTED",
+            "description": "You found yourself, probably against your will, enlisted in a company of soldiers. There you worked as a scout, and ranged far ahead of the others. Your time there was filled with misery and dangers, but also friendship.",
+            "skills": {
+              "Marksmanship": 1,
+              "Scouting": 1
+            },
+            "talent": "Pathfinder",
+            "gear": "Short bow, D12 Resource Die for arrows"
+          },
+          {
+            "roll": 6,
+            "name": "BAND OF ROBBERS",
+            "description": "You disappeared into the woods and joined a band of robbers that lived off peddlers and caravans who stumbled into their path. Life in the forest was carefree and good for as long as it lasted, but in the end, the robbers were ousted from the woods.",
+            "skills": {
+              "Melee": 1,
+              "Survival": 1
+            },
+            "talent": "Fast Footwork",
+            "gear": "Short sword"
+          }
         ]
       }
     ],
     "howDidYouMeet": [
-      { "range": "11-12", "name": "CARAVAN", "description": "You participated in a caravan that traveled through the Forbidden Lands. Maybe you were employed as a guard, maybe you were a guide. During the journey you got to know some adventurers who were part of the caravan. After many hardships you finally reached your destination, and in the process, you found new friends." },
-      { "range": "13-14", "name": "AMBUSH", "description": "During a journey through the Forbidden Lands you and your party were ambushed. Your friends were slain in the battle, but you were rescued at the last minute by some strangers who brought you to safety. You have been friends ever since." },
-      { "range": "15-16", "name": "IMPRISONED", "description": "You were captured and thrown in a dungeon. It may have been robbers, soldiers, or Rust Brothers that imprisoned you. But you were not alone - in the dungeon, there were other adventurers in the same situation. Together, you managed to escape." },
-      { "range": "21-22", "name": "ALL NIGHT BENDER", "description": "You don't remember much of the evening, only that there was a proper celebration. In the haze, you met some drinking buddies in the form of other adventurers, and you shared tankards of wine, stories, and even had a little bit of a tussle before dawn broke. You have been friends since." },
-      { "range": "23-24", "name": "SEARCHED FOR AN ARTIFACT", "description": "You searched long and hard for the treasure, traveled across the land, braved dangers. But just when you were about to get your hands on the artifact, it turned out that some other adventurers had the same plan. It was a precarious dilemma, but on the way to the nearest village to appraise the treasure, you realized that you had more in common than you'd imagined. You split the money and became friends." },
-      { "range": "25-26", "name": "CAPTURED BY ANOTHER ADVENTURER", "description": "At one time you were enemies. You were outwitted and captured by some other adventurers. But during your captivity, your animosity turned to friendship, you realized that you had even more dangerous enemies in common and joined forces." },
-      { "range": "31-32", "name": "CHILDHOOD FRIENDS", "description": "You grew up together with another adventurer. You played together, shared meals, and met each other's families. But something happened one day that caused you to go your separate ways. Many years passed until the day your paths crossed once more. You are not the same people you were when you were kids, but you share a strong bond." },
-      { "range": "33-34", "name": "MUTUAL DEBT", "description": "You don't really know how it happened, but suddenly you found yourself owing an absurd amount of silver to a person you really don't want to put yourself at odds with. But you weren't alone, another group of adventurers had put themselves in the same situation, and together you managed to amass enough silver to pay off the debt." },
-      { "range": "35-36", "name": "FOUGHT A BLOODY BATTLE", "description": "You fought in a battle where many lives were lost. It was a difficult fight, maybe you came close to dying yourself, but in the end, you found brothers and sisters in arms in the form of some other adventurers. Together, you made it through the bloody day with your lives intact. But the scars remain." },
-      { "range": "41-42", "name": "HUNTED BY RUST BROTHERS", "description": "Something you did was perceived as an insult against Rust or Heme. The Rust Brothers didn't take your action kindly, and sent the Iron Guard to capture you. In your flight, you found a group of other adventurer in the same plight. Together you outsmarted your pursuers. Maybe they'll catch your scent again?" },
-      { "range": "43-44", "name": "SAVED BY ADVENTURERS", "description": "You were in trouble, maybe you had been captured by the Iron Guard, maybe you had been caught by slave traders. But fate had other plans, and you were dramatically saved by some other adventurers at the last moment." },
-      { "range": "45-46", "name": "PLUNDERED THE SAME DUNGEON", "description": "You searched long and hard for the treasure, braved the dangers of the dungeon, and finally found it - only to realize that you weren't alone. Other adventurers had followed the same map, looking for the same treasure. A delicate dilemma, but somehow you became friends despite it all." },
-      { "range": "51-52", "name": "CAUGHT IN A STORM", "description": "One dark night, you sought shelter from a terrible storm. In the sheltering crevice you found a few other adventurers warming themselves by a fire. You endured the storm together, and during the long night, told each other legends of ancient heroes and monsters. You have been friends since." },
-      { "range": "53-54", "name": "CAUGHT BY SLAVERS", "description": "You were caught by a brutal gang of slave traders. Beaten within an inch of your life and caged like a dog. In the cages, you met some other unfortunate adventurers who had suffered the same fate. Somehow you managed to escape the slavers. Maybe you exacted your revenge then, maybe you still thirst for it." },
-      { "range": "55-56", "name": "CAPTURED BY SAURIANS", "description": "You wandered too far into the marshes. Suddenly, you were lost in the fog with only the sounds of strange creatures for company. In that moment, you were surrounded by dozens of Saurians, hissing amongst themselves. You were brought to their village deep in the wetlands, and met a few other adventurers who had been captured the same way. You eventually managed to escape. Maybe you hate Saurians now, maybe you acquired unexpected allies." },
-      { "range": "61-62", "name": "HIRED GUARDS", "description": "You and the other adventurers were hired to guard someone. Maybe it was a trade caravan, maybe the traveling child of a lord. During the mission, you overcame dangers and realized that you worked well together." },
-      { "range": "63-64", "name": "TRIAL BY COMBAT", "description": "Somehow you got into a fight with another adventurer. After having exchanged insults, curses, and threats, you agreed to settle your conflict through trial by combat. Both of you fought bravely and both were wounded, but in the end, you had to give up the fight when you ran out of steam. After the duel, it was as if your animosity had dissolved, instead you became friends and since that day you are inseparable." },
-      { "range": "65-66", "name": "SURVIVED A SHIPWRECK", "description": "You traveled on a ship that happened upon dire straits. The ship was smashed to bits against sharp rocks in the storm, and most of the crew perished in the waves. But you and some other adventurers miraculously managed to survive. It took days before you were found, but you made it. Since that day you share an unforgettable memory." }
+      {
+        "range": "11-12",
+        "name": "CARAVAN",
+        "description": "You participated in a caravan that traveled through the Forbidden Lands. Maybe you were employed as a guard, maybe you were a guide. During the journey you got to know some adventurers who were part of the caravan. After many hardships you finally reached your destination, and in the process, you found new friends."
+      },
+      {
+        "range": "13-14",
+        "name": "AMBUSH",
+        "description": "During a journey through the Forbidden Lands you and your party were ambushed. Your friends were slain in the battle, but you were rescued at the last minute by some strangers who brought you to safety. You have been friends ever since."
+      },
+      {
+        "range": "15-16",
+        "name": "IMPRISONED",
+        "description": "You were captured and thrown in a dungeon. It may have been robbers, soldiers, or Rust Brothers that imprisoned you. But you were not alone - in the dungeon, there were other adventurers in the same situation. Together, you managed to escape."
+      },
+      {
+        "range": "21-22",
+        "name": "ALL NIGHT BENDER",
+        "description": "You don't remember much of the evening, only that there was a proper celebration. In the haze, you met some drinking buddies in the form of other adventurers, and you shared tankards of wine, stories, and even had a little bit of a tussle before dawn broke. You have been friends since."
+      },
+      {
+        "range": "23-24",
+        "name": "SEARCHED FOR AN ARTIFACT",
+        "description": "You searched long and hard for the treasure, traveled across the land, braved dangers. But just when you were about to get your hands on the artifact, it turned out that some other adventurers had the same plan. It was a precarious dilemma, but on the way to the nearest village to appraise the treasure, you realized that you had more in common than you'd imagined. You split the money and became friends."
+      },
+      {
+        "range": "25-26",
+        "name": "CAPTURED BY ANOTHER ADVENTURER",
+        "description": "At one time you were enemies. You were outwitted and captured by some other adventurers. But during your captivity, your animosity turned to friendship, you realized that you had even more dangerous enemies in common and joined forces."
+      },
+      {
+        "range": "31-32",
+        "name": "CHILDHOOD FRIENDS",
+        "description": "You grew up together with another adventurer. You played together, shared meals, and met each other's families. But something happened one day that caused you to go your separate ways. Many years passed until the day your paths crossed once more. You are not the same people you were when you were kids, but you share a strong bond."
+      },
+      {
+        "range": "33-34",
+        "name": "MUTUAL DEBT",
+        "description": "You don't really know how it happened, but suddenly you found yourself owing an absurd amount of silver to a person you really don't want to put yourself at odds with. But you weren't alone, another group of adventurers had put themselves in the same situation, and together you managed to amass enough silver to pay off the debt."
+      },
+      {
+        "range": "35-36",
+        "name": "FOUGHT A BLOODY BATTLE",
+        "description": "You fought in a battle where many lives were lost. It was a difficult fight, maybe you came close to dying yourself, but in the end, you found brothers and sisters in arms in the form of some other adventurers. Together, you made it through the bloody day with your lives intact. But the scars remain."
+      },
+      {
+        "range": "41-42",
+        "name": "HUNTED BY RUST BROTHERS",
+        "description": "Something you did was perceived as an insult against Rust or Heme. The Rust Brothers didn't take your action kindly, and sent the Iron Guard to capture you. In your flight, you found a group of other adventurer in the same plight. Together you outsmarted your pursuers. Maybe they'll catch your scent again?"
+      },
+      {
+        "range": "43-44",
+        "name": "SAVED BY ADVENTURERS",
+        "description": "You were in trouble, maybe you had been captured by the Iron Guard, maybe you had been caught by slave traders. But fate had other plans, and you were dramatically saved by some other adventurers at the last moment."
+      },
+      {
+        "range": "45-46",
+        "name": "PLUNDERED THE SAME DUNGEON",
+        "description": "You searched long and hard for the treasure, braved the dangers of the dungeon, and finally found it - only to realize that you weren't alone. Other adventurers had followed the same map, looking for the same treasure. A delicate dilemma, but somehow you became friends despite it all."
+      },
+      {
+        "range": "51-52",
+        "name": "CAUGHT IN A STORM",
+        "description": "One dark night, you sought shelter from a terrible storm. In the sheltering crevice you found a few other adventurers warming themselves by a fire. You endured the storm together, and during the long night, told each other legends of ancient heroes and monsters. You have been friends since."
+      },
+      {
+        "range": "53-54",
+        "name": "CAUGHT BY SLAVERS",
+        "description": "You were caught by a brutal gang of slave traders. Beaten within an inch of your life and caged like a dog. In the cages, you met some other unfortunate adventurers who had suffered the same fate. Somehow you managed to escape the slavers. Maybe you exacted your revenge then, maybe you still thirst for it."
+      },
+      {
+        "range": "55-56",
+        "name": "CAPTURED BY SAURIANS",
+        "description": "You wandered too far into the marshes. Suddenly, you were lost in the fog with only the sounds of strange creatures for company. In that moment, you were surrounded by dozens of Saurians, hissing amongst themselves. You were brought to their village deep in the wetlands, and met a few other adventurers who had been captured the same way. You eventually managed to escape. Maybe you hate Saurians now, maybe you acquired unexpected allies."
+      },
+      {
+        "range": "61-62",
+        "name": "HIRED GUARDS",
+        "description": "You and the other adventurers were hired to guard someone. Maybe it was a trade caravan, maybe the traveling child of a lord. During the mission, you overcame dangers and realized that you worked well together."
+      },
+      {
+        "range": "63-64",
+        "name": "TRIAL BY COMBAT",
+        "description": "Somehow you got into a fight with another adventurer. After having exchanged insults, curses, and threats, you agreed to settle your conflict through trial by combat. Both of you fought bravely and both were wounded, but in the end, you had to give up the fight when you ran out of steam. After the duel, it was as if your animosity had dissolved, instead you became friends and since that day you are inseparable."
+      },
+      {
+        "range": "65-66",
+        "name": "SURVIVED A SHIPWRECK",
+        "description": "You traveled on a ship that happened upon dire straits. The ship was smashed to bits against sharp rocks in the storm, and most of the crew perished in the waves. But you and some other adventurers miraculously managed to survive. It took days before you were found, but you made it. Since that day you share an unforgettable memory."
+      }
     ],
     "legendGenerator": {
-      "age": [{ "range": "1-12", "age": "Before the Shift", "years": "1,100+" }, { "range": "13-26", "age": "Before the Blood Mist", "years": "300-1,100" }, { "range": "31-43", "age": "During the Alder Wars", "years": "305-360" }, { "range": "44-66", "age": "In the age of the Blood Mist", "years": "5-280" }],
-      "who": [{ "range": "11-12", "who": "Bloodthirsty Elf" }, { "range": "13-14", "who": "Vengeful Dwarf" }, { "range": "15-16", "who": "Greedy Peddler" }, { "range": "21-22", "who": "Kind Druid" }, { "range": "23-24", "who": "Treacherous Raven Sister" }, { "range": "25-26", "who": "Moral Rust Brother" }, { "range": "31-32", "who": "Skilled Rider" }, { "range": "33-34", "who": "Stingy Treasure Hunter" }, { "range": "35-36", "who": "Vain Priest" }, { "range": "41-42", "who": "Wise Sorcerer" }, { "range": "43-44", "who": "Beautiful Robber Chieftain" }, { "range": "45-46", "who": "Honorable Warrior" }, { "range": "51-52", "who": "Jealous Lord" }, { "range": "53-54", "who": "Cruel Prince" }, { "range": "55-56", "who": "Determined Princess" }, { "range": "61-62", "who": "Cunning Queen" }, { "range": "63-64", "who": "Scared King" }, { "range": "65-66", "who": "Evil Not who, what! Roll a D6. 1: Unit of Soldiers, 2: Village, 3: Cult, 4: Band of Robbers, 5: Cabal, 6: Monster." }],
-      "sought": [{ "range": "11-14", "sought": "A weapon" }, { "range": "15-22", "sought": "A love" }, { "range": "23-26", "sought": "A friend in need" }, { "range": "31-34", "sought": "An enemy" }, { "range": "35-42", "sought": "A treasure" }, { "range": "43-46", "sought": "A map" }, { "range": "51-54", "sought": "A family member" }, { "range": "55-62", "sought": "An artifact" }, { "range": "63-66", "sought": "A monster" }],
-      "because": [{ "range": "11-14", "because": "Love" }, { "range": "15-22", "because": "Friendship" }, { "range": "23-26", "because": "A promise" }, { "range": "31-34", "because": "A prophecy" }, { "range": "35-42", "because": "A bet" }, { "range": "43-46", "because": "Duty" }, { "range": "51-52", "because": "War" }, { "range": "53-55", "because": "Honor" }, { "range": "56-61", "because": "Insanity" }, { "range": "62-63", "because": "Dreams" }, { "range": "64-66", "because": "Greed" }],
-      "location": [{ "range": "11-16", "location": "A ruin" }, { "range": "21-22", "location": "A farm" }, { "range": "23-26", "location": "A grave" }, { "range": "31-34", "location": "A tower" }, { "range": "35-36", "location": "A castle" }, { "range": "41-43", "location": "A village" }, { "range": "44-53", "location": "A cave" }, { "range": "54-56", "location": "A hill" }, { "range": "61-63", "location": "A tree" }, { "range": "64-66", "location": "A water source" }],
-      "distance": [{ "range": "1", "distance": "Here" }, { "range": "2", "distance": "Close by" }, { "range": "3", "distance": "A day's march away" }, { "range": "4", "distance": "A few days off" }, { "range": "5", "distance": "Far away" }, { "range": "6", "distance": "On the other side of the Forbidden Lands" }],
-      "terrainType": [{ "range": "11-14", "terrain": "Ruins" }, { "range": "15-21", "terrain": "Marshlands" }, { "range": "22-24", "terrain": "Quagmire" }, { "range": "25-34", "terrain": "Plains" }, { "range": "35-44", "terrain": "Forest" }, { "range": "45-53", "terrain": "Hills" }, { "range": "54-63", "terrain": "Dark Forest" }, { "range": "64", "terrain": "Lake" }, { "range": "65-66", "terrain": "Mountains" }],
-      "direction": [{ "range": "1", "direction": "North" }, { "range": "2", "direction": "North-East" }, { "range": "3", "direction": "East" }, { "range": "4", "direction": "South-East" }, { "range": "5", "direction": "South" }, { "range": "6", "direction": "South-West" }, { "range": "7", "direction": "West" }, { "range": "8", "direction": "North-West" }],
-      "whatHappened": [{ "range": "11-14", "happened": "Was betrayed" }, { "range": "15-22", "happened": "Was murdered" }, { "range": "23-26", "happened": "Was never seen again" }, { "range": "31-33", "happened": "Starved to death" }, { "range": "34-36", "happened": "Took his/her own life" }, { "range": "41-44", "happened": "Died in battle" }, { "range": "45-52", "happened": "Was enchanted" }, { "range": "53-56", "happened": "The remains of an important person" }, { "range": "61-63", "happened": "Came back changed" }, { "range": "64-66", "happened": "Still searches" }],
-      "itIsSaid": [{ "range": "11-14", "said": "Gold, lots of gold" }, { "range": "15-22", "said": "A powerful artifact" }, { "range": "23-26", "said": "A suit of armor" }, { "range": "31-33", "said": "A weapon" }, { "range": "34-36", "said": "An invaluable book" }, { "range": "41-44", "said": "A large treasure" }, { "range": "45-52", "said": "A lost war chest" }, { "range": "53-56", "said": "Was possessed" }, { "range": "61-63", "said": "A dwarven artifact" }, { "range": "64-66", "said": "An elven ruby" }]
+      "age": [
+        {
+          "range": "1-12",
+          "age": "Before the Shift",
+          "years": "1,100+"
+        },
+        {
+          "range": "13-26",
+          "age": "Before the Blood Mist",
+          "years": "300-1,100"
+        },
+        {
+          "range": "31-43",
+          "age": "During the Alder Wars",
+          "years": "305-360"
+        },
+        {
+          "range": "44-66",
+          "age": "In the age of the Blood Mist",
+          "years": "5-280"
+        }
+      ],
+      "who": [
+        {
+          "range": "11-12",
+          "who": "Bloodthirsty Elf"
+        },
+        {
+          "range": "13-14",
+          "who": "Vengeful Dwarf"
+        },
+        {
+          "range": "15-16",
+          "who": "Greedy Peddler"
+        },
+        {
+          "range": "21-22",
+          "who": "Kind Druid"
+        },
+        {
+          "range": "23-24",
+          "who": "Treacherous Raven Sister"
+        },
+        {
+          "range": "25-26",
+          "who": "Moral Rust Brother"
+        },
+        {
+          "range": "31-32",
+          "who": "Skilled Rider"
+        },
+        {
+          "range": "33-34",
+          "who": "Stingy Treasure Hunter"
+        },
+        {
+          "range": "35-36",
+          "who": "Vain Priest"
+        },
+        {
+          "range": "41-42",
+          "who": "Wise Sorcerer"
+        },
+        {
+          "range": "43-44",
+          "who": "Beautiful Robber Chieftain"
+        },
+        {
+          "range": "45-46",
+          "who": "Honorable Warrior"
+        },
+        {
+          "range": "51-52",
+          "who": "Jealous Lord"
+        },
+        {
+          "range": "53-54",
+          "who": "Cruel Prince"
+        },
+        {
+          "range": "55-56",
+          "who": "Determined Princess"
+        },
+        {
+          "range": "61-62",
+          "who": "Cunning Queen"
+        },
+        {
+          "range": "63-64",
+          "who": "Scared King"
+        },
+        {
+          "range": "65-66",
+          "who": "Evil Not who, what! Roll a D6. 1: Unit of Soldiers, 2: Village, 3: Cult, 4: Band of Robbers, 5: Cabal, 6: Monster."
+        }
+      ],
+      "sought": [
+        {
+          "range": "11-14",
+          "sought": "A weapon"
+        },
+        {
+          "range": "15-22",
+          "sought": "A love"
+        },
+        {
+          "range": "23-26",
+          "sought": "A friend in need"
+        },
+        {
+          "range": "31-34",
+          "sought": "An enemy"
+        },
+        {
+          "range": "35-42",
+          "sought": "A treasure"
+        },
+        {
+          "range": "43-46",
+          "sought": "A map"
+        },
+        {
+          "range": "51-54",
+          "sought": "A family member"
+        },
+        {
+          "range": "55-62",
+          "sought": "An artifact"
+        },
+        {
+          "range": "63-66",
+          "sought": "A monster"
+        }
+      ],
+      "because": [
+        {
+          "range": "11-14",
+          "because": "Love"
+        },
+        {
+          "range": "15-22",
+          "because": "Friendship"
+        },
+        {
+          "range": "23-26",
+          "because": "A promise"
+        },
+        {
+          "range": "31-34",
+          "because": "A prophecy"
+        },
+        {
+          "range": "35-42",
+          "because": "A bet"
+        },
+        {
+          "range": "43-46",
+          "because": "Duty"
+        },
+        {
+          "range": "51-52",
+          "because": "War"
+        },
+        {
+          "range": "53-55",
+          "because": "Honor"
+        },
+        {
+          "range": "56-61",
+          "because": "Insanity"
+        },
+        {
+          "range": "62-63",
+          "because": "Dreams"
+        },
+        {
+          "range": "64-66",
+          "because": "Greed"
+        }
+      ],
+      "location": [
+        {
+          "range": "11-16",
+          "location": "A ruin"
+        },
+        {
+          "range": "21-22",
+          "location": "A farm"
+        },
+        {
+          "range": "23-26",
+          "location": "A grave"
+        },
+        {
+          "range": "31-34",
+          "location": "A tower"
+        },
+        {
+          "range": "35-36",
+          "location": "A castle"
+        },
+        {
+          "range": "41-43",
+          "location": "A village"
+        },
+        {
+          "range": "44-53",
+          "location": "A cave"
+        },
+        {
+          "range": "54-56",
+          "location": "A hill"
+        },
+        {
+          "range": "61-63",
+          "location": "A tree"
+        },
+        {
+          "range": "64-66",
+          "location": "A water source"
+        }
+      ],
+      "distance": [
+        {
+          "range": "1",
+          "distance": "Here"
+        },
+        {
+          "range": "2",
+          "distance": "Close by"
+        },
+        {
+          "range": "3",
+          "distance": "A day's march away"
+        },
+        {
+          "range": "4",
+          "distance": "A few days off"
+        },
+        {
+          "range": "5",
+          "distance": "Far away"
+        },
+        {
+          "range": "6",
+          "distance": "On the other side of the Forbidden Lands"
+        }
+      ],
+      "terrainType": [
+        {
+          "range": "11-14",
+          "terrain": "Ruins"
+        },
+        {
+          "range": "15-21",
+          "terrain": "Marshlands"
+        },
+        {
+          "range": "22-24",
+          "terrain": "Quagmire"
+        },
+        {
+          "range": "25-34",
+          "terrain": "Plains"
+        },
+        {
+          "range": "35-44",
+          "terrain": "Forest"
+        },
+        {
+          "range": "45-53",
+          "terrain": "Hills"
+        },
+        {
+          "range": "54-63",
+          "terrain": "Dark Forest"
+        },
+        {
+          "range": "64",
+          "terrain": "Lake"
+        },
+        {
+          "range": "65-66",
+          "terrain": "Mountains"
+        }
+      ],
+      "direction": [
+        {
+          "range": "1",
+          "direction": "North"
+        },
+        {
+          "range": "2",
+          "direction": "North-East"
+        },
+        {
+          "range": "3",
+          "direction": "East"
+        },
+        {
+          "range": "4",
+          "direction": "South-East"
+        },
+        {
+          "range": "5",
+          "direction": "South"
+        },
+        {
+          "range": "6",
+          "direction": "South-West"
+        },
+        {
+          "range": "7",
+          "direction": "West"
+        },
+        {
+          "range": "8",
+          "direction": "North-West"
+        }
+      ],
+      "whatHappened": [
+        {
+          "range": "11-14",
+          "happened": "Was betrayed"
+        },
+        {
+          "range": "15-22",
+          "happened": "Was murdered"
+        },
+        {
+          "range": "23-26",
+          "happened": "Was never seen again"
+        },
+        {
+          "range": "31-33",
+          "happened": "Starved to death"
+        },
+        {
+          "range": "34-36",
+          "happened": "Took his/her own life"
+        },
+        {
+          "range": "41-44",
+          "happened": "Died in battle"
+        },
+        {
+          "range": "45-52",
+          "happened": "Was enchanted"
+        },
+        {
+          "range": "53-56",
+          "happened": "The remains of an important person"
+        },
+        {
+          "range": "61-63",
+          "happened": "Came back changed"
+        },
+        {
+          "range": "64-66",
+          "happened": "Still searches"
+        }
+      ],
+      "itIsSaid": [
+        {
+          "range": "11-14",
+          "said": "Gold, lots of gold"
+        },
+        {
+          "range": "15-22",
+          "said": "A powerful artifact"
+        },
+        {
+          "range": "23-26",
+          "said": "A suit of armor"
+        },
+        {
+          "range": "31-33",
+          "said": "A weapon"
+        },
+        {
+          "range": "34-36",
+          "said": "An invaluable book"
+        },
+        {
+          "range": "41-44",
+          "said": "A large treasure"
+        },
+        {
+          "range": "45-52",
+          "said": "A lost war chest"
+        },
+        {
+          "range": "53-56",
+          "said": "Was possessed"
+        },
+        {
+          "range": "61-63",
+          "said": "A dwarven artifact"
+        },
+        {
+          "range": "64-66",
+          "said": "An elven ruby"
+        }
+      ]
     },
     "monsterGenerator": {
-      "size": [{ "range": "1-14", "size": "Puny", "strength": 1 }, { "range": "15-21", "size": "Small", "strength": 2 }, { "range": "22-33", "size": "Average", "strength": 3 }, { "range": "34-44", "size": "Large", "strength": 4 }, { "range": "45-55", "size": "Big", "strength": 8 }, { "range": "56-62", "size": "Huge", "strength": "14+D6" }, { "range": "63-66", "size": "Gigantic", "strength": "30+2D6" }],
-      "diet": [{ "range": "1-13", "diet": "Grazing", "agility": 1 }, { "range": "14-16", "diet": "Herbivore", "agility": 2 }, { "range": "21-25", "diet": "Gatherer", "agility": 2 }, { "range": "26-36", "diet": "Scavenger", "agility": 4 }, { "range": "41-56", "diet": "Predator", "agility": 5 }, { "range": "61-66", "diet": "Aggressive Predator", "agility": 8 }],
-      "limbs": [{ "range": "11-13", "limbs": "None" }, { "range": "14-22", "limbs": "Tentacles", "notes": "Number: D6+2" }, { "range": "23-25", "limbs": "2 legs" }, { "range": "26-32", "limbs": "2 legs, 2 arms" }, { "range": "33-46", "limbs": "4 legs" }, { "range": "51-55", "limbs": "4 legs, 2 arms" }, { "range": "56-65", "limbs": "Wings", "notes": "Roll again for potential limbs" }, { "range": "66", "limbs": "Many!", "notes": "D6+2 legs and D6+2 arms (round up to the closest even number)" }],
-      "head": [{ "range": "11", "head": "Lacks Head" }, { "range": "12-16", "head": "Beak" }, { "range": "21-26", "head": "Horn", "notes": "Number: D3" }, { "range": "31-33", "head": "Antlers" }, { "range": "34-41", "head": "Tentacles", "notes": "Number: D6+2" }, { "range": "42-43", "head": "Insectoid Eyes" }, { "range": "44-46", "head": "Eyes on the Side" }, { "range": "51", "head": "Many Eyes", "notes": "2D6 eyes round up to the closest even number" }, { "range": "52-53", "head": "Large Mane" }, { "range": "54", "head": "Long Tongue" }, { "range": "55-56", "head": "Big Ears" }, { "range": "61-62", "head": "Fin" }, { "range": "63-66", "head": "Roll Twice" }],
-      "armor": [{ "range": "11-44", "armor": "Hide", "rating": 0 }, { "range": "45-53", "armor": "Scales", "rating": 3 }, { "range": "54-61", "armor": "Shell", "rating": 5 }, { "range": "62-64", "armor": "Bone Plates", "rating": 7 }, { "range": "65-66", "armor": "Armored", "rating": 9 }],
-      "tail": [{ "range": "11-14", "tail": "None" }, { "range": "15-22", "tail": "Tail" }, { "range": "23-26", "tail": "Spiked Tail", "notes": "+1 damage" }],
-      "movement": [{ "range": "11-13", "type": "Slithering", "agility1_2": 1, "agility3_4": 1, "agility5": 2 }, { "range": "14-16", "type": "Digging", "agility1_2": 1, "agility3_4": 1, "agility5": 2 }, {  "range": "21-25","type": "Swimming", "agility1_2": 1, "agility3_4": 2, "agility5": 2 }, { "range": "26-46", "type": "Running", "agility1_2": 1, "agility3_4": 2, "agility5": 2 }, { "range": "51-56", "type": "Flying", "agility1_2": 2, "agility3_4": 3, "agility5": 3, "notes": "Requires wings for longer periods" }, { "range": "61-66", "type": "Climbing", "agility1_2": 1, "agility3_4": 2, "agility5": 2 }],
-      "skills": [{ "range": "11-41", "level": "No skill" }, { "range": "42-46", "level": "Level 1" }, { "range": "51-54", "level": "Level 2" }, { "range": "55-62", "level": "Level 3" }, { "range": "63-64", "level": "Level 4" }, { "range": "65-66", "level": "Level 5" }],
-      "traits": [{ "range": "11", "trait": "Undead", "notes": "+2 in Strength" }, { "range": "12-14", "trait": "Injured", "notes": "Halved Strength" }, { "range": "15-22", "trait": "Colorful", "notes": "Hide, horns or similar remains are worth 3D6 silver" }, { "range": "23-26", "trait": "Poisonous", "notes": "Roll a D8. 1-2: Lethal Poison. 3-4: Paralyzing Poison. 5-6: Sleeping Poison. 7-8: Hallucinogenic Poison. Roll D6+2 to determine Potency." }, { "range": "31-33", "trait": "Regenerating", "notes": "Regains D3 Strength each round" }, { "range": "34-35", "trait": "Impervious To Magic", "notes": "Equal to the spell Dispel Magic with a Power Level of D6" }, { "range": "36-42", "trait": "Camouflaged", "notes": "Insanely difficult (-3) to detect with Scouting" }, { "range": "43-44", "trait": "Fast", "notes": "Draws two initiative cards at the start of battle and may act on both turns" }, { "range": "45-52", "trait": "Sharp Hearing", "notes": "+2 levels in Scouting" }, { "range": "53-54", "trait": "Acute Sense Of Smell", "notes": "+2 levels in Scouting" }, { "range": "55-61", "trait": "Night Vision", "notes": "Can see unhindered in the dark" }, { "range": "62", "trait": "Acid Glands", "notes": "Can use acid attack" }, { "range": "63", "trait": "Fire Glands", "notes": "Can use fire attack" }, { "range": "64", "trait": "Intelligent", "notes": "Roll a D6. 1-4: Can speak, 5-6: Telepathic. Can have skill level in Insight and Manipulation." }, { "range": "65", "trait": "Can Speak", "notes": "Can speak or mimic language" }, { "range": "66", "trait": "Possessed By Demon", "notes": "Is actually a demon (See page 80 in the Gamemaster's Guide)" }],
-      "weaknesses": [{ "range": "11-14", "weakness": "None" }, { "range": "15-16", "weakness": "Sensitive to fire", "notes": "Suffers double damage from fire" }, { "range": "21-22", "weakness": "Sensitive to light", "notes": "Can't tolerate light, must move away from intense sources of light. If not possible, takes D3 damage per source of light, D6 damage from larger sources (like the sun) each round." }, { "range": "23-24", "weakness": "Scared of loud noises", "notes": "Loud noises scare the beast. Bangs or loud noises make it flee, clattering shields make it hesitate and avoid the source." }, { "range": "25-26", "weakness": "Protects offspring", "notes": "Has offspring nearby, won't leave the location where they are." }, { "range": "31-32", "weakness": "Sensitive eyes", "notes": "Attacks against the eyes (FORMIDABLE difficulty) do double damage." }, { "range": "33-34", "weakness": "Obsessed with everything that shimmers", "notes": "If the creature sees something that shimmers, like silver or a mirror, it will focus on the source of the shimmering." }],
-      "motivations": [{ "range": "11-14", "motivation": "Territory", "notes": "Bound to its territory" }, { "range": "32-35", "motivation": "Give birth", "notes": "The creature is pregnant and wants to give birth to its offspring in peace" }, { "range": "36-44", "motivation": "Hunger", "notes": "The creature is starving and will attack the juiciest adventurer and devour her if possible" }, { "range": "45-46", "motivation": "Sick", "notes": "Receives the trait Injured" }, { "range": "51", "motivation": "Parasite", "notes": "Controlled by a parasitic entity, acts strangely" }, { "range": "52-56", "motivation": "To be left alone", "notes": "Only attacks if cornered" }, { "range": "61-62", "motivation": "Fun", "notes": "Hunts for fun" }, { "range": "63-64", "motivation": "Looking for a host", "notes": "Looking for a creature that can serve as a host for their offspring in some way" }, { "range": "65-66", "motivation": "Treasure", "notes": "Guards treasure" }],
+      "size": [
+        {
+          "range": "1-14",
+          "size": "Puny",
+          "strength": 1
+        },
+        {
+          "range": "15-21",
+          "size": "Small",
+          "strength": 2
+        },
+        {
+          "range": "22-33",
+          "size": "Average",
+          "strength": 3
+        },
+        {
+          "range": "34-44",
+          "size": "Large",
+          "strength": 4
+        },
+        {
+          "range": "45-55",
+          "size": "Big",
+          "strength": 8
+        },
+        {
+          "range": "56-62",
+          "size": "Huge",
+          "strength": "14+D6"
+        },
+        {
+          "range": "63-66",
+          "size": "Gigantic",
+          "strength": "30+2D6"
+        }
+      ],
+      "diet": [
+        {
+          "range": "1-13",
+          "diet": "Grazing",
+          "agility": 1
+        },
+        {
+          "range": "14-16",
+          "diet": "Herbivore",
+          "agility": 2
+        },
+        {
+          "range": "21-25",
+          "diet": "Gatherer",
+          "agility": 2
+        },
+        {
+          "range": "26-36",
+          "diet": "Scavenger",
+          "agility": 4
+        },
+        {
+          "range": "41-56",
+          "diet": "Predator",
+          "agility": 5
+        },
+        {
+          "range": "61-66",
+          "diet": "Aggressive Predator",
+          "agility": 8
+        }
+      ],
+      "limbs": [
+        {
+          "range": "11-13",
+          "limbs": "None"
+        },
+        {
+          "range": "14-22",
+          "limbs": "Tentacles",
+          "notes": "Number: D6+2"
+        },
+        {
+          "range": "23-25",
+          "limbs": "2 legs"
+        },
+        {
+          "range": "26-32",
+          "limbs": "2 legs, 2 arms"
+        },
+        {
+          "range": "33-46",
+          "limbs": "4 legs"
+        },
+        {
+          "range": "51-55",
+          "limbs": "4 legs, 2 arms"
+        },
+        {
+          "range": "56-65",
+          "limbs": "Wings",
+          "notes": "Roll again for potential limbs"
+        },
+        {
+          "range": "66",
+          "limbs": "Many!",
+          "notes": "D6+2 legs and D6+2 arms (round up to the closest even number)"
+        }
+      ],
+      "head": [
+        {
+          "range": "11",
+          "head": "Lacks Head"
+        },
+        {
+          "range": "12-16",
+          "head": "Beak"
+        },
+        {
+          "range": "21-26",
+          "head": "Horn",
+          "notes": "Number: D3"
+        },
+        {
+          "range": "31-33",
+          "head": "Antlers"
+        },
+        {
+          "range": "34-41",
+          "head": "Tentacles",
+          "notes": "Number: D6+2"
+        },
+        {
+          "range": "42-43",
+          "head": "Insectoid Eyes"
+        },
+        {
+          "range": "44-46",
+          "head": "Eyes on the Side"
+        },
+        {
+          "range": "51",
+          "head": "Many Eyes",
+          "notes": "2D6 eyes round up to the closest even number"
+        },
+        {
+          "range": "52-53",
+          "head": "Large Mane"
+        },
+        {
+          "range": "54",
+          "head": "Long Tongue"
+        },
+        {
+          "range": "55-56",
+          "head": "Big Ears"
+        },
+        {
+          "range": "61-62",
+          "head": "Fin"
+        },
+        {
+          "range": "63-66",
+          "head": "Roll Twice"
+        }
+      ],
+      "armor": [
+        {
+          "range": "11-44",
+          "armor": "Hide",
+          "rating": 0
+        },
+        {
+          "range": "45-53",
+          "armor": "Scales",
+          "rating": 3
+        },
+        {
+          "range": "54-61",
+          "armor": "Shell",
+          "rating": 5
+        },
+        {
+          "range": "62-64",
+          "armor": "Bone Plates",
+          "rating": 7
+        },
+        {
+          "range": "65-66",
+          "armor": "Armored",
+          "rating": 9
+        }
+      ],
+      "tail": [
+        {
+          "range": "11-14",
+          "tail": "None"
+        },
+        {
+          "range": "15-22",
+          "tail": "Tail"
+        },
+        {
+          "range": "23-26",
+          "tail": "Spiked Tail",
+          "notes": "+1 damage"
+        }
+      ],
+      "movement": [
+        {
+          "range": "11-13",
+          "type": "Slithering",
+          "agility1_2": 1,
+          "agility3_4": 1,
+          "agility5": 2
+        },
+        {
+          "range": "14-16",
+          "type": "Digging",
+          "agility1_2": 1,
+          "agility3_4": 1,
+          "agility5": 2
+        },
+        {
+          "range": "21-25",
+          "type": "Swimming",
+          "agility1_2": 1,
+          "agility3_4": 2,
+          "agility5": 2
+        },
+        {
+          "range": "26-46",
+          "type": "Running",
+          "agility1_2": 1,
+          "agility3_4": 2,
+          "agility5": 2
+        },
+        {
+          "range": "51-56",
+          "type": "Flying",
+          "agility1_2": 2,
+          "agility3_4": 3,
+          "agility5": 3,
+          "notes": "Requires wings for longer periods"
+        },
+        {
+          "range": "61-66",
+          "type": "Climbing",
+          "agility1_2": 1,
+          "agility3_4": 2,
+          "agility5": 2
+        }
+      ],
+      "skills": [
+        {
+          "range": "11-41",
+          "level": "No skill"
+        },
+        {
+          "range": "42-46",
+          "level": "Level 1"
+        },
+        {
+          "range": "51-54",
+          "level": "Level 2"
+        },
+        {
+          "range": "55-62",
+          "level": "Level 3"
+        },
+        {
+          "range": "63-64",
+          "level": "Level 4"
+        },
+        {
+          "range": "65-66",
+          "level": "Level 5"
+        }
+      ],
+      "traits": [
+        {
+          "range": "11",
+          "trait": "Undead",
+          "notes": "+2 in Strength"
+        },
+        {
+          "range": "12-14",
+          "trait": "Injured",
+          "notes": "Halved Strength"
+        },
+        {
+          "range": "15-22",
+          "trait": "Colorful",
+          "notes": "Hide, horns or similar remains are worth 3D6 silver"
+        },
+        {
+          "range": "23-26",
+          "trait": "Poisonous",
+          "notes": "Roll a D8. 1-2: Lethal Poison. 3-4: Paralyzing Poison. 5-6: Sleeping Poison. 7-8: Hallucinogenic Poison. Roll D6+2 to determine Potency."
+        },
+        {
+          "range": "31-33",
+          "trait": "Regenerating",
+          "notes": "Regains D3 Strength each round"
+        },
+        {
+          "range": "34-35",
+          "trait": "Impervious To Magic",
+          "notes": "Equal to the spell Dispel Magic with a Power Level of D6"
+        },
+        {
+          "range": "36-42",
+          "trait": "Camouflaged",
+          "notes": "Insanely difficult (-3) to detect with Scouting"
+        },
+        {
+          "range": "43-44",
+          "trait": "Fast",
+          "notes": "Draws two initiative cards at the start of battle and may act on both turns"
+        },
+        {
+          "range": "45-52",
+          "trait": "Sharp Hearing",
+          "notes": "+2 levels in Scouting"
+        },
+        {
+          "range": "53-54",
+          "trait": "Acute Sense Of Smell",
+          "notes": "+2 levels in Scouting"
+        },
+        {
+          "range": "55-61",
+          "trait": "Night Vision",
+          "notes": "Can see unhindered in the dark"
+        },
+        {
+          "range": "62",
+          "trait": "Acid Glands",
+          "notes": "Can use acid attack"
+        },
+        {
+          "range": "63",
+          "trait": "Fire Glands",
+          "notes": "Can use fire attack"
+        },
+        {
+          "range": "64",
+          "trait": "Intelligent",
+          "notes": "Roll a D6. 1-4: Can speak, 5-6: Telepathic. Can have skill level in Insight and Manipulation."
+        },
+        {
+          "range": "65",
+          "trait": "Can Speak",
+          "notes": "Can speak or mimic language"
+        },
+        {
+          "range": "66",
+          "trait": "Possessed By Demon",
+          "notes": "Is actually a demon (See page 80 in the Gamemaster's Guide)"
+        }
+      ],
+      "weaknesses": [
+        {
+          "range": "11-14",
+          "weakness": "None"
+        },
+        {
+          "range": "15-16",
+          "weakness": "Sensitive to fire",
+          "notes": "Suffers double damage from fire"
+        },
+        {
+          "range": "21-22",
+          "weakness": "Sensitive to light",
+          "notes": "Can't tolerate light, must move away from intense sources of light. If not possible, takes D3 damage per source of light, D6 damage from larger sources (like the sun) each round."
+        },
+        {
+          "range": "23-24",
+          "weakness": "Scared of loud noises",
+          "notes": "Loud noises scare the beast. Bangs or loud noises make it flee, clattering shields make it hesitate and avoid the source."
+        },
+        {
+          "range": "25-26",
+          "weakness": "Protects offspring",
+          "notes": "Has offspring nearby, won't leave the location where they are."
+        },
+        {
+          "range": "31-32",
+          "weakness": "Sensitive eyes",
+          "notes": "Attacks against the eyes (FORMIDABLE difficulty) do double damage."
+        },
+        {
+          "range": "33-34",
+          "weakness": "Obsessed with everything that shimmers",
+          "notes": "If the creature sees something that shimmers, like silver or a mirror, it will focus on the source of the shimmering."
+        }
+      ],
+      "motivations": [
+        {
+          "range": "11-14",
+          "motivation": "Territory",
+          "notes": "Bound to its territory"
+        },
+        {
+          "range": "32-35",
+          "motivation": "Give birth",
+          "notes": "The creature is pregnant and wants to give birth to its offspring in peace"
+        },
+        {
+          "range": "36-44",
+          "motivation": "Hunger",
+          "notes": "The creature is starving and will attack the juiciest adventurer and devour her if possible"
+        },
+        {
+          "range": "45-46",
+          "motivation": "Sick",
+          "notes": "Receives the trait Injured"
+        },
+        {
+          "range": "51",
+          "motivation": "Parasite",
+          "notes": "Controlled by a parasitic entity, acts strangely"
+        },
+        {
+          "range": "52-56",
+          "motivation": "To be left alone",
+          "notes": "Only attacks if cornered"
+        },
+        {
+          "range": "61-62",
+          "motivation": "Fun",
+          "notes": "Hunts for fun"
+        },
+        {
+          "range": "63-64",
+          "motivation": "Looking for a host",
+          "notes": "Looking for a creature that can serve as a host for their offspring in some way"
+        },
+        {
+          "range": "65-66",
+          "motivation": "Treasure",
+          "notes": "Guards treasure"
+        }
+      ],
       "attacks": {
-        "regular": [{ "range": "1-2", "attack": "Claws", "baseDice": "3+Agility", "damage": "Roll a D6. 1-2: Damage 1, 3-5: Damage 2, 6: Damage 3", "attack_range": "Arm's Length" }, { "range": "3-4", "attack": "Fangs", "baseDice": "4+Agility", "damage": "Roll a D6. 1-2: Damage 1, 3-5: Damage 2, 6: Damage 3", "attack_range": "Arm's Length" }, { "range": "5", "attack": "Horns/Headbutt", "baseDice": "5+Agility", "damage": "Roll a D6. 1-4: Damage 2/1*, 5-6: Damage 3/2*", "attack_range": "Arm's Length", "notes": "*The second value applies for attacks from creatures that lack horns" }, { "range": "6", "attack": "Roar", "baseDice": "Strength D3+6", "damage": "Fear attack", "attack_range": "Near" }],
-        "special": [{ "requirement": "Tail", "attack": "Tail Attack", "baseDice": "3+Agility", "damage": 1, "attack_range": "Near" }, { "requirement": "Tentacles", "attack": "Tentacles", "baseDice": "3+Agility", "damage": "Roll a D6. 1-4: damage 1, 5-6: damage 2. Then Grappled.", "attack_range": "Near" }, { "requirement": "Fire Glands", "attack": "Breathes Fire", "baseDice": "D6+6", "damage": "1. The victim continues to take the same amount of damage each round until the fire has been put out by a successful roll for Move.", "attack_range": "Near" }, { "requirement": "Acid Glands", "attack": "Spits Acid", "baseDice": "D6+4", "damage": "1. The victim continues to take 1 damage each round for D3 rounds.", "attack_range": "Near" }, { "requirement": "Undead", "attack": "Lethal Stare", "baseDice": "Strength D6+4", "damage": "Fear attack", "attack_range": "Near" }]
+        "regular": [
+          {
+            "range": "1-2",
+            "attack": "Claws",
+            "baseDice": "3+Agility",
+            "damage": "Roll a D6. 1-2: Damage 1, 3-5: Damage 2, 6: Damage 3",
+            "attack_range": "Arm's Length"
+          },
+          {
+            "range": "3-4",
+            "attack": "Fangs",
+            "baseDice": "4+Agility",
+            "damage": "Roll a D6. 1-2: Damage 1, 3-5: Damage 2, 6: Damage 3",
+            "attack_range": "Arm's Length"
+          },
+          {
+            "range": "5",
+            "attack": "Horns/Headbutt",
+            "baseDice": "5+Agility",
+            "damage": "Roll a D6. 1-4: Damage 2/1*, 5-6: Damage 3/2*",
+            "attack_range": "Arm's Length",
+            "notes": "*The second value applies for attacks from creatures that lack horns"
+          },
+          {
+            "range": "6",
+            "attack": "Roar",
+            "baseDice": "Strength D3+6",
+            "damage": "Fear attack",
+            "attack_range": "Near"
+          }
+        ],
+        "special": [
+          {
+            "requirement": "Tail",
+            "attack": "Tail Attack",
+            "baseDice": "3+Agility",
+            "damage": 1,
+            "attack_range": "Near"
+          },
+          {
+            "requirement": "Tentacles",
+            "attack": "Tentacles",
+            "baseDice": "3+Agility",
+            "damage": "Roll a D6. 1-4: damage 1, 5-6: damage 2. Then Grappled.",
+            "attack_range": "Near"
+          },
+          {
+            "requirement": "Fire Glands",
+            "attack": "Breathes Fire",
+            "baseDice": "D6+6",
+            "damage": "1. The victim continues to take the same amount of damage each round until the fire has been put out by a successful roll for Move.",
+            "attack_range": "Near"
+          },
+          {
+            "requirement": "Acid Glands",
+            "attack": "Spits Acid",
+            "baseDice": "D6+4",
+            "damage": "1. The victim continues to take 1 damage each round for D3 rounds.",
+            "attack_range": "Near"
+          },
+          {
+            "requirement": "Undead",
+            "attack": "Lethal Stare",
+            "baseDice": "Strength D6+4",
+            "damage": "Fear attack",
+            "attack_range": "Near"
+          }
+        ]
       },
-      "sampleAttacks": [{ "attack": "Bite", "requires": "Fangs", "description": "The beast bites the nearest adventurer with its razor-sharp fangs. Perform an attack with X Base Dice and Weapon Damage X (slash wound)." }, { "attack": "Kick", "requires": "Legs", "description": "The beast kicks the nearest adventurer with full force. The formidable power creates an attack with X Base Dice and Weapon Damage X (blunt force). If the attack hits, the victim is thrown to the ground and becomes prone." }, { "attack": "Crushing Attack", "requires": "Strength 5+", "description": "The beast grips an adventurer and attempts to crush her to bits. Perform an attack with X Base Dice and Weapon Damage X (blunt force)." }, { "attack": "Sweeping Attack", "requires": "Agility 3+", "description": "The beast sweeps its claws across two adventurers within Near distance. Perform an attack with X Base Dice and Weapon Damage X (slash wound). Victims that are hit are also knocked prone." }, { "attack": "Slashing Attack", "requires": "Claws", "description": "The beast slashes across an adventurer's body with its sharp claws. Perform an attack with X Base Dice and Weapon Damage X (slash wound)." }, { "attack": "Tail Attack/Whip Attack", "requires": "Tail or Tentacles", "description": "The beast whips the tip of its tail/tentacle at an adventurer within Near distance. Perform an attack with X Base Dice and Weapon Damage X (blunt force). If the attack hits, the victim is thrown to the ground." }, { "attack": "Roar", "requires": "Strength 6+", "description": "The beast utters a deafening roar that causes all adventurers within Near distance to suffer a fear attack with X Base Dice." }, { "attack": "Swallow Whole", "requires": "Size 5+", "description": "The beast selects an adventurer and attempts to devour her. Roll for the attack with X Base Dice and Weapon Damage X (slash wound). If the attack succeeds the victim is swallowed whole. The adventurer can continue to attack the beast from the inside where the beast lacks armor. The victim is freed when the beast dies. The victim suffers 1 point of damage each round in the belly of the beast." }, { "attack": "Acid Spray", "requires": "Acid Glands", "description": "The beast opens its jaws and sprays a cloud of corrosive acid over the adventurers. All adventurers within Near distance suffer an attack with X Base Dice (Weapon Damage X). Victims that are hit continue to take 1 point of damage each round for D3 rounds." }, { "attack": "Fire Attack", "requires": "Fire Glands", "description": "The beast spews forth flames from its gullet and zooms in on an adventurer within Short distance. Roll for the attack with X Base Dice (Weapon Damage 1). If the attack connects, the victim suffers the same amount of damage each round until the fire has been quenched, either by the victim herself or a friend succeeding on a roll for Move (fast action)." }, { "attack": "Swooping Attack", "requires": "Wings", "description": "The beast swoops through the air and slashes an unfortunate adventurer within Near distance with all its might. Perform an attack with X Base Dice and Weapon Damage X (slash wound). If the attack hits, the victim is thrown to the ground." }, { "attack": "Lethal Stare", "requires": "Undead", "description": "The undead beast stares with dead eyes straight into the adventurer's eyes. She suffers a fear attack with X Base Dice. If the attack hits, the victim is thrown to the ground." }]
+      "sampleAttacks": [
+        {
+          "attack": "Bite",
+          "requires": "Fangs",
+          "description": "The beast bites the nearest adventurer with its razor-sharp fangs. Perform an attack with X Base Dice and Weapon Damage X (slash wound)."
+        },
+        {
+          "attack": "Kick",
+          "requires": "Legs",
+          "description": "The beast kicks the nearest adventurer with full force. The formidable power creates an attack with X Base Dice and Weapon Damage X (blunt force). If the attack hits, the victim is thrown to the ground and becomes prone."
+        },
+        {
+          "attack": "Crushing Attack",
+          "requires": "Strength 5+",
+          "description": "The beast grips an adventurer and attempts to crush her to bits. Perform an attack with X Base Dice and Weapon Damage X (blunt force)."
+        },
+        {
+          "attack": "Sweeping Attack",
+          "requires": "Agility 3+",
+          "description": "The beast sweeps its claws across two adventurers within Near distance. Perform an attack with X Base Dice and Weapon Damage X (slash wound). Victims that are hit are also knocked prone."
+        },
+        {
+          "attack": "Slashing Attack",
+          "requires": "Claws",
+          "description": "The beast slashes across an adventurer's body with its sharp claws. Perform an attack with X Base Dice and Weapon Damage X (slash wound)."
+        },
+        {
+          "attack": "Tail Attack/Whip Attack",
+          "requires": "Tail or Tentacles",
+          "description": "The beast whips the tip of its tail/tentacle at an adventurer within Near distance. Perform an attack with X Base Dice and Weapon Damage X (blunt force). If the attack hits, the victim is thrown to the ground."
+        },
+        {
+          "attack": "Roar",
+          "requires": "Strength 6+",
+          "description": "The beast utters a deafening roar that causes all adventurers within Near distance to suffer a fear attack with X Base Dice."
+        },
+        {
+          "attack": "Swallow Whole",
+          "requires": "Size 5+",
+          "description": "The beast selects an adventurer and attempts to devour her. Roll for the attack with X Base Dice and Weapon Damage X (slash wound). If the attack succeeds the victim is swallowed whole. The adventurer can continue to attack the beast from the inside where the beast lacks armor. The victim is freed when the beast dies. The victim suffers 1 point of damage each round in the belly of the beast."
+        },
+        {
+          "attack": "Acid Spray",
+          "requires": "Acid Glands",
+          "description": "The beast opens its jaws and sprays a cloud of corrosive acid over the adventurers. All adventurers within Near distance suffer an attack with X Base Dice (Weapon Damage X). Victims that are hit continue to take 1 point of damage each round for D3 rounds."
+        },
+        {
+          "attack": "Fire Attack",
+          "requires": "Fire Glands",
+          "description": "The beast spews forth flames from its gullet and zooms in on an adventurer within Short distance. Roll for the attack with X Base Dice (Weapon Damage 1). If the attack connects, the victim suffers the same amount of damage each round until the fire has been quenched, either by the victim herself or a friend succeeding on a roll for Move (fast action)."
+        },
+        {
+          "attack": "Swooping Attack",
+          "requires": "Wings",
+          "description": "The beast swoops through the air and slashes an unfortunate adventurer within Near distance with all its might. Perform an attack with X Base Dice and Weapon Damage X (slash wound). If the attack hits, the victim is thrown to the ground."
+        },
+        {
+          "attack": "Lethal Stare",
+          "requires": "Undead",
+          "description": "The undead beast stares with dead eyes straight into the adventurer's eyes. She suffers a fear attack with X Base Dice. If the attack hits, the victim is thrown to the ground."
+        }
+      ]
     }
   }
 }

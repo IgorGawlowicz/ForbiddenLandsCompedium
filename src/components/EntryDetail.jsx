@@ -459,7 +459,7 @@ export default function EntryDetail({
             <Field label="Bonus" value={data.bonus != null ? `+${data.bonus}` : null} />
             <Field label="Damage" value={data.damage} />
             <Field label="Range" value={data.range} />
-            <Field label="Cost" value={data.cost != null ? `${data.cost} silver` : null} />
+            <Field label="Cost" value={data.cost != null ? `${data.cost}` : null} />
             <StringList label="Features" items={data.features} />
           </>
         )}
@@ -467,7 +467,7 @@ export default function EntryDetail({
         {category === "Transport" && (
           <>
             <Field label="Name" value={data.name} />
-            <Field label="Price" value={data.price != null ? `${data.price} silver` : null} />
+            <Field label="Price" value={data.price != null ? `${data.price}` : null} />
             <Field label="Supply" value={data.supply} />
             <Field label="Raw Materials" value={data.rawMaterials} />
             <Field label="Time" value={data.time} />
@@ -480,7 +480,7 @@ export default function EntryDetail({
         {category === "Tools" && (
           <>
             <Field label="Name" value={data.name} />
-            <Field label="Price" value={data.price != null ? `${data.price} silver` : null} />
+            <Field label="Price" value={data.price != null ? `${data.price}` : null} />
             <Field label="Supply" value={data.supply} />
             <Field label="Weight" value={data.weight} />
             <Field label="Raw Materials" value={data.rawMaterials} />
@@ -493,7 +493,7 @@ export default function EntryDetail({
         {category === "Raw Materials" && (
           <>
             <Field label="Name" value={data.name} />
-            <Field label="Price" value={data.price != null ? `${data.price} silver` : null} />
+            <Field label="Price" value={data.price != null ? `${data.price}` : null} />
             <Field label="Shelf Life" value={data.shelfLife} />
             <Field label="Raw Materials" value={data.rawMaterials} />
             <Field label="Talent" value={data.talent} />
@@ -501,10 +501,10 @@ export default function EntryDetail({
           </>
         )}
 
-        {category === "Animals" || category === "Services" && (
+        {(category === "Animals" || category === "Services") && (
           <>
             <Field label="Name" value={data.name} />
-            <Field label="Price" value={data.price != null ? `${data.price} silver` : null} />
+            <Field label="Price" value={data.price != null ? `${data.price}` : null} />
             <Field label="Supply" value={data.supply} />
             <Field label="Comment" value={data.comment} />
           </>
@@ -580,7 +580,7 @@ export default function EntryDetail({
         {category === "Buildings" && (
           <>
             <Field label="Name" value={data.name} />
-            <Field label="Price" value={data.price != null ? `${data.price} silver` : null} />
+            <Field label="Price" value={data.price != null ? `${data.price}` : null} />
             <Field label="Raw Materials" value={data.rawMaterials} />
             <Field label="Time" value={data.time} />
             <Field label="Talent" value={data.talent} />

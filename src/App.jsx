@@ -126,28 +126,37 @@ export default function App() {
     setShowLanding(false);
   }
 
-  function openEntry(entryId, { recordHistory = true } = {}) {
-    const entry = entryById.get(entryId);
-    if (!entry) return;
+function openEntry(entryId, { recordHistory = true } = {}) {
+  const entry = entryById.get(entryId);
+  if (!entry) return;
 
-    leaveLanding();
+  leaveLanding();
 
-    if (recordHistory && selectedEntry && selectedEntry.id !== entryId) {
-      pushHistory(selectedEntry);
-    }
-
-    setQuery("");
-    setMobileNavOpen(false);
-    setMobileFavoritesOpen(false);
-
-    const nav = findNavForEntry(entry);
-    if (nav?.sectionId && nav?.groupId) {
-      setSectionId(nav.sectionId);
-      setGroupId(nav.groupId);
-    }
-
-    setSelectedId(entryId);
+  if (recordHistory && selectedEntry && selectedEntry.id !== entryId) {
+    pushHistory(selectedEntry);
   }
+
+  setQuery("");
+  setMobileNavOpen(false);
+  setMobileFavoritesOpen(false);
+
+  const nav = findNavForEntry(entry);
+  if (nav?.sectionId && nav?.groupId) {
+    setSectionId(nav.sectionId);
+    setGroupId(nav.groupId);
+  }
+
+  setSelectedId(entryId);
+  
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => {
+      const entryElement = document.querySelector('.entry-detail');
+      if (entryElement) {
+        entryElement.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+}
 
   function openReference(ref) {
     if (!ref.resolved) return;
@@ -242,12 +251,6 @@ export default function App() {
   function handleToggleFavorite(entryId) {
     const adding = !isFavorite(entryId);
     toggleFavorite(entryId);
-    if (adding) {
-      setFavoritesPanelOpen(true);
-      if (isMobile) {
-        setMobileFavoritesOpen(true);
-      }
-    }
   }
 
   function handleFavoritesToggle() {
@@ -280,7 +283,7 @@ export default function App() {
   if (!database) {
     return (
       <div className="app-shell loading-shell">
-        <p>Opening the grimoire...</p>
+        <p>Opening the handbook...</p>
       </div>
     );
   }
